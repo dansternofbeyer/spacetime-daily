@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+  index.html — landing page for Spacetime Daily.
+  Lists every day's report, newest first. Open by double-clicking; no server or build step needed.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spacetime Daily</title>
+<style>
+  :root {
+    --background: #05070d;
+    --card: #0e1320;
+    --card-border: rgba(140, 160, 210, 0.25);
+    --text: #e6e9f2;
+    --muted: #9aa3b8;
+    --accent: #8ab4ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--text);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 32px; }
+  h1 { font-size: 30px; margin: 0 0 8px; }
+  a { color: var(--accent); }
+  .intro, footer { color: var(--muted); }
+  .question { font-size: 19px; margin: 20px 0 32px; padding-left: 14px; border-left: 3px solid var(--accent); }
+  .days { display: grid; gap: 14px; }
+  .day { background: var(--card); border: 1px solid var(--card-border); border-radius: 12px; padding: 18px 20px; }
+  .day time { color: var(--muted); font-size: 13px; }
+  .day h2 { font-size: 18px; margin: 2px 0 4px; }
+  .day p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+  .day .links a { display: inline-block; margin-right: 18px; padding: 6px 0; }
+  .days:not(:has(.day))::before { content: "The first report is on its way."; color: var(--muted); }
+  footer { margin-top: 40px; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Spacetime Daily</h1>
+  <p class="intro">One question a day about dark matter, dark energy, and the crisis in cosmology.</p>
+  <p class="question">Are we leaving out small relativistic effects that may add up to be significant in the big picture?</p>
+
+  <div class="days">
+    <!-- ADD NEW DAYS HERE, newest first. Copy this shape:
+    <article class="day">
+      <time datetime="2026-01-01">1 January 2026</time>
+      <h2>The question, in a few words</h2>
+      <p>The short answer, in one or two sentences.</p>
+      <div class="links"><a href="days/FOLDER/report.pdf">Read the PDF</a> <a href="days/FOLDER/index.html">Explore in 3D</a></div>
+    </article>
+    -->
+  </div>
+
+  <footer>
+    Researched and written by an AI (Claude) from a <a href="https://github.com/dansternofbeyer/spacetime-daily/blob/main/BRIEF.md">brief</a>, with a public
+    <a href="https://github.com/dansternofbeyer/spacetime-daily/blob/main/JOURNAL.md">journal</a>. Not peer reviewed.
+    See also <a href="https://dansternofbeyer.github.io/spacetime-visualizations/">Spacetime Visualizations</a>.<br>
+    Open source under the <a href="https://github.com/dansternofbeyer/spacetime-daily/blob/main/LICENSE">MIT License</a>.
+  </footer>
+</main>
+</body>
+</html>

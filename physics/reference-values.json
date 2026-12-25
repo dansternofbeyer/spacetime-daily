@@ -1,0 +1,526 @@
+{
+  "_meta": {
+    "generated": "2026-11-30",
+    "astropy_version": "7.2.0",
+    "numpy_version": "2.5.5",
+    "generator": ".claude/skills/spacetime-physics/scripts/reference_values.py"
+  },
+  "values": {
+    "sun.schwarzschild_radius_m": {
+      "value": 2953.2500761002498,
+      "unit": "m",
+      "description": "Schwarzschild radius of the Sun, 2GM/c^2",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "earth.schwarzschild_radius_m": {
+      "value": 0.008870055148059894,
+      "unit": "m",
+      "description": "Schwarzschild radius of the Earth",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "sun.surface_redshift": {
+      "value": 2.1225093276289186e-06,
+      "unit": "",
+      "description": "Gravitational redshift z from the solar surface to infinity",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "sun.surface_redshift_velocity_equivalent_m_s": {
+      "value": 636.3122884578008,
+      "unit": "m/s",
+      "description": "c*z for the solar surface redshift (about 636 m/s)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "sun.embedding_slope_at_surface": {
+      "value": 0.002060345398333942,
+      "unit": "",
+      "description": "Slope dw/dr of Flamm's paraboloid at the solar surface",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "neutron_star_example.surface_redshift": {
+      "value": 0.23517598323403766,
+      "unit": "",
+      "description": "Surface redshift of a 1.4 solar-mass, 12 km neutron star (model)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "schwarzschild.redshift_at_3rs": {
+      "value": 0.22474487139158894,
+      "unit": "",
+      "description": "z from r = 3 r_s (ISCO) to infinity",
+      "source": "Exact from the formula"
+    },
+    "schwarzschild.proper_distance_rs_to_3rs_in_rs": {
+      "value": 3.5957055775705715,
+      "unit": "r_s",
+      "description": "Proper radial distance from r_s to 3 r_s",
+      "source": "Numerical integration (trapezoid, 200001 points)"
+    },
+    "schwarzschild.proper_distance_2rs_to_10rs_in_rs": {
+      "value": 9.009692290348593,
+      "unit": "r_s",
+      "description": "Proper radial distance from 2 r_s to 10 r_s",
+      "source": "Numerical integration (trapezoid, 200001 points)"
+    },
+    "schwarzschild.coordinate_light_time_2rs_to_10rs_in_rs": {
+      "value": 10.197224577336222,
+      "unit": "r_s/c",
+      "description": "Coordinate time (observer at infinity) for radial light from 2 r_s to 10 r_s, times c",
+      "source": "Numerical integration (SciPy quad)"
+    },
+    "schwarzschild.flamm_height_2rs_to_10rs_in_rs": {
+      "value": 4.0,
+      "unit": "r_s",
+      "description": "Rise of Flamm's paraboloid from 2 r_s to 10 r_s (embedding condition integrated)",
+      "source": "Numerical integration (SciPy quad)"
+    },
+    "schwarzschild.radar_distance_from_2rs_to_10rs_in_rs": {
+      "value": 7.210526647916569,
+      "unit": "r_s",
+      "description": "Radar distance from a static observer at 2 r_s to 10 r_s (half the round-trip time on the observer's clock, times c)",
+      "source": "Numerical integration (SciPy quad)"
+    },
+    "schwarzschild.overhead_angle_ratio_at_2rs": {
+      "value": 0.7071067811850753,
+      "unit": "",
+      "description": "Angular size of a distant object overhead, seen by a static observer at 2 r_s, relative to no mass",
+      "source": "Numerical ray tracing (SciPy quad + brentq)"
+    },
+    "schwarzschild.shadow_radius_in_rs": {
+      "value": 2.598076211353316,
+      "unit": "r_s",
+      "description": "Apparent radius of a black hole's shadow seen from far away (critical impact parameter)",
+      "source": "Numerical minimisation (SciPy)"
+    },
+    "neutron_star_example.apparent_radius_km": {
+      "value": 14.822111798808452,
+      "unit": "km",
+      "description": "Apparent radius of a 1.4 solar-mass, 12 km neutron star seen from far away (largest impact parameter of light leaving its surface)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "sun.limb_light_deflection_arcsec": {
+      "value": 1.7511903255599846,
+      "unit": "arcsec",
+      "description": "Light deflection grazing the solar limb (observed: 1.75 arcsec class)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "mercury.perihelion_advance_arcsec_per_century": {
+      "value": 42.98047538967741,
+      "unit": "arcsec/century",
+      "description": "GR perihelion advance of Mercury (Will 2014 quotes 42.98)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values); JPL orbital elements"
+    },
+    "gps.gravitational_rate_us_per_day": {
+      "value": 45.65220559868125,
+      "unit": "us/day",
+      "description": "GPS clock gain from weaker gravity (simplified model)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values); Ashby 2003 orbit"
+    },
+    "gps.velocity_rate_us_per_day": {
+      "value": -7.2131238038944625,
+      "unit": "us/day",
+      "description": "GPS clock loss from orbital speed (simplified model)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values); Ashby 2003 orbit"
+    },
+    "gps.net_rate_us_per_day": {
+      "value": 38.43908179478679,
+      "unit": "us/day",
+      "description": "Net GPS clock gain per day (simplified; published figure is about 38 us/day)",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values); Ashby 2003 orbit"
+    },
+    "pound_rebka.fractional_shift": {
+      "value": 2.455058176244599e-15,
+      "unit": "",
+      "description": "Predicted fractional frequency shift g h / c^2 over 22.5 m",
+      "source": "Pound & Rebka 1960 geometry"
+    },
+    "cosmology.hubble_constant_km_s_mpc": {
+      "value": 67.66,
+      "unit": "km/s/Mpc",
+      "description": "Hubble constant H0",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.age_now_gyr": {
+      "value": 13.786885302009706,
+      "unit": "Gyr",
+      "description": "Age of the universe today",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.recombination_redshift": {
+      "value": 1089.92,
+      "unit": "",
+      "description": "Redshift of last scattering z* (verify against Planck 2018 VI Table 2)",
+      "source": "Planck 2018 VI, arXiv:1807.06209"
+    },
+    "cosmology.age_at_recombination_kyr": {
+      "value": 372.24648669748365,
+      "unit": "kyr",
+      "description": "Age of the universe at z*",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.comoving_distance_to_recombination_gly": {
+      "value": 45.28487334719828,
+      "unit": "Gly",
+      "description": "Comoving distance to the last-scattering surface",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.particle_horizon_comoving_gly": {
+      "value": 46.2005955388055,
+      "unit": "Gly",
+      "description": "Comoving radius of the observable universe (integrated to z = 1e10)",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.hubble_distance_gly": {
+      "value": 14.451555153425792,
+      "unit": "Gly",
+      "description": "Hubble distance c/H0",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.redshift_of_max_emission_distance": {
+      "value": 1.5921,
+      "unit": "",
+      "description": "z where proper distance at emission (D_A) is largest",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.matter_density_om0": {
+      "value": 0.30966,
+      "unit": "",
+      "description": "Matter density parameter Omega_m today",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.dark_energy_density_ode0": {
+      "value": 0.6888463055445441,
+      "unit": "",
+      "description": "Dark-energy density parameter Omega_Lambda today",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.growth_rate_f_z0p08": {
+      "value": 0.5709157462354523,
+      "unit": "",
+      "description": "Linear growth rate f = Omega_m(z)^0.55 at z = 0.08 (Linder 2005)",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "units.million_light_years_per_megaparsec": {
+      "value": 3.2615637771674333,
+      "unit": "Mly/Mpc",
+      "description": "Megaparsec in millions of light-years (IAU parsec, Julian-year light-year)",
+      "source": "Astropy units"
+    },
+    "cosmology.comoving_distance_z0p01_mpc": {
+      "value": 44.20505557661846,
+      "unit": "Mpc",
+      "description": "Comoving distance to z = 0.01",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.lookback_time_z0p01_myr": {
+      "value": 143.46204835892962,
+      "unit": "Myr",
+      "description": "Lookback time to z = 0.01",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.comoving_distance_z0p023_mpc": {
+      "value": 101.36046097377219,
+      "unit": "Mpc",
+      "description": "Comoving distance to z = 0.023",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.lookback_time_z0p023_myr": {
+      "value": 326.8558184209684,
+      "unit": "Myr",
+      "description": "Lookback time to z = 0.023",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.comoving_distance_z0p05_mpc": {
+      "value": 218.9339318712932,
+      "unit": "Mpc",
+      "description": "Comoving distance to z = 0.05",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.lookback_time_z0p05_myr": {
+      "value": 696.8567320217313,
+      "unit": "Myr",
+      "description": "Lookback time to z = 0.05",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.comoving_distance_z0p5_gly": {
+      "value": 6.348361991297799,
+      "unit": "Gly",
+      "description": "Comoving distance to z = 0.5",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.lookback_time_z0p5_gyr": {
+      "value": 5.196239527320521,
+      "unit": "Gyr",
+      "description": "Lookback time to z = 0.5",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.comoving_distance_z2_gly": {
+      "value": 17.312996586046662,
+      "unit": "Gly",
+      "description": "Comoving distance to z = 2",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.lookback_time_z2_gyr": {
+      "value": 10.510054917517317,
+      "unit": "Gyr",
+      "description": "Lookback time to z = 2",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.comoving_distance_z10_gly": {
+      "value": 31.42935836161767,
+      "unit": "Gly",
+      "description": "Comoving distance to z = 10",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "cosmology.lookback_time_z10_gyr": {
+      "value": 13.315470519210349,
+      "unit": "Gyr",
+      "description": "Lookback time to z = 10",
+      "source": "Astropy Planck18 (Planck 2018 VI, arXiv:1807.06209)"
+    },
+    "two_body.example_redshift_surface1_to_surface2": {
+      "value": 0.10232310575834773,
+      "unit": "",
+      "description": "Redshift from star 1's facing surface point to star 2's (negative = blueshift); 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py"
+    },
+    "two_body.example_redshift_surface1_to_infinity": {
+      "value": 0.35150962199771213,
+      "unit": "",
+      "description": "Redshift from star 1's facing surface point to infinity; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py"
+    },
+    "two_body.example_strut_gamma": {
+      "value": -0.0018333544429750307,
+      "unit": "",
+      "description": "gamma on the axis between the bodies (the strut); 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py"
+    },
+    "two_body.example_strut_force_newtons": {
+      "value": 5.552156520295285e+40,
+      "unit": "N",
+      "description": "Strut force (1/4)(exp(-gamma) - 1) c^4/G; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py; Astropy constants"
+    },
+    "two_body.newton_force_at_1e6km_newtons": {
+      "value": 5.541621238868879e+32,
+      "unit": "N",
+      "description": "Newtonian force G M1 M2 / d^2 for the default pair at d = 10^6 km",
+      "source": "Astropy constants (CODATA 2018, IAU 2015 nominal values)"
+    },
+    "two_body.example_ruler_gap_km": {
+      "value": 90.62448142064342,
+      "unit": "km",
+      "description": "Ruler distance along the axis between the facing surfaces; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py"
+    },
+    "two_body.example_light_time_gap_us": {
+      "value": 342.23797603832793,
+      "unit": "us",
+      "description": "Light time along the axis between the facing surfaces, distant observer's clock; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py"
+    },
+    "two_body.example_reddest_point_offset_km": {
+      "value": 54.71093107527388,
+      "unit": "km",
+      "description": "Weyl z of the reddest (highest-potential) point between the bodies, from star 1's centre; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py + minimize_scalar"
+    },
+    "two_body.example_reddest_point_redshift_to_infinity": {
+      "value": 0.0902556964055073,
+      "unit": "",
+      "description": "Redshift to infinity from that point; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py + minimize_scalar"
+    },
+    "two_body.example_clock_rate_off_axis": {
+      "value": 0.9146560827629527,
+      "unit": "",
+      "description": "Static clock rate dtau/dt at rho = 15.0 km, z = 40.0 km from star 1's centre; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py"
+    },
+    "two_body.example_gamma_off_axis": {
+      "value": -0.001921889885618486,
+      "unit": "",
+      "description": "gamma at rho = 15.0 km, z = 40.0 km from star 1's centre; 1.75 + 1.2 M_sun, R = 12 km, Weyl centre separation 100 km",
+      "source": "Numerical rod potentials and gamma field equations (SciPy quad) in reference_values.py"
+    },
+    "schwarzschild.spatial_geodesic_end_radius_in_rs": {
+      "value": 9.124009236887906,
+      "unit": "r_s",
+      "description": "End radius of a spatial geodesic from r = 5.0 r_s on the axis, 60.0 deg from outward, 6.0 r_s long",
+      "source": "SciPy solve_ivp in Schwarzschild coordinates"
+    },
+    "schwarzschild.spatial_geodesic_end_angle_rad": {
+      "value": 0.6028626151071109,
+      "unit": "rad",
+      "description": "End polar angle of a spatial geodesic from r = 5.0 r_s on the axis, 60.0 deg from outward, 6.0 r_s long",
+      "source": "SciPy solve_ivp in Schwarzschild coordinates"
+    },
+    "two_body.example_geodesic_end_z_from_star1_km": {
+      "value": 70.86685074066118,
+      "unit": "km",
+      "description": "Weyl z (from star 1's centre) at the end of a spatial geodesic from the reddest point, 70.0 deg from +z, 50.0 km long; 1.75 + 1.2 M_sun, Weyl centre separation 100 km",
+      "source": "SciPy solve_ivp with numerical rod potentials, gamma carried by its field equations"
+    },
+    "two_body.example_geodesic_end_rho_km": {
+      "value": 43.39392500409202,
+      "unit": "km",
+      "description": "Weyl rho at the end of a spatial geodesic from the reddest point, 70.0 deg from +z, 50.0 km long; 1.75 + 1.2 M_sun, Weyl centre separation 100 km",
+      "source": "SciPy solve_ivp with numerical rod potentials, gamma carried by its field equations"
+    },
+    "two_body.surface_probe_seen_from_above_x_km": {
+      "value": -63.895233801929926,
+      "unit": "km",
+      "description": "True-length surface seen from above: X of the probe point; 1.75 + 1.2 M_sun, Weyl centre separation 100 km; mesh {'near_star_km': 4.0, 'far': 0.12, 'growth': 0.6}, outer edge 1000 km; probe at Weyl rho = 30.0 km, z = -60.0 km",
+      "source": "Independent Python rebuild of the page's true-length surface, solved with SciPy's sparse direct solver"
+    },
+    "two_body.surface_probe_seen_from_above_y_km": {
+      "value": 33.98548989029628,
+      "unit": "km",
+      "description": "True-length surface seen from above: Y (distance from the line) of the probe point; 1.75 + 1.2 M_sun, Weyl centre separation 100 km; mesh {'near_star_km': 4.0, 'far': 0.12, 'growth': 0.6}, outer edge 1000 km; probe at Weyl rho = 30.0 km, z = -60.0 km",
+      "source": "Independent Python rebuild of the page's true-length surface, solved with SciPy's sparse direct solver"
+    },
+    "galaxies.potential_at_A_over_c2": {
+      "value": -1.366640369070298e-06,
+      "unit": "",
+      "description": "\u03a6/c\u00b2 at A (8.29 kpc from the Milky Way's centre, on the line); Patel et al. 2017 models MWa and M31a, separation 761 kpc, discs in the plane of the line",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "galaxies.potential_at_B_over_c2": {
+      "value": -1.7420911059328067e-06,
+      "unit": "",
+      "description": "\u03a6/c\u00b2 at B (8 kpc from M31's centre, on the line); Patel et al. 2017 models MWa and M31a, separation 761 kpc, discs in the plane of the line",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "galaxies.gravitational_redshift_A_to_B": {
+      "value": -3.7545066638088967e-07,
+      "unit": "",
+      "description": "Gravitational redshift of light from A to B (static observers); Patel et al. 2017 models MWa and M31a, separation 761 kpc, discs in the plane of the line",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "galaxies.shapiro_delay_A_to_B_years": {
+      "value": 2.4326569271283582,
+      "unit": "yr",
+      "description": "Shapiro delay along the line A to B, \u2212(2/c\u00b3)\u222b\u03a6 dl (isotropic coordinates); Patel et al. 2017 models MWa and M31a, separation 761 kpc, discs in the plane of the line",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "galaxies.extra_ruler_length_A_to_B_pc": {
+      "value": 0.37292800222981454,
+      "unit": "pc",
+      "description": "Ruler length minus coordinate length A to B, \u2212\u222b\u03a6/c\u00b2 dl (isotropic coordinates); Patel et al. 2017 models MWa and M31a, separation 761 kpc, discs in the plane of the line",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "galaxies.mw_circular_speed_8p29_km_s": {
+      "value": 199.94089841311268,
+      "unit": "km/s",
+      "description": "Milky Way (MWa) circular speed at 8.29 kpc in the disc plane",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "galaxies.mw_disc_monopole_mass_10kpc_msun": {
+      "value": 43097499803.061966,
+      "unit": "M_sun",
+      "description": "Spherically averaged (monopole) mass of the MWa disc inside 10 kpc",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "galaxies.mw_extra_ruler_10_to_300kpc_pc": {
+      "value": 0.0697953952860505,
+      "unit": "pc",
+      "description": "Milky Way (MWa) alone: extra ruler length from 10 to 300 kpc, \u222b G m(r)/(r c\u00b2) dr (areal gauge, monopole mass)",
+      "source": "Numerical Poisson integrals (SciPy quad) in reference_values.py"
+    },
+    "dust_ball.m5_v0p0.total_redshift": {
+      "value": 0.08425239087888658,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity, 5 M_sun dust ball, R0 = 150 km, edge speed 0.0 \u00d7 escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v0p5.total_redshift": {
+      "value": 0.067284581342546,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity, 5 M_sun dust ball, R0 = 150 km, edge speed 0.5 \u00d7 escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.total_redshift": {
+      "value": 0.05282905774694613,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity, 5 M_sun dust ball, R0 = 150 km, edge speed 1.0 \u00d7 escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p5.total_redshift": {
+      "value": 0.040029919633501665,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity, 5 M_sun dust ball, R0 = 150 km, edge speed 1.5 \u00d7 escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m1_v1p0.total_redshift": {
+      "value": 0.012484025407082822,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity, 1 M_sun dust ball, R0 = 150 km, edge speed 1.0 \u00d7 escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m10_v1p5.total_redshift": {
+      "value": 0.0570531326527437,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity, 10 M_sun dust ball, R0 = 150 km, edge speed 1.5 \u00d7 escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m20_vminus0p3.total_redshift": {
+      "value": 0.8649555161844644,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity, 20 M_sun dust ball, R0 = 150 km, edge speed -0.3 \u00d7 escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.inside_factor": {
+      "value": 1.338364571382246,
+      "unit": "",
+      "description": "1 + z of the 'inside' step, 5 M_sun, escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.switch_factor": {
+      "value": 0.7571702752665244,
+      "unit": "",
+      "description": "1 + z of the 'switch' step, 5 M_sun, escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.climb_factor": {
+      "value": 1.0389385829979785,
+      "unit": "",
+      "description": "1 + z of the 'climb' step, 5 M_sun, escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.exit_radius_km": {
+      "value": 200.7546857073369,
+      "unit": "km",
+      "description": "Edge radius when the light leaves the gas, 5 M_sun, escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.exit_gas_time_ms": {
+      "value": 0.5829435589775495,
+      "unit": "ms",
+      "description": "Gas-clock time when the light leaves the gas, 5 M_sun, escape speed",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.exit_far_time_ms": {
+      "value": 0.6367828155452484,
+      "unit": "ms",
+      "description": "Far-away time when the light leaves the gas (edge worldline integrated with SciPy quad)",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "dust_ball.m5_v1p0.far_time_at_450km_ms": {
+      "value": 1.5100521552651813,
+      "unit": "ms",
+      "description": "Far-away time when the light reaches r = 450 km (tortoise coordinate)",
+      "source": "Exact cycloid / Einstein\u2013de Sitter solution in conformal time (reference_values.py)"
+    },
+    "static_ball.m1.centre_redshift": {
+      "value": 0.015063188026807062,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity of a static constant-density star, 1 M_sun, R = 150 km",
+      "source": "Numerical TOV integration, constant density (SciPy solve_ivp)"
+    },
+    "static_ball.m5.centre_redshift": {
+      "value": 0.08195087259134226,
+      "unit": "",
+      "description": "Redshift centre \u2192 infinity of a static constant-density star, 5 M_sun, R = 150 km",
+      "source": "Numerical TOV integration, constant density (SciPy solve_ivp)"
+    }
+  }
+}

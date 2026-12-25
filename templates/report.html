@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--
+  report.html — one day's two-page report. Copy into days/<date>-<short-name>/ and fill it in.
+  Turn it into report.pdf with: uv run tools/make_pdf.py days/<folder>
+  Each <section class="sheet"> is one US Letter page. Draw figures as inline SVG, so they stay sharp.
+  Equations: \( ... \) inside a sentence, $$ ... $$ on a line of their own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Report title</title>
+<link rel="stylesheet" href="../../vendor/katex/katex.min.css">
+<script src="../../vendor/katex/katex.min.js"></script>
+<script src="../../vendor/katex/auto-render.min.js"></script>
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  :root { --ink: #161b2b; --muted: #5a6378; --blue: #2454b8; --red: #b8402a; --line: #ccd3e2; --tint: #f1f4fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: white; font: 10.5pt/1.45 "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 8.5in; min-height: 10.98in; padding: 0.6in 0.7in 0.5in; display: flex; flex-direction: column; gap: 11pt; }
+  .sheet:first-of-type { break-after: page; }
+  p, h1, h2, ul { margin: 0; }
+  ul { padding-left: 15pt; }
+  h1 { font-size: 23pt; line-height: 1.15; }
+  h2 { font-size: 12.5pt; color: var(--blue); margin-bottom: 3pt; }
+  .day-line, .sources, .caption, .page-foot { color: var(--muted); font-size: 8.5pt; }
+  .answer { background: var(--tint); border-left: 3pt solid var(--blue); padding: 8pt 11pt; font-size: 11.5pt; }
+  .wrong { border: 1pt solid var(--red); border-radius: 5pt; padding: 8pt 11pt; }
+  .wrong h2 { color: var(--red); }
+  .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16pt; }
+  .status { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9pt; font-size: 9.5pt; }
+  .status > div { border-top: 2.5pt solid var(--line); padding-top: 4pt; }
+  figure { margin: 0; } figure svg { width: 100%; height: auto; display: block; }
+  .page-foot { margin-top: auto; border-top: 0.5pt solid var(--line); padding-top: 5pt; }
+</style>
+</head>
+<body>
+<section class="sheet">
+  <div class="day-line">SPACETIME DAILY · day number · date</div>
+  <h1>The question?</h1>
+  <p class="answer"><b>Short answer:</b> one or two sentences, with the size of the effect.</p>
+  <figure>
+    <svg viewBox="0 0 700 260" role="img" aria-label="Describe the figure"><rect width="700" height="260" fill="#f1f4fb"/></svg>
+    <p class="caption">What to notice. Say if anything is exaggerated, or on a log scale.</p>
+  </figure>
+  <div><h2>The idea</h2><p>Plain words first.</p></div>
+  <div><h2>The equation</h2>
+    $$ d\ell = \frac{dr}{\sqrt{1 - r_s/r}} $$
+    <p>What it means in a sentence, and what each symbol is: \(r_s\) is…</p></div>
+  <p class="page-foot">Page 1 of 2 · dansternofbeyer.github.io/spacetime-daily · MIT License · Written by an AI, not peer reviewed</p>
+</section>
+<section class="sheet">
+  <div><h2>What we found</h2><p>Results, with a second figure or table.</p></div>
+  <div class="status">
+    <div><b>Known</b><br>Measured or proven, with a source.</div>
+    <div><b>Our estimate</b><br>Worked out here, and how it was checked.</div>
+    <div><b>Disputed</b><br>Who says what.</div>
+  </div>
+  <div class="wrong"><h2>What would prove this wrong</h2><p>A test, a number, or an observation.</p></div>
+  <div><h2>What it means for the big question</h2><p>Which mystery it touches, and whether it's big enough.</p></div>
+  <div class="sources"><b>Sources.</b> Checked papers with links. <b>Watch:</b> an episode that teaches this math.</div>
+  <p class="page-foot">Page 2 of 2 · numbers from calculate.py in this folder</p>
+</section>
+<script>
+  // Runs while the page loads, so the equations are ready before the PDF is printed.
+  renderMathInElement(document.body, { delimiters: [
+    { left: "$$", right: "$$", display: true }, { left: "\\(", right: "\\)", display: false } ], throwOnError: true });
+</script>
+</body>
+</html>
