@@ -14,12 +14,14 @@ At most 2 a day. Add a line **before** each push, so it's counted in it. The set
 
 | Date | Run | Push of the day | What it holds |
 |---|---|---|---|
-| 2026-12-25 | 1 | 1 | Everything from run 1: report, script, ledger, landing page, journal |
+| 2026-12-25 | 1 | 1 | Everything from run 1: report, script, ledger, landing page, journal. Refused on `main`; tried on `claude/run-1-size-ledger` |
 
 ## For the owner
 
 Decisions, and things worth your eye.
 
+- **Run 1: the push to `main` was refused** (GitHub 403: Claude has no write access to this repository). The run tried the branch `claude/run-1-size-ledger` instead.
+  To publish it, give the Claude GitHub App access to the repository, then merge that branch into `main`.
 - **Run 1: the cloud computer can't open arXiv, Crossref or OpenAlex.** Only web search works, so no paper has been read, only search summaries, and the
   `citation-verification` tool can't run. To fix it, edit the cloud environment's network access and allow `arxiv.org`, `export.arxiv.org`, `api.crossref.org` and `api.openalex.org`.
 
