@@ -4,10 +4,12 @@
     "shared_redshift_shift": {
       "all_at_lowest_redshift": 0.001902748134047879,
       "even_in_redshift": 0.005327114655335066,
+      "even_in_log_redshift": 0.004072489636264206,
       "even_in_volume": 0.007880033314370823
     },
     "dark_energy_dimming_mag_z0.5": 0.3875422088148658,
-    "dark_matter_per_ordinary_matter": 5.357142857142857
+    "dark_matter_per_ordinary_matter": 5.357142857142857,
+    "expansion_rate_share_from_dark_energy": 0.4387513919839088
   },
   "observer_shifts": {
     "milky_way_well": -1.366640369070298e-06,
@@ -18,15 +20,16 @@
   "hubble_percent_from_observer_total": {
     "all_at_lowest_redshift": -0.009335998564663495,
     "even_in_redshift": -0.0032967728046950917,
+    "even_in_log_redshift": -0.004318390518176507,
     "even_in_volume": -0.002246043954445831
   },
   "cluster_shift": 3.3356409519815205e-05,
-  "everything_lined_up": 4.5493789504747826e-05,
-  "hubble_percent_everything_lined_up": 0.07016600552185448,
+  "everything_lined_up": 7.549378950474782e-05,
+  "hubble_percent_everything_lined_up": 0.1164301227437381,
   "times_too_small": {
     "observer_total_for_hubble": 2492.357321996255,
-    "everything_lined_up_for_hubble": 117.0954258444247,
-    "everything_lined_up_for_hubble_harshest_case": 41.824349098228105,
+    "everything_lined_up_for_hubble": 70.56361444142425,
+    "everything_lined_up_for_hubble_harshest_case": 25.204035279328703,
     "local_potential_for_dark_energy": 7465.417901967137,
     "lensing_dimming_for_dark_energy": 1112.7764812753321,
     "speed_squared_for_dark_matter": 12044016.868576497
@@ -39,9 +42,9 @@
   "galaxy_speed_squared": 4.4479702375043473e-07,
   "extra_ruler_fraction_to_andromeda": 5.007694300194901e-07,
   "cepheid": {
-    "bias_percent_at_20_mpc": 0.3079690478595687,
-    "bias_percent_at_40_mpc": 0.6154517684435312,
-    "mean_redshift_implied_by_published_bias": 0.004090909090909091,
+    "bias_percent_2019_inputs": 0.2788485800800711,
+    "bias_percent_2022_inputs": 0.3296200449448561,
+    "bias_published_percent": 0.27,
     "all_corrections_percent": 0.6147540983606558
   },
   "local_scatter_percent": 0.45994065281899105,
@@ -61,9 +64,10 @@
     "shift_for_1_km_s_mpc": {
       "all_at_lowest_redshift": 0.00031140944468846304,
       "even_in_redshift": 0.0008832769790345467,
+      "even_in_log_redshift": 0.0006742274956998442,
       "even_in_volume": 0.001294940568564332
     },
-    "shift_for_1_km_s_mpc_if_z_0.01_to_0.1": 0.0005442827576422789,
+    "davis_2019_fig2_hubble": 72.4511823952405,
     "random_walk_139_kicks": [
       11.820338404631231,
       11.789826122551595
@@ -72,17 +76,22 @@
   },
   "fraction_of_need": {
     "our_well_and_motion": 0.00040122657821754445,
-    "local_potential": 0.0018771888061363715,
+    "local_potential": [
+      0.0018771888061363715,
+      0.007508755224545486
+    ],
     "cluster_wells": 0.00626162785634978,
     "local_lumpiness": 0.05081967213114759,
-    "cepheid_periods_and_colours": 0.07377049180327876,
-    "potential_on_supernova_brightness": 0.00013395097409570335,
+    "cepheid_periods": 0.03253278688524593,
+    "potential_on_supernova_brightness": [
+      0.00013395097409570335,
+      0.0005357888864114655
+    ],
     "lensing_mean_dimming": 0.0008986530689918239,
     "backreaction": [
-      1.4598540145985402e-06,
-      0.000145985401459854
+      2.2791950481986732e-06,
+      0.00022791950481986734
     ],
-    "backreaction_disputed_from": 0.145985401459854,
     "corrections_to_galaxy_orbits": 8.302877776674782e-08
   }
 }

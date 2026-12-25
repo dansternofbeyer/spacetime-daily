@@ -13,7 +13,7 @@ Every paper, dataset and tool used here. Each report also lists its own sources.
 
 *(added by the daily runs)*
 
-From 2026-12-25, read only as search summaries:
+From 2026-12-25. Title, authors and the numbers we use were checked in each paper (abstract or text):
 
 - [H0DN Collaboration, The Local Distance Network (A&A, 2026)](https://arxiv.org/abs/2510.23823)
 - [Planck 2018 results VI](https://arxiv.org/abs/1807.06209)
@@ -28,6 +28,7 @@ From 2026-12-25, read only as search summaries:
 - [Adamek et al. 2018, Safely smoothing spacetime](https://arxiv.org/abs/1706.09309)
 - [Seifert et al. 2024, supernovae and timescape](https://arxiv.org/abs/2412.15143)
 - [DES Collaboration 2024, beyond-ΛCDM](https://arxiv.org/abs/2406.05048)
+- [Huang 2015, local gravitational redshifts revisited](https://arxiv.org/abs/1504.06600)
 - [Ciotti 2022, disk galaxies in general relativity](https://arxiv.org/abs/2207.09736)
 - [Deason et al. 2019, local escape speed](https://arxiv.org/abs/1901.02016)
 - [Riess et al. 2022, local Hubble constant](https://arxiv.org/abs/2112.04510)

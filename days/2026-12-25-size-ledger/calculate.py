@@ -10,7 +10,7 @@ Usage:  uv run days/2026-12-25-size-ledger/calculate.py     (writes numbers.json
 
 Sign convention for redshifts: "+" makes measured redshifts larger, "-" makes them smaller.
 A shared "+" shift makes the measured Hubble constant too HIGH, which is the direction that could ease the tension.
-Published inputs are listed in PUBLISHED with their source. They were read in search summaries, not in the papers themselves.
+Published inputs are listed in PUBLISHED with their source. Each was checked in the paper itself (abstract or text).
 """
 
 import json
@@ -34,15 +34,21 @@ PUBLISHED = {
     "ordinary_matter_density_h2": 0.0224,       # Planck 2018 VI
     "sun_speed_vs_cmb_km_s": 369.82,            # Planck 2018 I, arXiv:1807.06205
     "escape_speed_at_sun_km_s": 528.0,          # Deason et al. 2019, arXiv:1901.02016
-    "local_potential_shift": 1e-5,              # order of magnitude, Wojtak et al. 2015, arXiv:1504.00718
-    "cluster_shift_km_s": 10.0,                 # Wojtak et al. 2011, arXiv:1109.6571
+    "local_potential_shift": 1e-5,              # expected size, Wojtak et al. 2015, arXiv:1504.00718
+    "local_potential_shift_95_percent": 4e-5,   # 95% of simulated places lie within plus or minus this, same paper
+    "cluster_shift_km_s": 10.0,                 # typical depth, Wojtak et al. 2011, arXiv:1109.6571 (measured: 7.7 +- 3.0)
     "cepheid_time_dilation_bias": 0.0027,       # Anderson 2019, arXiv:1909.10847
+    "cepheid_period_slope_2019": 3.26,          # magnitudes per factor 10 in period, used by Anderson 2019
+    "cepheid_redshift_difference_2019": 4.28e-3, # supernova hosts minus nearby anchors, Anderson 2019
+    "cepheid_period_slope_2022": 3.299,         # Riess et al. 2022
+    "cepheid_typical_redshift_2022": 0.005,     # Riess et al. 2022, who correct for the effect
     "cepheid_all_corrections_km_s_mpc": 0.45,   # Anderson 2022, arXiv:2108.09067
     "cepheid_all_corrected_hubble": 73.65,      # Anderson 2022, after the correction
     "local_hubble_scatter": 0.31,               # km/s/Mpc, Wu & Huterer 2017, arXiv:1706.09723
     "lensing_scatter_mag_per_z": 0.055,         # Jönsson et al. 2010, arXiv:1002.1374
-    # Relativistic simulation, arXiv:1706.09309: "ten percent" in one slicing, 3 to 5 powers of ten less in the usual one.
-    "backreaction_range": (0.1 * 1e-5, 0.1 * 1e-3),
+    # Upper limits on the slow-down of the expansion rate, Adamek et al. 2018, arXiv:1706.09309, usual (Poisson) slicing:
+    # below 1e-6 for the whole box, below 1e-4 for regions of 64 to 256 Mpc/h.
+    "backreaction_range": (1e-6, 1e-4),
     "supernova_redshift_range": (0.0233, 0.15), # Hubble-flow sample of Riess et al. 2022, arXiv:2112.04510
 }
 
@@ -78,6 +84,7 @@ def redshift_samples():
     steps = (np.arange(200_000) + 0.5) / 200_000
     return {"all_at_lowest_redshift": np.array([low]),  # harshest case: the smallest shift that could ever do it
             "even_in_redshift": low + (high - low) * steps,
+            "even_in_log_redshift": low * (high / low) ** steps,
             "even_in_volume": (low**3 + (high**3 - low**3) * steps) ** (1 / 3)}
 
 
@@ -154,11 +161,10 @@ def main():
     observers = observer_shifts()
     observer_total = sum(observers.values())
     cluster = PUBLISHED["cluster_shift_km_s"] / SPEED_OF_LIGHT_KM_S
-    everything_lined_up = abs(observer_total) + PUBLISHED["local_potential_shift"] + cluster
+    everything_lined_up = PUBLISHED["local_potential_shift_95_percent"] + cluster + abs(observer_total)
     kick = PUBLISHED["local_potential_shift"]
     dark_need = PUBLISHED["dark_matter_density_h2"] / PUBLISHED["ordinary_matter_density_h2"]
     speed_squared = (reference("galaxies.mw_circular_speed_8p29_km_s") / SPEED_OF_LIGHT_KM_S) ** 2
-    slope = 3.3
     crossings_cmb = COSMOLOGY.comoving_distance(1090).value / 100
     crossings_nearby = COSMOLOGY.comoving_distance(0.15).value / 100
 
@@ -186,9 +192,9 @@ def main():
         "galaxy_speed_squared": speed_squared,
         "extra_ruler_fraction_to_andromeda": reference("galaxies.extra_ruler_length_A_to_B_pc") / (761 - 8.29 - 8) / 1000,
         "cepheid": {
-            "bias_percent_at_20_mpc": 100 * cepheid_period_bias(20 * 70 / SPEED_OF_LIGHT_KM_S, slope),
-            "bias_percent_at_40_mpc": 100 * cepheid_period_bias(40 * 70 / SPEED_OF_LIGHT_KM_S, slope),
-            "mean_redshift_implied_by_published_bias": 5 * PUBLISHED["cepheid_time_dilation_bias"] / slope,
+            "bias_percent_2019_inputs": 100 * cepheid_period_bias(PUBLISHED["cepheid_redshift_difference_2019"], PUBLISHED["cepheid_period_slope_2019"]),
+            "bias_percent_2022_inputs": 100 * cepheid_period_bias(PUBLISHED["cepheid_typical_redshift_2022"], PUBLISHED["cepheid_period_slope_2022"]),
+            "bias_published_percent": 100 * PUBLISHED["cepheid_time_dilation_bias"],
             "all_corrections_percent": 100 * PUBLISHED["cepheid_all_corrections_km_s_mpc"]
                 / (PUBLISHED["cepheid_all_corrected_hubble"] - PUBLISHED["cepheid_all_corrections_km_s_mpc"])},
         "local_scatter_percent": 100 * PUBLISHED["local_hubble_scatter"] / PUBLISHED["hubble_early"],
@@ -201,22 +207,25 @@ def main():
             "hubble_change_1e-3_formula": hubble_change_from_shift(1e-3, samples["even_in_redshift"]),
             "hubble_change_1e-3_fitted": check_shift_by_fitting(),
             "shift_for_1_km_s_mpc": {k: brentq(lambda s: hubble_change_from_shift(s, z) - 1 / 73.5, 1e-6, 0.02) for k, z in samples.items()},
-            "shift_for_1_km_s_mpc_if_z_0.01_to_0.1": brentq(
-                lambda s: hubble_change_from_shift(s, np.linspace(0.01, 0.1, 100_001)) - 1 / 70, 1e-6, 0.02),
+            # Davis et al. 2019, Fig. 2: a shift of 1e-3, redshifts 0.01 to 0.15 even in the logarithm, true H0 = 70.
+            # The red line in their figure sits near 72.5 (read off the plot by eye).
+            "davis_2019_fig2_hubble": 70 * (1 + hubble_change_from_shift(1e-3, np.geomspace(0.01, 0.15, 200))),
             "random_walk_139_kicks": [check_random_walk(139), math.sqrt(139)]},
     }
     hubble_gap = PUBLISHED["hubble_local"] - PUBLISHED["hubble_early"]
-    dark_energy_share = 1 - PUBLISHED["omega_matter"]
+    # With the same matter but no dark energy, today's expansion would be this fraction slower (flat Friedmann equation).
+    expansion_from_dark_energy = 1 - math.sqrt(PUBLISHED["omega_matter"])
+    results["need"]["expansion_rate_share_from_dark_energy"] = expansion_from_dark_energy
     results["fraction_of_need"] = {  # 1 would be enough to explain the mystery; signs are in LEDGER.md
         "our_well_and_motion": abs(observer_total) / typical_need,
-        "local_potential": kick / typical_need,
+        "local_potential": [kick / typical_need, PUBLISHED["local_potential_shift_95_percent"] / typical_need],
         "cluster_wells": cluster / typical_need,
         "local_lumpiness": PUBLISHED["local_hubble_scatter"] / hubble_gap,
-        "cepheid_periods_and_colours": PUBLISHED["cepheid_all_corrections_km_s_mpc"] / hubble_gap,
-        "potential_on_supernova_brightness": dimming_from_shift(kick, 0.5) / dimming_from_dark_energy(0.5),
+        "cepheid_periods": PUBLISHED["cepheid_time_dilation_bias"] * PUBLISHED["hubble_local"] / hubble_gap,
+        "potential_on_supernova_brightness": [dimming_from_shift(shift, 0.5) / dimming_from_dark_energy(0.5)
+                                              for shift in (kick, PUBLISHED["local_potential_shift_95_percent"])],
         "lensing_mean_dimming": lensing_mean_dimming(0.5) / dimming_from_dark_energy(0.5),
-        "backreaction": [size / dark_energy_share for size in PUBLISHED["backreaction_range"]],
-        "backreaction_disputed_from": 0.1 / dark_energy_share,
+        "backreaction": [size / expansion_from_dark_energy for size in PUBLISHED["backreaction_range"]],
         "corrections_to_galaxy_orbits": speed_squared / dark_need}
     # A second way to the backreaction size: energy of motion over rest energy, if matter moves about as fast as we do.
     results["checks"]["backreaction_from_motion_energy"] = (PUBLISHED["sun_speed_vs_cmb_km_s"] / SPEED_OF_LIGHT_KM_S) ** 2

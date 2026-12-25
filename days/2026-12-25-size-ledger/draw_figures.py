@@ -39,12 +39,12 @@ def draw_shortfall():
             ("Large-scale gravity around us", need["local_potential"], EITHER),
             ("Supernovae all deep in clusters", need["cluster_wells"], EASES),
             ("Lumpy surroundings (matter flows)", need["local_lumpiness"], EITHER),
-            ("Cepheids: stretched periods, colors", need["cepheid_periods_and_colours"], WORSENS)]),
+            ("Stretched Cepheid pulses (now fixed)", need["cepheid_periods"], WORSENS)]),
         ("Dark energy", [
             ("Gravity shift on supernova distance", need["potential_on_supernova_brightness"], EITHER),
             ("Lensing: average dimming", need["lensing_mean_dimming"], EASES),
-            ("Lumps changing expansion, usual view", need["backreaction"], EITHER),
-            ("The same, disputed models", [need["backreaction_disputed_from"], 1], DISPUTED)]),
+            ("Lumps slowing the expansion (limits)", need["backreaction"], WORSENS),
+            ("Lumps, as “timescape” claims", 1, DISPUTED)]),
         ("Dark matter", [
             ("Einstein’s corrections to galaxy orbits", need["corrections_to_galaxy_orbits"], EITHER)])]
     parts, y = [], 20
@@ -60,9 +60,9 @@ def draw_shortfall():
             y += 20
             parts.append(text(10, y - 5, label, 12))
             if isinstance(value, list):
-                parts.append(line(x(value[0]), y - 9, x(value[1]), y - 9, colour, 9, "5 3" if colour == DISPUTED else ""))
+                parts.append(line(x(value[0]), y - 9, x(value[1]), y - 9, colour, 9))
             else:
-                parts += [line(left, y - 9, x(value), y - 9, colour, 1.5), f'<circle cx="{x(value):.1f}" cy="{y - 9}" r="5.5" fill="{colour}"/>']
+                parts += [line(left, y - 9, x(value), y - 9, colour, 1.5, "3 4" if colour == DISPUTED else ""), f'<circle cx="{x(value):.1f}" cy="{y - 9}" r="5.5" fill="{colour}"/>']
         y += 8
     parts.append(text(right, bottom + 32, "Size of the effect ÷ size needed. Log scale; the thick line at 1 is “enough”", 11.5, "#5a6378", "end"))
     key_x = 0
