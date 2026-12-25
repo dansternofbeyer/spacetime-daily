@@ -114,7 +114,7 @@ Open up first (metaphors, other systems), and judge scope afterwards.
 
 In order, one a run. Each may take a second run if it's worth it. **The numbers and claims in the hints are unchecked starting points: test them.**
 
-- [ ] **1. The size ledger.** Rank the small relativistic effects by size and by sign, next to how big each would have to be to matter
+- [x] **1. The size ledger.** Rank the small relativistic effects by size and by sign, next to how big each would have to be to matter
   for each of the three mysteries. This table is the backbone: later runs update it (`LEDGER.md`).
   *Hints:* the expansion-rate disagreement is about 8%. Light climbing out of the Milky Way shifts by roughly 1 part in a million. Which
   effects always push the same way?

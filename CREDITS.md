@@ -12,3 +12,22 @@ Every paper, dataset and tool used here. Each report also lists its own sources.
 ## Papers and data
 
 *(added by the daily runs)*
+
+From 2026-12-25, read only as search summaries:
+
+- [H0DN Collaboration, The Local Distance Network (A&A, 2026)](https://arxiv.org/abs/2510.23823)
+- [Planck 2018 results VI](https://arxiv.org/abs/1807.06209)
+- [Planck 2018 results I](https://arxiv.org/abs/1807.06205)
+- [Wojtak, Hansen & Hjorth 2011, gravitational redshift of galaxies in clusters](https://arxiv.org/abs/1109.6571)
+- [Wojtak, Davis & Wiis 2015, local gravitational redshifts](https://arxiv.org/abs/1504.00718)
+- [Anderson 2019, time dilation in variable-star light curves](https://arxiv.org/abs/1909.10847)
+- [Anderson 2022, relativistic corrections for stellar standard candles](https://arxiv.org/abs/2108.09067)
+- [Davis et al. 2019, redshift errors and the Hubble constant](https://arxiv.org/abs/1907.12639)
+- [Wu & Huterer 2017, sample variance in the local Hubble constant](https://arxiv.org/abs/1706.09723)
+- [Jönsson et al. 2010, supernova lensing](https://arxiv.org/abs/1002.1374)
+- [Adamek et al. 2018, Safely smoothing spacetime](https://arxiv.org/abs/1706.09309)
+- [Seifert et al. 2024, supernovae and timescape](https://arxiv.org/abs/2412.15143)
+- [DES Collaboration 2024, beyond-ΛCDM](https://arxiv.org/abs/2406.05048)
+- [Ciotti 2022, disk galaxies in general relativity](https://arxiv.org/abs/2207.09736)
+- [Deason et al. 2019, local escape speed](https://arxiv.org/abs/1901.02016)
+- [Riess et al. 2022, local Hubble constant](https://arxiv.org/abs/2112.04510)
