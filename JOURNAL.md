@@ -67,6 +67,17 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 2, 2026-12-26, task 2 (in progress)
+**Question:** How wide is a galaxy, really? If you crossed it with a ruler, how much further would you go than its outline suggests, and does the size a telescope gives already include that?
+**Possible answers,** written before running any numbers (after sketching the weak-field formulas on paper):
+(a) the ruler gains about (v/c)², a few parts in ten million, and the telescope size leaves it out: a true but tiny omission;
+(b) the telescope makes an error of its own, because the galaxy bends its own light, and that error is as big as the ruler's extra or bigger;
+(c) the galaxy's well matters more through its *redshift*, which sets the distance, than through its extra space;
+(d) unlikely: together they pass 0.1% of the width, enough to notice in galaxy sizes.
+**Rough guess of the size:** 0.01 to 0.02 parsec in 30,000 for the ruler; one or two in a million for the telescope.
+**Expecting:** (b) and (c) both, all far too small. **I'm wrong if:** the ruler's extra from a mass model and from the measured rotation curve differ by more than a
+factor of 2; following light rays numerically doesn't reproduce the telescope formula; or anything passes 0.1%.
+
 ### Run 1, 2026-12-25, task 1 (finished)
 **Question:** Rank the small relativistic effects by size and sign. Which always push the same way, and do they add up to enough for any of the three mysteries?
 **Possible answers,** written before calculating:
