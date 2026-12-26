@@ -118,7 +118,7 @@ In order, one a run. Each may take a second run if it's worth it. **The numbers 
   for each of the three mysteries. This table is the backbone: later runs update it (`LEDGER.md`).
   *Hints:* the expansion-rate disagreement is about 8%. Light climbing out of the Milky Way shifts by roughly 1 part in a million. Which
   effects always push the same way?
-- [ ] **2. How wide is a galaxy, really?** Do we account for the extra space inside a galaxy when we measure its width, and not just its apparent
+- [x] **2. How wide is a galaxy, really?** Do we account for the extra space inside a galaxy when we measure its width, and not just its apparent
   width in the sky? If you crossed it with a ruler, how much further would you go? Where would that enter the formula that turns angle and redshift into size?
   *Hints:* a rough estimate gives about 0.01 parsec in 30,000. The Milky Way and Andromeda page of Spacetime Visualizations has published mass models.
 - [ ] **3. Where small numbers become big.** Around a star, most of the *extra volume* is far away: a thin shell at radius r gains about 2π·r_s·r·dr.

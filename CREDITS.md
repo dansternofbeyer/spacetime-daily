@@ -32,3 +32,12 @@ From 2026-12-25. Title, authors and the numbers we use were checked in each pape
 - [Ciotti 2022, disk galaxies in general relativity](https://arxiv.org/abs/2207.09736)
 - [Deason et al. 2019, local escape speed](https://arxiv.org/abs/1901.02016)
 - [Riess et al. 2022, local Hubble constant](https://arxiv.org/abs/2112.04510)
+
+From 2026-12-26. Title and authors checked on arXiv, and the parts we use read in the paper:
+
+- [Eilers et al. 2019, circular velocity curve of the Milky Way](https://arxiv.org/abs/1810.09466) (Table 1)
+- [Patel, Besla & Sohn 2017, orbits of massive satellite galaxies](https://arxiv.org/abs/1609.04823) (model MWa)
+- [Bacon et al. 2014, cosmology with Doppler lensing](https://arxiv.org/abs/1401.3694) (weak-field metric; redshift shifts and apparent size)
+- [Hogg 1999, distance measures in cosmology](https://arxiv.org/abs/astro-ph/9905116) (angular diameter distance)
+- [Lattimer & Prakash 2001, neutron star structure](https://arxiv.org/abs/astro-ph/0002232) (a star looks bigger than it is)
+- [Trujillo, Chamba & Knapen 2020, a physically motivated size of galaxies](https://arxiv.org/abs/2001.02689)

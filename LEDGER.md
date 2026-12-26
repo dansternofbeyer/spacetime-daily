@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); later runs update it.
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by run 2 (2026-12-26).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -32,5 +32,15 @@ Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)
 | Einstein's corrections to galaxy orbits, (v/c)² | 4.4e-7 | Not settled here | Either | 8e-8 | Our estimate; published about 1e-6 |
 | **Not matched to a mystery** | | | | | |
 | Extra ruler length, Milky Way to Andromeda | 0.37 pc, or 5e-7 | Yes (longer) | - | - | Reference value |
+
+**Added by run 2: what changes the measured width of a galaxy** (Milky Way-like, 30,000 parsecs across). Numbers: [`numbers.json`](days/2026-12-26-galaxy-width/numbers.json).
+"Share of need" compares with the 9% Hubble gap, and only applies to a method that uses galaxies as rulers. Supernovae don't.
+
+| Effect | Size (fraction of the width) | Always the same way? | Pushes | Share of need | Status |
+|---|---|---|---|---|---|
+| Extra ruler length inside | 3.9e-7 to 4.8e-7 (0.012 to 0.014 pc) | Yes, longer than the outline | - | 5e-6 | Our estimate; equals the average (v/c)² across the disc |
+| The galaxy bends its own light | 9.5e-7 to 1.2e-6 (0.029 to 0.037 pc) | Yes, looks wider | Toward (seems nearer) | 1e-5 | Our estimate |
+| Its own well reddens its light, z = 0.0233 | 5.4e-5 (1.3e-4 at z = 0.01) | Yes below z = 1.6 (calculated too wide), opposite beyond | - | 6e-4 | Our estimate |
+| The same, deep in a cluster, z = 0.0233 | 1.4e-3 (3.3e-3 at z = 0.01) | As above | - | 0.016 | Published depth, our conversion. The same shift as "Source deep in a cluster" above: don't count it twice |
 
 **Not in the table yet:** the changing potential along the light's path (ISW), the binding energy of stars, light bending into detours, radiation.
