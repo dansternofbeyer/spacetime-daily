@@ -74,6 +74,19 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 3, 2026-12-27, task 3 (in progress)
+**First, try to break an earlier result:** rework "gravity's shifts are 25 to 70 times too small for the Hubble gap" with a new script, without opening run 1's script. (The ledger's end numbers were already seen, so
+this is a fresh method, not a blind one.) **It breaks if** the shortfall changes by more than a factor of 1.5, or if gravity's shift worked out from linear theory differs from the published ±4e-5 by more than a factor of 2.
+**Question:** Where small numbers become big. Around a star most of the extra room is far away. Following it outward to a galaxy, a cluster and the whole observable universe, where does it stop being small, and what is it called by then?
+**Possible answers,** written before running any numbers (after sketching the formulas on paper):
+(a) the ratio r_s/r (Schwarzschild radius of the mass inside r, divided by r) reaches 1 at the Hubble radius, and space there has a lot of extra room;
+(b) the ratio does reach 1, but by then it is the expansion speed squared, not extra room: the room itself stays near 1 in 100,000 everywhere;
+(c) the ratio stays small everywhere, because the universe is so empty;
+(d) unlikely: clumps' extra room keeps adding up outward and reaches 1% before the expansion takes over.
+**Rough guess of the size:** star 4e-6, galaxy 1e-6, cluster 1e-5 to 1e-4, universe 1. Handover from room to motion somewhere around 10 million parsecs.
+**Expecting:** (b). **I'm wrong if:** the room part of a typical lump passes 0.1% at any size; the measured flatness of space allows more than 1% of extra room at the Hubble radius; or following an expanding ball step by step
+doesn't reproduce the share given by the formula.
+
 ### Run 2, 2026-12-26, task 2 (finished)
 **Question:** How wide is a galaxy, really? If you crossed it with a ruler, how much further would you go than its outline suggests, and does the size a telescope gives already include that?
 **Possible answers,** written before running any numbers (after sketching the weak-field formulas on paper):
