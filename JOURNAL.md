@@ -17,6 +17,7 @@ At most 2 a day. Add a line **before** each push, so it's counted in it. The set
 | 2026-12-25 | 1 | 1 | Run 1's first version: report, script, ledger, landing page, journal |
 | 2026-12-25 | 1 | 2 | Run 1 corrected after reading the papers. **No pushes left today** |
 | 2026-12-26 | 2 | 1 | Run 2: galaxy width report, script, ledger, landing page, journal |
+| 2026-12-27 | 3 | 1 | Run 3: small numbers become big, report, script, ledger, landing page, journal |
 
 ## For the owner
 
@@ -30,9 +31,11 @@ Best first. A run with no task left takes the top one.
 
 1. *(from run 1)* The stretched Cepheid pulses were overlooked until 2019 and are now corrected. What else grows with redshift, and is it corrected too? Start with the Cepheid color effects (0.6% with the pulses).
 2. *(from run 1)* What exactly makes the effect of lumps jump from under 0.0001 to 15% in small regions when time is sliced differently, and which slicing matches what a telescope measures? (Feeds task 5.)
-3. *(from run 1)* What are the real redshifts of the Hubble-flow supernovae? The Pantheon+ team publishes them. That would turn "25 to 70 times too small" into one number. (Feeds task 6.)
+3. *(from run 1)* What are the real redshifts of the Hubble-flow supernovae? The Pantheon+ team publishes them. That would turn "25 to 70 times too small" into one number. (Feeds task 6. Lead from run 3: arXiv 2612.12937 uses the public SH0ES and Pantheon+ files.)
 4. *(from run 2)* Dark matter surveys use the apparent *sizes* of galaxies too. Does the redshift effect of a galaxy's own surroundings bias them, given that it always has the same sign inside clusters? (Published lead: Doppler lensing, arXiv 1401.3694.)
 5. *(from run 2)* The ruler and the telescope test two different parts of gravity (space and time). Could comparing rotation with light bending in one galaxy show whether they are equal, and has it been done?
+6. *(from run 3)* Dense regions have extra room and sparse ones lack it. If we live in a sparse region, how much volume are we missing when we count galaxies, and does that touch the measured lumpiness?
+7. *(from run 3)* The split between motion and room depends on whose rulers are used. Which split does light passing through actually feel? (Feeds task 5, and sharpens question 2.)
 
 Answered by run 1, for the effects it could size: which small effects always push the same way? See [`LEDGER.md`](LEDGER.md).
 
@@ -42,6 +45,9 @@ New ideas from the daily look online, newest first.
 
 | Date | Find and link | Licence | What it could change here | Tried? |
 |---|---|---|---|---|
+| 2026-12-27 | [Late-time cosmic acceleration from matter inhomogeneities, arXiv 2611.31374](https://arxiv.org/abs/2611.31374) (23 November 2026): claims lumps cause the acceleration, using the same mass as day 3. It needs uneven pressures that cold dark matter alone can't supply, its authors say. Against it: Adamek et al. 2018, in the ledger. Parts read | Not checked | Tasks 5 and 7: a third account beside standard cosmology and timescape | No |
+| 2026-12-27 | [Can peculiar flows drive apparent phantom dark energy?, arXiv 2612.15859](https://arxiv.org/abs/2612.15859) (9 December 2026): reads the Hubble gap and hints of changing dark energy as effects of galaxy motions. Abstract read | Not checked | Task 6: compare with the ledger's "lumpy surroundings", ±0.31 km/s/Mpc | No |
+| 2026-12-27 | [Redshift-dependent luminosity evolution in Type Ia supernovae, arXiv 2612.12937](https://arxiv.org/abs/2612.12937) (8 December 2026): no significant sign that supernovae change with redshift; the gap stays (72.80 ± 1.08). Abstract read | Not checked | Task 6: points to public files with the real supernova redshifts | No |
 | 2026-12-26 | [Backreaction Effects on the Observed Celestial Sphere, arXiv 2612.37548](https://arxiv.org/abs/2612.37548) (22 December 2026): how lumps change the sphere we see at a fixed redshift, and the H0 read from it. Abstract read; it gives no size | Not checked | The owner's guiding question, asked on the light we receive; tasks 5 and 7 | No |
 | 2026-12-26 | [Can Relativistic Averaging Mimic Dark Energy?, arXiv 2612.05125](https://arxiv.org/abs/2612.05125) (3 December 2026): lumpy-universe models fit about as well as the standard one, but the answer depends on how averages are turned into what we observe. Abstract read | Not checked | Task 5, and open question 2: both sides in one paper | No |
 | 2026-12-26 | [A Handful of Supernovae Cannot Close the Hubble Tension, arXiv 2612.25044](https://arxiv.org/abs/2612.25044) (15 December 2026): removing up to four calibrators closes at most 21% of the gap. Abstract read | Not checked | Task 6: a few bad data points aren't the cause; errors shared by all are still possible | No |
@@ -59,6 +65,7 @@ Ideas tried, and areas nobody has looked at yet.
 | Clocks and colors stretched by the expansion | Run 1 | Up to 0.6%, the wrong way; the clock part is already corrected |
 | Lumps changing the expansion | Run 1, published values only | Tiny and slowing in the usual slicing; "timescape" disagrees |
 | Extra space inside a galaxy, and how it bends its own light | Run 2 | About a part in a million; the galaxy's redshift matters more |
+| Extra room from star to universe | Run 3 | The ratio reaches 1, but as expansion; room stays near 1 in 10,000 |
 | Changing potentials along the path (ISW), binding energy | Not yet | |
 
 ## Runs
@@ -74,7 +81,7 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
-### Run 3, 2026-12-27, task 3 (in progress)
+### Run 3, 2026-12-27, task 3 (finished)
 **First, try to break an earlier result:** rework "gravity's shifts are 25 to 70 times too small for the Hubble gap" with a new script, without opening run 1's script. (The ledger's end numbers were already seen, so
 this is a fresh method, not a blind one.) **It breaks if** the shortfall changes by more than a factor of 1.5, or if gravity's shift worked out from linear theory differs from the published ±4e-5 by more than a factor of 2.
 **Question:** Where small numbers become big. Around a star most of the extra room is far away. Following it outward to a galaxy, a cluster and the whole observable universe, where does it stop being small, and what is it called by then?
@@ -86,6 +93,23 @@ this is a fresh method, not a blind one.) **It breaks if** the shortfall changes
 **Rough guess of the size:** star 4e-6, galaxy 1e-6, cluster 1e-5 to 1e-4, universe 1. Handover from room to motion somewhere around 10 million parsecs.
 **Expecting:** (b). **I'm wrong if:** the room part of a typical lump passes 0.1% at any size; the measured flatness of space allows more than 1% of extra room at the Hubble radius; or following an expanding ball step by step
 doesn't reproduce the share given by the formula.
+
+**What happened:** (b), as expected. The ratio is 4.2e-6 at the Sun's surface, 1e-13 one parsec out, about 1e-6 in the Milky Way, 5e-5 in the Coma cluster, and 1 at the Hubble radius (10 at the edge of the observable universe).
+Einstein's equations split it exactly into motion, (v/c)², and room. Things that stand still pay in room; the smooth universe pays in motion, and then the equation *is* the Friedmann equation.
+For a typical dense region the two are equal at about 13 million parsecs. **My size guess was 10 times too low:** the room levels off near 1e-4 (1.3e-4 at most), not 1e-5. It stays under the 0.1% I had set as "wrong".
+**The attempt to break run 1 failed:** 27 to 72 times too small, against 25 to 70. My first pass gave 29 to 79, because it cut the supernova sample on true redshifts; a catalog is cut on measured ones, as run 1 did.
+The rest of the difference: this run multiplies 1 + z by the shift and integrates the distances, where run 1 added the shift and used a short formula. Even with every supernova at the centre of a Coma-like cluster, it is 13 to 34 times too small.
+Files: [`days/2026-12-27-small-becomes-big/`](days/2026-12-27-small-becomes-big/), [`LEDGER.md`](LEDGER.md).
+**Checked a second way:** balls followed step by step in time from the acceleration law give the same room share as the energy formula (six digits, for dense and sparse balls); the standard lump formula against an exact ball (0.1%);
+the star's extra volume against the exact Schwarzschild integral (2 in a million); the lumpiness from the CMB's own amplitude (0.835, against the published 0.811: 3%, about what a fitting formula allows);
+the Milky Way model against measured rotation (22% low, as on day 2); our surroundings' shift from linear theory (3.4e-5 against the published 4e-5).
+"The ratio is 1 at the Hubble radius" is not a check: it is what "flat" means.
+**Not checked:** lumps are treated as round, and the step-by-step check shares the starting formula for how lumps begin. The room above 1 billion parsecs comes from extending the measured lumpiness to sizes nobody has measured well.
+The region between Coma's edge (2 million parsecs) and 8 million wasn't calculated, nor the volume of the observable universe. That dense and sparse regions cancel holds only to a first approximation; the leftover is run 1's "lumps" line. Planck data without galaxy maps
+lean toward a slightly curved space; we used the combined value. We read the parts of the papers we use, not every page.
+**Tools:** nothing to install; `uv` fetched its packages in seconds. The arXiv interface and PDFs opened. Page 2 overflowed twice: wrapped table rows were the cause, so use short cells and `white-space: nowrap`.
+**Next question, and why:** task 4, the gravity map from the CMB to today. Today's green line, nearly level from 100 million parsecs up, is that map's main ingredient: the room of a lump is set by its gravity well. How has it changed since the CMB?
+`calculate.py` already has the lumpiness and growth code to start from.
 
 ### Run 2, 2026-12-26, task 2 (finished)
 **Question:** How wide is a galaxy, really? If you crossed it with a ruler, how much further would you go than its outline suggests, and does the size a telescope gives already include that?

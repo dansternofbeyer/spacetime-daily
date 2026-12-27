@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!--
+  report.html — "Where do small numbers become big?", Spacetime Daily 27 December 2026. Two US Letter pages.
+  Numbers: calculate.py. Figures: draw_figures.py. PDF: uv run tools/make_pdf.py days/2026-12-27-small-becomes-big
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Where do small numbers become big? · Spacetime Daily</title>
+<link rel="stylesheet" href="../../vendor/katex/katex.min.css">
+<script src="../../vendor/katex/katex.min.js"></script>
+<script src="../../vendor/katex/auto-render.min.js"></script>
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  :root { --ink: #161b2b; --muted: #5a6378; --blue: #2454b8; --red: #b8402a; --line: #ccd3e2; --tint: #f1f4fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: white; font: 9.6pt/1.36 "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 8.5in; min-height: 10.98in; padding: 0.36in 0.62in 0.26in; display: flex; flex-direction: column; gap: 6pt; }
+  .sheet:first-of-type { break-after: page; }
+  .sheet:last-of-type { gap: 5pt; }
+  p, h1, h2, ul { margin: 0; }
+  ul { padding-left: 15pt; }
+  h1 { font-size: 23pt; line-height: 1.15; }
+  h2 { font-size: 12.5pt; color: var(--blue); margin-bottom: 3pt; }
+  .day-line, .sources, .caption, .page-foot { color: var(--muted); font-size: 8.5pt; }
+  .answer { background: var(--tint); border-left: 3pt solid var(--blue); padding: 8pt 11pt; font-size: 11.5pt; }
+  .wrong { border: 1pt solid var(--red); border-radius: 5pt; padding: 4pt 10pt; }
+  .wrong h2 { color: var(--red); }
+  .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16pt; }
+  .status { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 9pt; font-size: 9pt; }
+  .status > div { border-top: 2.5pt solid var(--line); padding-top: 4pt; }
+  figure { margin: 0; } figure svg { width: 100%; height: auto; display: block; }
+  .page-foot { margin-top: auto; border-top: 0.5pt solid var(--line); padding-top: 3pt; }
+  table { border-collapse: collapse; width: 100%; font-size: 9.3pt; }
+  td, th { white-space: nowrap; } th { text-align: left; color: var(--muted); font-weight: 600; } th, td { padding: 2.5pt 6pt 2.5pt 0; border-bottom: 0.5pt solid var(--line); vertical-align: top; }
+    .katex-display { margin: 3pt 0; }
+</style>
+</head>
+<body>
+<section class="sheet">
+  <div class="day-line">SPACETIME DAILY · day 3 · 27 December 2026</div>
+  <h1>Where do small numbers become big?</h1>
+  <p class="answer"><b>Short answer:</b> between galaxy clusters and the wider universe, and by then the big number has a different name. The number that measures extra room around a star,
+  about 4 in a million at the Sun’s surface, reaches exactly 1 at the Hubble radius. But there it is no longer extra room. It is <b>the expansion</b>. Away from neutron stars and black holes, the room itself never gets much past 1 part in 10,000.</p>
+  <figure><!-- FIGURE 1 --><svg viewBox="0 0 700 304" role="img" aria-label="Schwarzschild radius divided by radius, from the Sun to the observable universe"><line x1="46.0" y1="258.5" x2="692.0" y2="258.5" stroke="#ccd3e2" stroke-width="1" stroke-dasharray=""/><text x="41.0" y="262.5" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻¹⁴</text><line x1="46.0" y1="226.9" x2="692.0" y2="226.9" stroke="#ccd3e2" stroke-width="1" stroke-dasharray=""/><text x="41.0" y="230.9" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻¹²</text><line x1="46.0" y1="195.3" x2="692.0" y2="195.3" stroke="#ccd3e2" stroke-width="1" stroke-dasharray=""/><text x="41.0" y="199.3" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻¹⁰</text><line x1="46.0" y1="163.7" x2="692.0" y2="163.7" stroke="#ccd3e2" stroke-width="1" stroke-dasharray=""/><text x="41.0" y="167.7" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻⁸</text><line x1="46.0" y1="132.1" x2="692.0" y2="132.1" stroke="#ccd3e2" stroke-width="1" stroke-dasharray=""/><text x="41.0" y="136.1" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻⁶</text><line x1="46.0" y1="100.5" x2="692.0" y2="100.5" stroke="#ccd3e2" stroke-width="1" stroke-dasharray=""/><text x="41.0" y="104.5" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻⁴</text><line x1="46.0" y1="68.9" x2="692.0" y2="68.9" stroke="#ccd3e2" stroke-width="1" stroke-dasharray=""/><text x="41.0" y="72.9" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻²</text><line x1="46.0" y1="37.3" x2="692.0" y2="37.3" stroke="#161b2b" stroke-width="1.4" stroke-dasharray="5 4"/><text x="41.0" y="41.3" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">1</text><line x1="116.2" y1="268.0" x2="116.2" y2="272.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="116.2" y="284.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">a millionth</text><line x1="221.5" y1="268.0" x2="221.5" y2="272.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="221.5" y="284.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">a thousandth</text><line x1="326.9" y1="268.0" x2="326.9" y2="272.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="326.9" y="284.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">1 parsec</text><line x1="432.2" y1="268.0" x2="432.2" y2="272.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="432.2" y="284.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">a thousand</text><line x1="537.5" y1="268.0" x2="537.5" y2="272.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="537.5" y="284.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">a million</text><line x1="642.8" y1="268.0" x2="642.8" y2="272.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="642.8" y="284.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">a billion</text><text x="369.0" y="299.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">Radius of the sphere, in parsecs (log scale)</text><polyline points="58.4,122.2 72.5,128.5 86.7,134.9 100.8,141.3 114.9,147.6 129.0,154.0 143.2,160.3 157.3,166.7 171.4,173.1 185.6,179.4 199.7,185.8 213.8,192.1 228.0,198.5 242.1,204.9 256.2,211.2 270.3,217.6 284.5,223.9 298.6,230.3 312.7,236.7 326.9,243.0" fill="none" stroke="#1f7a4d" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><polyline points="467.3,132.1 469.4,132.6 471.4,133.0 473.5,133.4 475.6,133.7 477.7,134.0 479.7,134.2 481.8,134.4 483.9,134.6 486.0,134.8 488.0,134.9 490.1,135.1 492.2,135.3 494.2,135.5 496.3,135.7 498.4,135.9 500.5,136.1 502.5,136.4 504.6,136.7 506.7,137.0 508.8,137.4 510.8,137.7 512.9,138.1 515.0,138.5 517.0,139.0" fill="none" stroke="#1f7a4d" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><polyline points="502.4,114.5 504.3,113.8 506.3,113.1 508.2,112.4 510.1,111.7 512.0,111.1 514.0,110.5 515.9,109.9 517.8,109.3 519.7,108.8 521.7,108.3 523.6,107.9 525.5,107.4 527.4,107.1 529.4,106.7 531.3,106.4 533.2,106.1 535.1,105.9 537.1,105.7 539.0,105.6 540.9,105.5 542.8,105.4 544.8,105.4 546.7,105.5 548.6,105.5" fill="none" stroke="#1f7a4d" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><polyline points="569.5,122.8 572.6,121.5 575.6,120.2 578.5,118.9 581.4,117.6 584.1,116.4 586.8,115.3 589.5,114.1 592.1,113.0 594.7,112.0 597.2,111.0 599.7,110.0 602.2,109.1 604.7,108.2 607.1,107.4 609.5,106.6 611.9,105.9 614.3,105.2 616.7,104.6 619.1,104.0 621.4,103.5 623.8,103.0 626.1,102.6 628.5,102.2 630.8,101.9 633.1,101.5 635.4,101.2 637.8,100.9 640.1,100.7 642.4,100.4 644.7,100.2 647.1,100.0 649.4,99.8 651.7,99.6 654.0,99.4 656.3,99.2 658.7,99.0 661.0,98.9 663.3,98.7 665.6,98.6" fill="none" stroke="#1f7a4d" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><polyline points="569.5,120.3 572.6,118.1 575.6,115.9 578.5,113.7 581.4,111.5 584.1,109.3 586.8,107.0 589.5,104.8 592.1,102.7 594.7,100.5 597.2,98.3 599.7,96.1 602.2,94.0 604.7,91.8 607.1,89.7 609.5,87.6 611.9,85.4 614.3,83.3 616.7,81.2 619.1,79.1 621.4,77.0 623.8,74.9 626.1,72.8 628.5,70.7 630.8,68.6 633.1,66.5 635.4,64.4 637.8,62.3 640.1,60.2 642.4,58.1 644.7,56.1 647.1,54.0 649.4,51.9 651.7,49.8 654.0,47.7 656.3,45.6 658.7,43.5 661.0,41.5 663.3,39.4 665.6,37.3 683.3,21.3" fill="none" stroke="#b8402a" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><circle cx="58.4" cy="122.2" r="4.5" fill="#1f7a4d"/><circle cx="326.9" cy="243.0" r="4.5" fill="#1f7a4d"/><text x="67.4" y="118.2" font-size="12" fill="#1f7a4d" text-anchor="start" font-weight="bold">Sun’s surface</text><text x="335.9" y="244.0" font-size="12" fill="#1f7a4d" text-anchor="start" font-weight="bold">Sun alone, 1 parsec out:</text><text x="335.9" y="257.0" font-size="11" fill="#5a6378" text-anchor="start" font-weight="normal">one part in 10 million million</text><text x="477.9" y="155.7" font-size="12" fill="#1f7a4d" text-anchor="middle" font-weight="bold">Milky Way</text><text x="529.7" y="93.0" font-size="12" fill="#1f7a4d" text-anchor="end" font-weight="bold">Coma cluster</text><text x="654.9" y="124.6" font-size="12" fill="#1f7a4d" text-anchor="middle" font-weight="bold">extra room</text><text x="654.9" y="141.3" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">stays small</text><text x="606.1" y="63.5" font-size="12" fill="#b8402a" text-anchor="end" font-weight="bold">expansion</text><circle cx="665.6" cy="37.3" r="4.5" fill="#b8402a"/><circle cx="683.3" cy="21.3" r="4.5" fill="#b8402a"/><text x="655.6" y="31.3" font-size="12" fill="#b8402a" text-anchor="end" font-weight="bold">Hubble radius: exactly 1</text><text x="52.0" y="32.3" font-size="10.5" fill="#161b2b" text-anchor="start" font-weight="normal">Schwarzschild radius = radius</text></svg><!-- END 1 -->
+    <p class="caption">The Schwarzschild radius of everything inside a sphere, divided by the sphere's radius. Both scales are logarithmic. The gaps are places we didn't calculate. Green: shows up as extra room.
+    Orange: the total, which is nearly all motion once the two part. Right-hand curves: a typical dense region of each size, with its expansion.</p>
+  </figure>
+  <div><h2>Around a star, the extra room is far away</h2>
+    $$ dV_{\text{extra}} = 2\pi\, r_s\, r\, dr \qquad\Rightarrow\qquad V_{\text{extra}} \approx \pi\, r_s R^2 $$
+    <p>\(r_s\) is the mass's Schwarzschild radius (3 km for the Sun), \(r\) the distance outward, and \(dr\) the thickness of a thin shell. <b>The curving fades with distance, but the shells grow faster.</b>
+    Out to 1 parsec, the Sun alone makes extra room for 6 billion Suns, and three quarters of it lies in the outer half. Yet it is only 7 parts in 100 million million of the space there.</p></div>
+  <div><h2>One bill, two ways to pay</h2>
+    $$ \frac{r_s}{R} \;=\; \underbrace{\left(\frac{v}{c}\right)^2}_{\text{motion}} \;+\; \underbrace{1-\left(\frac{dR}{d\ell}\right)^2}_{\text{room}} $$
+    <p>Now \(r_s\) counts everything inside a round sphere of radius \(R\), \(v\) is how fast that sphere grows, \(c\) is the speed of light, and \(\ell\) is ruler length. This is an exact statement of Einstein's theory for anything round [1].
+    <b>Gravity sets the bill; it can be paid in curved space, or in motion.</b> A star stands still, so it pays all in room. A smooth, flat universe pays all in motion. Put in Hubble's law, \(v = HR\) (\(H\) is the expansion rate), and what's left is the
+    Friedmann equation: every sphere grows at just its own escape speed, once dark energy is counted in.</p></div>
+  <div><h2>So, do we live in a black hole?</h2><p>No. The two sizes match, but inside a black hole every such sphere must <i>shrink</i>; here they grow. There is no centre and no surface either:
+  every observer has a Hubble sphere of their own. The match is what “flat” means, not a coincidence.</p></div>
+  <p class="page-foot">Page 1 of 2 · dansternofbeyer.github.io/spacetime-daily · MIT License · Written by an AI, not peer reviewed</p>
+</section>
+<section class="sheet">
+  <table>
+    <tr><th>Sphere</th><th>Radius (parsecs)</th><th>\(r_s/R\)</th><th>Paid in</th><th>Extra volume</th></tr>
+    <tr><td>Around the Sun alone</td><td>1</td><td>10⁻¹³</td><td>room</td><td>7 in 100 million million</td></tr>
+    <tr><td>Milky Way with dark halo</td><td>261,000</td><td>4 × 10⁻⁷</td><td>room</td><td>2 in 10 million</td></tr>
+    <tr><td>Coma cluster</td><td>2.1 million</td><td>5 × 10⁻⁵</td><td>room</td><td>2 in 100,000</td></tr>
+    <tr><td>Typical dense region</td><td>96 million</td><td>5 × 10⁻⁴</td><td>92% motion, 8% room</td><td rowspan="3">Dense regions: under 1 in 10,000.<br>Sparse: about as much <i>missing</i>.</td></tr>
+    <tr><td>Typical dense region</td><td>1 billion</td><td>0.05</td><td>99.8% motion</td></tr>
+    <tr><td><b>Hubble radius</b></td><td>4.4 billion</td><td><b>1</b></td><td>motion</td></tr>
+    <tr><td>Observable universe</td><td>14 billion</td><td>10</td><td>motion</td><td>not calculated</td></tr>
+  </table>
+  <div class="columns">
+    <figure><!-- FIGURE 2 --><svg viewBox="0 0 345 210" role="img" aria-label="Motion and room for a typical dense region, by size"><line x1="40.0" y1="176.0" x2="338.0" y2="176.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray=""/><text x="35.0" y="180.0" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻⁶</text><line x1="40.0" y1="129.9" x2="338.0" y2="129.9" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray=""/><text x="35.0" y="133.9" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻⁴</text><line x1="40.0" y1="83.8" x2="338.0" y2="83.8" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray=""/><text x="35.0" y="87.8" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">10⁻²</text><line x1="40.0" y1="37.7" x2="338.0" y2="37.7" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray=""/><text x="35.0" y="41.7" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">1</text><line x1="53.1" y1="176.0" x2="53.1" y2="180.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="53.1" y="191.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">10</text><line x1="140.8" y1="176.0" x2="140.8" y2="180.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="140.8" y="191.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">100</text><line x1="228.4" y1="176.0" x2="228.4" y2="180.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="228.4" y="191.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">1,000</text><line x1="316.1" y1="176.0" x2="316.1" y2="180.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray=""/><text x="316.1" y="191.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">10,000</text><rect x="141.9" y="10" width="69.7" height="166" fill="#f1f4fb"/><polyline points="45.4,170.6 53.2,165.1 60.6,160.1 67.9,155.5 75.0,151.1 81.9,147.0 88.6,143.1 95.2,139.2 101.8,135.5 108.2,131.9 114.5,128.4 120.8,124.9 127.0,121.5 133.1,118.2 139.2,114.9 145.2,111.7 151.3,108.4 157.2,105.2 163.2,102.1 169.1,98.9 175.0,95.8 180.8,92.7 186.7,89.6 192.5,86.5 198.3,83.4 204.2,80.4 210.0,77.3 215.8,74.2 221.6,71.2 227.4,68.1 233.2,65.1 239.0,62.0 244.7,59.0 250.5,55.9 256.3,52.9 262.1,49.8 267.9,46.8 273.7,43.8 279.5,40.7 285.2,37.7 329.5,14.4" fill="none" stroke="#b8402a" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><polyline points="45.4,162.5 53.2,160.5 60.6,158.6 67.9,156.7 75.0,154.9 81.9,153.1 88.6,151.4 95.2,149.8 101.8,148.2 108.2,146.7 114.5,145.2 120.8,143.8 127.0,142.5 133.1,141.2 139.2,140.0 145.2,138.8 151.3,137.7 157.2,136.8 163.2,135.8 169.1,135.0 175.0,134.3 180.8,133.6 186.7,133.0 192.5,132.4 198.3,131.9 204.2,131.4 210.0,131.0 215.8,130.5 221.6,130.1 227.4,129.8 233.2,129.4 239.0,129.1 244.7,128.8 250.5,128.5 256.3,128.3 262.1,128.0 267.9,127.8 273.7,127.5 279.5,127.3 285.2,127.1" fill="none" stroke="#1f7a4d" stroke-width="3" stroke-dasharray="" stroke-linejoin="round"/><text x="156.2" y="59.8" font-size="12" fill="#b8402a" text-anchor="end" font-weight="bold">motion</text><text x="156.2" y="72.8" font-size="10.5" fill="#b8402a" text-anchor="end" font-weight="normal">(speed of the edge ÷ c)²</text><text x="289.7" y="161.6" font-size="12" fill="#1f7a4d" text-anchor="end" font-weight="bold">room</text><text x="176.7" y="170.0" font-size="10" fill="#5a6378" text-anchor="middle" font-weight="normal">nearby supernovae</text><text x="189.0" y="206.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">Radius, millions of parsecs (log scale)</text></svg><!-- END 2 -->
+      <p class="caption">The two payments for a typical dense region (denser than average by one standard deviation).</p></figure>
+    <div><h2>The handover</h2><p>For a typical dense region, room and motion pay equal shares at about <b>13 million parsecs</b>. Beyond that, motion grows with the square of the size. Room levels off near 1 in 10,000:
+      bigger regions hold more mass, but are closer to average.</p>
+      <p style="margin-top:5pt">At the Hubble radius, matter supplies 0.315 of the 1. The rest is dark energy.</p>
+      <p style="margin-top:5pt">If the whole bill were paid in room, the Hubble sphere would hold 2.4 times its flat volume. The CMB and galaxy maps say space is flat: each step of a ruler there is off by about 0.2% at most [2].</p></div>
+  </div>
+  <div><h2>Whose ruler?</h2><p>The split depends on who measures. We used rulers that move with the local matter. Let rulers fall from far away toward the Sun, and the equation says they find <i>no</i> extra room: all motion.
+  Proper length depends on the observer; the bill does not.</p></div>
+  <div class="status">
+    <div><b>Known (published)</b><br>The equation [1]. Flatness [2]. The masses of the Milky Way [3] and Coma [4]. How lumpy the universe is [2, 5].</div>
+    <div><b>Our estimate</b><br>The volumes, the shares and the 13 million. Lumps are treated as round. Balls followed step by step in time gave the same shares.</div>
+    <div><b>Disputed</b><br>A 2026 model [6] argues, with this same bill, that lumps cause the acceleration. It needs uneven pressures that, its authors say, cold dark matter can't supply alone. A simulation [7] finds the effect of lumps tiny.</div>
+  </div>
+  <div class="wrong"><h2>What would prove this wrong</h2><p>Finding that space on the largest scales is curved by clearly more than lumps can make, about 1 part in 10,000. Today's measurements reach only 0.2%, so they allow our answer but don't yet prove it.</p></div>
+  <div><h2>What it means for the big question</h2><p>Small numbers do become big here, but we aren't leaving this one out: it <i>is</i> the expansion. The leftover room doesn't pile up, because dense regions gain what sparse ones lack, to a first approximation.
+  Among the nearby supernovae it is under 1 in 10,000, against a Hubble gap of 9%.</p></div>
+  <div><h2>We tried to break day 1</h2><p>Its claim: gravity's shifts on light are 25 to 70 times too small for the Hubble gap. A new calculation, from how lumpy the universe is, gives <b>27 to 72</b>. It survives. Even with every supernova at the very centre of a cluster like Coma, they'd still be 13 times too small.</p></div>
+  <div class="sources" style="font-size:7.8pt;line-height:1.3"><b>Sources.</b> The parts we use were checked in the papers.
+  [1] <a href="https://arxiv.org/abs/1506.06358">Faraoni 2015</a>, eqs. 2.16–2.17. [2] <a href="https://arxiv.org/abs/1807.06209">Planck 2018 VI</a>, eq. 47b. [3] <a href="https://arxiv.org/abs/1609.04823">Patel+ 2017</a>, model MWa.
+  [4] <a href="https://arxiv.org/abs/2603.16706">Pedratti+ 2026</a>. [5] <a href="https://arxiv.org/abs/astro-ph/9709112">Eisenstein &amp; Hu 1998</a>, eqs. 26–31. [6] <a href="https://arxiv.org/abs/2611.31374">Cadoni+ 2026</a>.
+  [7] <a href="https://arxiv.org/abs/1706.09309">Adamek+ 2018</a> (checked on day 1).
+  <b>Watch:</b> eigenchris, Relativity 110a–f, on cosmology (by title; not watched by us).</div>
+  <p class="page-foot">Page 2 of 2 · numbers from calculate.py in this folder</p>
+</section>
+<script>
+  // Runs while the page loads, so the equations are ready before the PDF is printed.
+  renderMathInElement(document.body, { delimiters: [
+    { left: "$$", right: "$$", display: true }, { left: "\\(", right: "\\)", display: false } ], throwOnError: true });
+</script>
+</body>
+</html>

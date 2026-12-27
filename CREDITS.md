@@ -41,3 +41,10 @@ From 2026-12-26. Title and authors checked on arXiv, and the parts we use read i
 - [Hogg 1999, distance measures in cosmology](https://arxiv.org/abs/astro-ph/9905116) (angular diameter distance)
 - [Lattimer & Prakash 2001, neutron star structure](https://arxiv.org/abs/astro-ph/0002232) (a star looks bigger than it is)
 - [Trujillo, Chamba & Knapen 2020, a physically motivated size of galaxies](https://arxiv.org/abs/2001.02689)
+
+From 2026-12-27. Title and authors checked on arXiv, and the parts we use read in the paper:
+
+- [Faraoni 2015, Lemaître model and cosmic mass](https://arxiv.org/abs/1506.06358) (eqs. 2.16 and 2.17: mass, ruler length and speed)
+- [Eisenstein & Hu 1998, baryonic features in the matter transfer function](https://arxiv.org/abs/astro-ph/9709112) (eqs. 26 and 28–31)
+- [Pedratti et al. 2026, Coma cluster kinematics with DESI](https://arxiv.org/abs/2603.16706) (mass, radius and scale, from the abstract)
+- [Cadoni et al. 2026, late-time cosmic acceleration from matter inhomogeneities](https://arxiv.org/abs/2611.31374)

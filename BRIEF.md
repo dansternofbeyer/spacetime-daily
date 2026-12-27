@@ -121,7 +121,7 @@ In order, one a run. Each may take a second run if it's worth it. **The numbers 
 - [x] **2. How wide is a galaxy, really?** Do we account for the extra space inside a galaxy when we measure its width, and not just its apparent
   width in the sky? If you crossed it with a ruler, how much further would you go? Where would that enter the formula that turns angle and redshift into size?
   *Hints:* a rough estimate gives about 0.01 parsec in 30,000. The Milky Way and Andromeda page of Spacetime Visualizations has published mass models.
-- [ ] **3. Where small numbers become big.** Around a star, most of the *extra volume* is far away: a thin shell at radius r gains about 2π·r_s·r·dr.
+- [x] **3. Where small numbers become big.** Around a star, most of the *extra volume* is far away: a thin shell at radius r gains about 2π·r_s·r·dr.
   Follow that outward, from star to galaxy to cluster to the whole observable universe. Where does it stop being small, and what is it called by then?
   *Hints:* compare the Schwarzschild radius of all the mass inside the Hubble radius with the Hubble radius itself. Be careful: that is a
   comparison of sizes, not a claim that we live in a black hole.

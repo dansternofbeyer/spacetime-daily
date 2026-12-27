@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by run 2 (2026-12-26).
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26) and 3 (2026-12-27).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -42,5 +42,21 @@ Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)
 | The galaxy bends its own light | 9.5e-7 to 1.2e-6 (0.029 to 0.037 pc) | Yes, looks wider | Toward (seems nearer) | 1e-5 | Our estimate |
 | Its own well reddens its light, z = 0.0233 | 5.4e-5 (1.3e-4 at z = 0.01) | Yes below z = 1.6 (calculated too wide), opposite beyond | - | 6e-4 | Our estimate |
 | The same, deep in a cluster, z = 0.0233 | 1.4e-3 (3.3e-3 at z = 0.01) | As above | - | 0.016 | Published depth, our conversion. The same shift as "Source deep in a cluster" above: don't count it twice |
+
+**Added by run 3: extra room, by the size of the region.** Numbers: [`numbers.json`](days/2026-12-27-small-becomes-big/numbers.json).
+"Bill" is the Schwarzschild radius of everything inside, divided by the radius. It is paid in motion, (v/c)², plus room. A ruler step is longer by about half the room.
+
+| Region | Bill | Room | Always the same way? | Status |
+|---|---|---|---|---|
+| Sun's surface; 1 parsec out | 4.2e-6; 9.6e-14 | All of it | Yes, extra | Known formula |
+| Milky Way, 15,000 pc; halo edge, 261,000 pc | 1.0e-6; 3.7e-7 | All of it | Yes, extra | From published speed and mass model |
+| Coma cluster, 2.07 million pc | 4.8e-5 | All of it | Yes, extra | From published mass |
+| Typical dense region, 96 million pc | 4.9e-4 | 3.7e-5 | No: extra in dense regions, missing in sparse ones | Our estimate |
+| Typical dense region, 1 billion pc | 0.05 | 1.0e-4 | No, as above | Our estimate |
+| Hubble radius | 1 | 1.3e-4 for a typical lump; measured average between -0.0045 and +0.0031 | No, as above | Our estimate; Planck 2018 VI, two standard deviations |
+
+Not a new effect to add to the Hubble gap: the big part *is* the expansion, and the room is the same gravity wells already listed above.
+
+**Reworked by run 3:** gravity's shifts, all lined up, are 27 to 72 times too small for the Hubble gap (run 1: 25 to 70). Our surroundings' part came out as ±3.4e-5 (two standard deviations, linear theory) against the published ±4e-5.
 
 **Not in the table yet:** the changing potential along the light's path (ISW), the binding energy of stars, light bending into detours, radiation.
