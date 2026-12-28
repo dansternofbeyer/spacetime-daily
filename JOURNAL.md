@@ -81,6 +81,17 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 4, 2026-12-28, task 4 (in progress)
+**Question:** The gravity map, from the CMB to today. Take the CMB as the baseline: how does a slice of the universe's gravitational potential change from then until now? Do stars sink into wells, and do voids rise above the baseline?
+**Possible answers,** written before running any numbers (after recalling the standard formulas):
+(a) the wells deepen about as much as matter clumps, by hundreds of times;
+(b) on large scales the map hardly changes: the wells were already there at the CMB, and today they are about a quarter *shallower*, while the density contrast grew by hundreds of times;
+(c) as (b), but where matter collapsed (galaxies, clusters) the wells did get deeper, by a few times, not hundreds;
+(d) unlikely: the map flips somewhere, so that places that were hills at the CMB are wells now.
+**Rough guess of the size:** typical large wells 1e-5 to 3e-5 (of c²), then and now; a cluster's well 3 to 10 times deeper than the dent it grew from; light crossing the changing map shifted by a few parts in a million, with random sign.
+**Expecting:** (b) and (c). **I'm wrong if:** the large-scale map keeps less than 60% or more than 95% of its depth; a cluster's well deepened by more than 20 times; our fading rate
+disagrees with the published measurements by more than three of their standard deviations; or the shift on light passes 1 in 10,000.
+
 ### Run 3, 2026-12-27, task 3 (finished)
 **First, try to break an earlier result:** rework "gravity's shifts are 25 to 70 times too small for the Hubble gap" with a new script, without opening run 1's script. (The ledger's end numbers were already seen, so
 this is a fresh method, not a blind one.) **It breaks if** the shortfall changes by more than a factor of 1.5, or if gravity's shift worked out from linear theory differs from the published ±4e-5 by more than a factor of 2.
