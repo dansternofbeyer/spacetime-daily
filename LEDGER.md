@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26) and 3 (2026-12-27).
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27) and 4 (2026-12-28).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -59,4 +59,13 @@ Not a new effect to add to the Hubble gap: the big part *is* the expansion, and 
 
 **Reworked by run 3:** gravity's shifts, all lined up, are 27 to 72 times too small for the Hubble gap (run 1: 25 to 70). Our surroundings' part came out as ±3.4e-5 (two standard deviations, linear theory) against the published ±4e-5.
 
-**Not in the table yet:** the changing potential along the light's path (ISW), the binding energy of stars, light bending into detours, radiation.
+**Added by run 4: the changing gravity map.** Numbers: [`numbers.json`](days/2026-12-28-gravity-map/numbers.json).
+"Share of need" compares with a shared redshift error of 0.0053, as above.
+
+| Effect | Size | Always the same way? | Pushes | Share of need | Status |
+|---|---|---|---|---|---|
+| Changing potential along the path (ISW), light of nearby supernovae (to z = 0.15) | 6.5e-6 typical (upper estimate: it includes waves far longer than the path) | No, random, though partly shared by all our light | Either | 0.001 | Our estimate, linear theory |
+| The same, on the CMB | 7.0e-6 (19 microkelvin) as a pattern on the sky | No, random by direction | - | - | Our estimate. Already part of standard CMB calculations. Supervoid measurements above it are **disputed** |
+| Depth of the large-scale map | 3.6e-5 typical at the CMB, 2.2e-5 now | Always fading, by 26 to 44% | - | - | Our estimate; late fading rate agrees with measurements (Dong et al. 2025) |
+
+**Not in the table yet:** the binding energy of stars, light bending into detours, radiation.

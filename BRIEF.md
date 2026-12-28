@@ -125,7 +125,7 @@ In order, one a run. Each may take a second run if it's worth it. **The numbers 
   Follow that outward, from star to galaxy to cluster to the whole observable universe. Where does it stop being small, and what is it called by then?
   *Hints:* compare the Schwarzschild radius of all the mass inside the Hubble radius with the Hubble radius itself. Be careful: that is a
   comparison of sizes, not a claim that we live in a black hole.
-- [ ] **4. The gravity map, from the CMB to today.** Take the CMB as the flat baseline. How does a slice of the universe's gravitational potential
+- [x] **4. The gravity map, from the CMB to today.** Take the CMB as the flat baseline. How does a slice of the universe's gravitational potential
   change from then until now? Do stars sink into wells, and do voids rise above the baseline? A good candidate for an interactive page.
   *Hints:* on large scales the potential hardly changes while matter dominates, then fades a little with dark energy, even as matter clumps. Show
   potential and density side by side. Say what "baseline" means: potential is only defined compared with something.

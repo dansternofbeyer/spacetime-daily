@@ -18,12 +18,14 @@ At most 2 a day. Add a line **before** each push, so it's counted in it. The set
 | 2026-12-25 | 1 | 2 | Run 1 corrected after reading the papers. **No pushes left today** |
 | 2026-12-26 | 2 | 1 | Run 2: galaxy width report, script, ledger, landing page, journal |
 | 2026-12-27 | 3 | 1 | Run 3: small numbers become big, report, script, ledger, landing page, journal |
+| 2026-12-28 | 4 | 1 | Run 4: the gravity map, report, script, ledger, landing page, journal |
 
 ## For the owner
 
 Decisions, and things worth your eye.
 
-*(nothing waiting)*
+- *(run 4)* Task 4 suggested an interactive page. The PDF shows three moments; a slider through time would show the fading better. If you'd like it, add a note above and a run will build it. Otherwise it waits as open question 8.
+- *(run 4)* The cloud computer's network settings block `www.aanda.org` (the journal A&A) and `camb.info`. Allow them if you want runs to read A&A papers that aren't on arXiv.
 
 ## Open questions
 
@@ -36,6 +38,9 @@ Best first. A run with no task left takes the top one.
 5. *(from run 2)* The ruler and the telescope test two different parts of gravity (space and time). Could comparing rotation with light bending in one galaxy show whether they are equal, and has it been done?
 6. *(from run 3)* Dense regions have extra room and sparse ones lack it. If we live in a sparse region, how much volume are we missing when we count galaxies, and does that touch the measured lumpiness?
 7. *(from run 3)* The split between motion and room depends on whose rulers are used. Which split does light passing through actually feel? (Feeds task 5, and sharpens question 2.)
+8. *(from run 4)* Build the interactive gravity map: a time slider with density and potential side by side.
+9. *(from run 4)* Supervoids seem to shift the CMB's light about 5 times more than expected, or not at all, depending on the method. Is the difference in how voids are chosen, since choosing the emptiest-looking places favors flukes?
+10. *(from run 4)* Hills and wells differ by about 4e-5, so clocks differ by 20 minutes a year between large regions. Over 13.8 billion years, how different are their ages, and how far is that from what "timescape" needs? (Starts task 5.)
 
 Answered by run 1, for the effects it could size: which small effects always push the same way? See [`LEDGER.md`](LEDGER.md).
 
@@ -45,6 +50,9 @@ New ideas from the daily look online, newest first.
 
 | Date | Find and link | Licence | What it could change here | Tried? |
 |---|---|---|---|---|
+| 2026-12-28 | [High-redshift cosmic voids traced by DESI quasars, arXiv 2612.27141](https://arxiv.org/abs/2612.27141) (16 December 2026): voids at redshift 1 to 2 bend the CMB's light as the standard model predicts (1.09 ± 0.14 times). Abstract read | Not checked | Tests the *depth* of day 4's hills, at the redshifts where another team saw the shift on light with the wrong sign | No |
+| 2026-12-28 | [Can cosmic voids ease the Hubble tension?, arXiv 2607.20257](https://arxiv.org/abs/2607.20257) (22 July 2026): living in a void would need one 44% empty to explain the gap; the claimed local void isn't that deep. Abstract read | Not checked | Task 6: how big our own surroundings would need to be | No |
+| 2026-12-28 | [A&A 711, A222 (July 2026)](https://doi.org/10.1051/0004-6361/202555705): claims the CMB is warmer behind nearby empty regions (z < 0.03), much stronger than theory allows and with the opposite sign to the standard expectation. Search summary only, the site is blocked here | Not checked | Day 4's "what would prove this wrong", nearby. Needs reading before use | No |
 | 2026-12-27 | [Late-time cosmic acceleration from matter inhomogeneities, arXiv 2611.31374](https://arxiv.org/abs/2611.31374) (23 November 2026): claims lumps cause the acceleration, using the same mass as day 3. It needs uneven pressures that cold dark matter alone can't supply, its authors say. Against it: Adamek et al. 2018, in the ledger. Parts read | Not checked | Tasks 5 and 7: a third account beside standard cosmology and timescape | No |
 | 2026-12-27 | [Can peculiar flows drive apparent phantom dark energy?, arXiv 2612.15859](https://arxiv.org/abs/2612.15859) (9 December 2026): reads the Hubble gap and hints of changing dark energy as effects of galaxy motions. Abstract read | Not checked | Task 6: compare with the ledger's "lumpy surroundings", ±0.31 km/s/Mpc | No |
 | 2026-12-27 | [Redshift-dependent luminosity evolution in Type Ia supernovae, arXiv 2612.12937](https://arxiv.org/abs/2612.12937) (8 December 2026): no significant sign that supernovae change with redshift; the gap stays (72.80 ± 1.08). Abstract read | Not checked | Task 6: points to public files with the real supernova redshifts | No |
@@ -66,7 +74,8 @@ Ideas tried, and areas nobody has looked at yet.
 | Lumps changing the expansion | Run 1, published values only | Tiny and slowing in the usual slicing; "timescape" disagrees |
 | Extra space inside a galaxy, and how it bends its own light | Run 2 | About a part in a million; the galaxy's redshift matters more |
 | Extra room from star to universe | Run 3 | The ratio reaches 1, but as expansion; room stays near 1 in 10,000 |
-| Changing potentials along the path (ISW), binding energy | Not yet | |
+| Changing potentials: the gravity map, and light crossing it (ISW) | Run 4 | Same map since the CMB, 26 to 44% shallower; shifts light by about 7 in a million, random sign |
+| Binding energy of stars | Not yet | |
 
 ## Runs
 
@@ -81,7 +90,7 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
-### Run 4, 2026-12-28, task 4 (in progress)
+### Run 4, 2026-12-28, task 4 (finished)
 **Question:** The gravity map, from the CMB to today. Take the CMB as the baseline: how does a slice of the universe's gravitational potential change from then until now? Do stars sink into wells, and do voids rise above the baseline?
 **Possible answers,** written before running any numbers (after recalling the standard formulas):
 (a) the wells deepen about as much as matter clumps, by hundreds of times;
@@ -91,6 +100,21 @@ Copy this for each run:
 **Rough guess of the size:** typical large wells 1e-5 to 3e-5 (of c²), then and now; a cluster's well 3 to 10 times deeper than the dent it grew from; light crossing the changing map shifted by a few parts in a million, with random sign.
 **Expecting:** (b) and (c). **I'm wrong if:** the large-scale map keeps less than 60% or more than 95% of its depth; a cluster's well deepened by more than 20 times; our fading rate
 disagrees with the published measurements by more than three of their standard deviations; or the shift on light passes 1 in 10,000.
+
+**What happened:** (b) and (c), but **one of my limits broke.** The large map keeps 56 to 74% of its depth since the CMB, depending on size, and for waves of 300 to 500 million parsecs that is 56 to 57%, under the 60% I had called "wrong".
+I had counted only the late fading by dark energy (22%). Leftover light, and its pressure on atoms, takes another 5 to 28% between the CMB and redshift 30. Density contrast grows about 700 times meanwhile.
+(d) hardly happens: 2% of places change sign, all of them near zero to begin with. A Coma-like cluster's centre is 8 to 13 times deeper than the dent it grew from (my guess was 3 to 10). A deep void's hill keeps about half its height.
+Voids rise above the baseline, but only about two in three of the emptiest places are above average, because the larger landscape matters more than the void itself.
+The shift on light is 7e-6 on the CMB and at most 6.5e-6 for nearby supernovae: 290 to 770 times too small for the Hubble gap.
+Files: [`days/2026-12-28-gravity-map/`](days/2026-12-28-gravity-map/), [`LEDGER.md`](LEDGER.md).
+**Checked a second way:** our own solver of the basic equations against CAMB at six sizes (within 4%), written because the surprise was in the middle sizes, where the first check, a formula for the largest waves (2%), says nothing;
+the fading rate against six published measurements (chi-square 1.05 for 6 points; 10.5 with no fading; links between the points ignored); the shift on light added up along the path and over the sky (0.3%);
+the share of empty places above average, from the random map (73%) and from a formula (76%). With longer waves included it is 63%, so "about two in three". Poisson's equation gives back CAMB's potential (0.1%).
+**Not checked:** the map uses the simple equations for gentle ripples, so real clusters and empty voids aren't in it. The void and the cluster are ideal round shapes, and the cluster's number is for its very centre. The standard collapse threshold (1.686) and the formula for the largest waves come from
+textbook memory, not from an opened source. The supernova number includes waves far longer than the path, so it's an upper estimate. The A&A paper in the finds wasn't read.
+**Tools:** CAMB installs in seconds through `uv` and the script takes 10 seconds. The arXiv search interface refused most requests today ("Rate exceeded"), so the look at new papers was thinner than usual; ordinary arXiv pages worked.
+A page that is too *wide* makes Chrome shrink the whole PDF, which still passes the two-page test: check that the right margin equals the left one.
+**Next question, and why:** task 5, void clocks. Today's map gives the standard answer's main ingredient: how high voids stand, and how that changed. Question 10 is the first step.
 
 ### Run 3, 2026-12-27, task 3 (finished)
 **First, try to break an earlier result:** rework "gravity's shifts are 25 to 70 times too small for the Hubble gap" with a new script, without opening run 1's script. (The ledger's end numbers were already seen, so

@@ -6,6 +6,8 @@ Every paper, dataset and tool used here. Each report also lists its own sources.
 
 - [KaTeX](https://katex.org) 0.16.11, MIT License (`vendor/katex/LICENSE`): equations
 - [Astropy](https://www.astropy.org): reference values in `physics/`
+- [CAMB](https://camb.info) 2.0.5 (its own licence, not checked): how ripples grow; installed when day 4's script runs, not included here
+- [Pillow](https://python-pillow.org): day 4's map pictures; installed when it runs, not included here
 - [PyMuPDF](https://pymupdf.readthedocs.io), AGPL-3.0: used by `tools/make_pdf.py` to count and picture pages; installed when it runs, not included here
 - Skills by [KalarisLabs](https://github.com/KalarisLabs/research-agent-skills), MIT License (see `.claude/skills/VENDORED.md`)
 
@@ -48,3 +50,11 @@ From 2026-12-27. Title and authors checked on arXiv, and the parts we use read i
 - [Eisenstein & Hu 1998, baryonic features in the matter transfer function](https://arxiv.org/abs/astro-ph/9709112) (eqs. 26 and 28–31)
 - [Pedratti et al. 2026, Coma cluster kinematics with DESI](https://arxiv.org/abs/2603.16706) (mass, radius and scale, from the abstract)
 - [Cadoni et al. 2026, late-time cosmic acceleration from matter inhomogeneities](https://arxiv.org/abs/2611.31374)
+
+From 2026-12-28. Title and authors checked on arXiv, and the parts we use read in the paper, unless marked:
+
+- [Hu & Dodelson 2002, cosmic microwave background anisotropies](https://arxiv.org/abs/astro-ph/0110414) (why potentials stay constant or fade; the shift on light)
+- [Ma & Bertschinger 1995, cosmological perturbation theory](https://arxiv.org/abs/astro-ph/9506072) (the equations of our own solver; eqs. 23, 30, 50, 64 and 98 compared with our code)
+- [Dong et al. 2025, the gravitational potential decay rate, II](https://arxiv.org/abs/2411.12594) (Table 1)
+- [Kovács et al. 2022, high-redshift ISW signal from supervoids](https://arxiv.org/abs/2107.13038) (abstract and introduction)
+- [Lewis, Challinor & Lasenby 2000, the CAMB paper](https://arxiv.org/abs/astro-ph/9911177) (title and authors only)
