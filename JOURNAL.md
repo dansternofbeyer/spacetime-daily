@@ -90,6 +90,18 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 5, 2026-12-29, task 5 (in progress)
+**Question:** Can two flat, quiet regions differ? How far does a clock in an empty void run ahead of one in a galaxy, a cluster or the smooth universe, over the whole age of the universe? And what exactly does "timescape" assume differently, to get billions of years?
+**Possible answers,** written before running any numbers (after sketching formulas on paper):
+(a) standard cosmology: voids lead by about 1 part in 100,000, so some 100,000 years in 13.8 billion; timescape needs a lead tens of thousands of times larger;
+(b) as (a), but even the *sign* of the lead depends on what "now" means: equal gravity-map time, equal age since the start, or equal CMB temperature;
+(c) the standard lead is small only because of the weak-gravity shortcut: an exact solution of Einstein's equations for a deep void gives far more, 0.1% or above;
+(d) unlikely: void clocks run *behind* galaxy clocks by any reasonable comparison.
+**Rough guess of the size:** 1e-5 for a deep void of 30 million parsecs, 1e-4 for a cluster's centre, 0.35 for timescape today.
+**Expecting:** (a) and (b). My guess at the difference in assumptions: standard cosmology gives freely falling clocks one common age and lets voids expand faster; timescape makes the expansion rate common and lets the clocks differ. To be tested against the papers.
+**I'm wrong if:** a ray of light followed through an exact void gives a CMB temperature at its centre that differs from the weak-gravity prediction by more than 10% of the void's height; any standard lead passes 0.1%;
+or the timescape papers don't state that rule, or our rebuild of their clock formula misses their published numbers by more than 2%.
+
 ### Run 4, 2026-12-28, task 4 (finished)
 **Question:** The gravity map, from the CMB to today. Take the CMB as the baseline: how does a slice of the universe's gravitational potential change from then until now? Do stars sink into wells, and do voids rise above the baseline?
 **Possible answers,** written before running any numbers (after recalling the standard formulas):
