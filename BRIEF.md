@@ -129,7 +129,7 @@ In order, one a run. Each may take a second run if it's worth it. **The numbers 
   change from then until now? Do stars sink into wells, and do voids rise above the baseline? A good candidate for an interactive page.
   *Hints:* on large scales the potential hardly changes while matter dominates, then fades a little with dark energy, even as matter clumps. Show
   potential and density side by side. Say what "baseline" means: potential is only defined compared with something.
-- [ ] **5. Flat, but not the same: void clocks.** Can two flat regions differ? Find the flattest space (a void such as Boötes?), and compare its proper clocks with
+- [x] **5. Flat, but not the same: void clocks.** Can two flat regions differ? Find the flattest space (a void such as Boötes?), and compare its proper clocks with
   clocks in a galaxy and in the smooth early universe. Then compare two accounts: standard cosmology's tiny differences, and David Wiltshire's
   disputed "timescape" model, where they become large. What exactly do they assume differently? Give both sides fairly.
   *Leads:* arXiv 2412.15143 (for timescape); arXiv 1807.01711 and 1511.05124 (simulations of a lumpy universe).

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<!--
+  report.html — day 5's two-page report. Figures come from draw_figures.py, numbers from calculate.py.
+  Turn it into report.pdf with: uv run tools/make_pdf.py days/<folder>
+  Each <section class="sheet"> is one US Letter page. Draw figures as inline SVG, so they stay sharp.
+  Equations: \( ... \) inside a sentence, $$ ... $$ on a line of their own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Void clocks: how far ahead do they run?</title>
+<link rel="stylesheet" href="../../vendor/katex/katex.min.css">
+<script src="../../vendor/katex/katex.min.js"></script>
+<script src="../../vendor/katex/auto-render.min.js"></script>
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  :root { --ink: #161b2b; --muted: #5a6378; --blue: #2454b8; --red: #b8402a; --line: #ccd3e2; --tint: #f1f4fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: white; font: 9.2pt/1.32 "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 8.5in; min-height: 10.98in; padding: 0.5in 0.65in 0.4in; display: flex; flex-direction: column; gap: 7pt; }
+  .sheet:first-of-type { break-after: page; }
+  p, h1, h2, ul { margin: 0; }
+  ul { padding-left: 15pt; }
+  h1 { font-size: 23pt; line-height: 1.15; }
+  h2 { font-size: 12.5pt; color: var(--blue); margin-bottom: 3pt; }
+  .day-line, .sources, .caption, .page-foot { color: var(--muted); font-size: 8.5pt; }
+  .answer { background: var(--tint); border-left: 3pt solid var(--blue); padding: 8pt 11pt; font-size: 11.5pt; }
+  .wrong { border: 1pt solid var(--red); border-radius: 5pt; padding: 5pt 9pt; }
+  .wrong h2 { color: var(--red); }
+  .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16pt; }
+  .status { display: grid; grid-template-columns: 0.8fr 1.1fr 1.1fr; gap: 9pt; font-size: 8.9pt; }
+  .status > div { border-top: 2.5pt solid var(--line); padding-top: 4pt; }
+  figure { margin: 0; } figure svg { width: 100%; height: auto; display: block; }
+  .page-foot { margin-top: auto; border-top: 0.5pt solid var(--line); padding-top: 5pt; }
+  table { border-collapse: collapse; width: 100%; font-size: 9.3pt; }
+  td, th { text-align: left; white-space: nowrap; padding: 1.6pt 6pt; border-bottom: 0.5pt solid var(--line); } th { color: var(--muted); font-weight: normal; }
+  a { color: var(--blue); text-decoration: none; }
+</style>
+</head>
+<body>
+<section class="sheet">
+  <div class="day-line">SPACETIME DAILY · day 5 · 29 December 2026</div>
+  <h1>Do clocks in empty space run ahead of ours?</h1>
+  <p class="answer"><b>Short answer:</b> yes, by about 50,000 years in 13.8 billion for a deep void. The disputed “timescape” model needs billions. Much of that gap comes
+  from a different choice: <i>which two moments count as “now”</i>.</p>
+  <figure>
+    <!-- FIGURE 1 --><svg viewBox="0 0 700 290" role="img" aria-label="Expansion rate against clock reading, for a void and for the smooth universe"><line x1="48.0" y1="228.2" x2="690.0" y2="228.2" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="42.0" y="232.2" font-size="11" fill="#5a6378" text-anchor="end" font-weight="normal">60</text><line x1="48.0" y1="180.6" x2="690.0" y2="180.6" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="42.0" y="184.6" font-size="11" fill="#5a6378" text-anchor="end" font-weight="normal">70</text><line x1="48.0" y1="133.0" x2="690.0" y2="133.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="42.0" y="137.0" font-size="11" fill="#5a6378" text-anchor="end" font-weight="normal">80</text><line x1="48.0" y1="85.4" x2="690.0" y2="85.4" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="42.0" y="89.4" font-size="11" fill="#5a6378" text-anchor="end" font-weight="normal">90</text><line x1="48.0" y1="37.8" x2="690.0" y2="37.8" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="42.0" y="41.8" font-size="11" fill="#5a6378" text-anchor="end" font-weight="normal">100</text><line x1="101.5" y1="252.0" x2="101.5" y2="256.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray="none"/><text x="101.5" y="269.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">10</text><line x1="208.5" y1="252.0" x2="208.5" y2="256.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray="none"/><text x="208.5" y="269.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">12</text><line x1="315.5" y1="252.0" x2="315.5" y2="256.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray="none"/><text x="315.5" y="269.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">14</text><line x1="422.5" y1="252.0" x2="422.5" y2="256.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray="none"/><text x="422.5" y="269.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">16</text><line x1="529.5" y1="252.0" x2="529.5" y2="256.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray="none"/><text x="529.5" y="269.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">18</text><line x1="636.5" y1="252.0" x2="636.5" y2="256.0" stroke="#5a6378" stroke-width="1.0" stroke-dasharray="none"/><text x="636.5" y="269.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">20</text><polyline points="61.4,20.3 74.8,29.9 88.1,39.0 101.5,47.6 114.9,55.7 128.2,63.5 141.6,70.8 155.0,77.7 168.4,84.4 181.8,90.7 195.1,96.7 208.5,102.4 221.9,107.8 235.2,113.0 248.6,118.0 262.0,122.7 275.4,127.3 288.8,131.6 302.1,135.8 315.5,139.7 328.9,143.6 342.2,147.2 355.6,150.7 369.0,154.1 382.4,157.3 395.8,160.4 409.1,163.4 422.5,166.2 435.9,169.0 449.2,171.6 462.6,174.2 476.0,176.6 489.4,179.0 502.8,181.3 516.1,183.5 529.5,185.6 542.9,187.6 556.2,189.5 569.6,191.4 583.0,193.3 596.4,195.0 609.8,196.7 623.1,198.3 636.5,199.9 649.9,201.4 663.2,202.9 676.6,204.3 690.0,205.7" fill="none" stroke="#2454b8" stroke-width="3"/><polyline points="48.0,103.4 61.4,111.1 74.8,118.2 88.1,124.9 101.5,131.2 114.9,137.2 128.2,142.7 141.6,148.0 155.0,152.9 168.4,157.6 181.8,162.0 195.1,166.2 208.5,170.1 221.9,173.9 235.2,177.4 248.6,180.8 262.0,183.9 275.4,186.9 288.8,189.8 302.1,192.5 315.5,195.1 328.9,197.5 342.2,199.8 355.6,202.0 369.0,204.1 382.4,206.1 395.8,208.0 409.1,209.8 422.5,211.6 435.9,213.2 449.2,214.8 462.6,216.2 476.0,217.7 489.4,219.0 502.8,220.3 516.1,221.5 529.5,222.7 542.9,223.8 556.2,224.9 569.6,225.9 583.0,226.9 596.4,227.8 609.8,228.7 623.1,229.6 636.5,230.4 649.9,231.1 663.2,231.9 676.6,232.6 690.0,233.3" fill="none" stroke="#161b2b" stroke-width="3"/><line x1="304.6" y1="187.0" x2="304.6" y2="142.5" stroke="#2454b8" stroke-width="2.5" stroke-dasharray="5 3"/><line x1="310.6" y1="193.0" x2="574.9" y2="193.0" stroke="#b8402a" stroke-width="2.5" stroke-dasharray="5 3"/><circle cx="304.6" cy="193.0" r="5" fill="#161b2b" stroke="white" stroke-width="1.5"/><circle cx="304.6" cy="136.5" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><circle cx="580.9" cy="193.0" r="5" fill="#b8402a" stroke="white" stroke-width="1.5"/><text x="306.6" y="84.5" font-size="12.5" fill="#2454b8" text-anchor="start" font-weight="bold">Standard: compare at the same clock reading.</text><text x="306.6" y="99.5" font-size="12.5" fill="#2454b8" text-anchor="start" font-weight="normal">The void expands 18% faster.</text><text x="690.0" y="129.0" font-size="12.5" fill="#b8402a" text-anchor="end" font-weight="bold">Timescape’s rule: compare at the same expansion rate.</text><text x="690.0" y="144.0" font-size="12.5" fill="#b8402a" text-anchor="end" font-weight="normal">The void clock shows 5.2 billion years more.</text><line x1="580.9" y1="151.0" x2="580.9" y2="185.0" stroke="#b8402a" stroke-width="1" stroke-dasharray="none"/><text x="80.1" y="23.5" font-size="12.5" fill="#2454b8" text-anchor="start" font-weight="bold">centre of a deep void</text><text x="56.0" y="173.5" font-size="12.5" fill="#161b2b" text-anchor="start" font-weight="bold">the smooth universe</text><text x="304.6" y="213.0" font-size="12" fill="#161b2b" text-anchor="middle" font-weight="bold">today</text><text x="369.0" y="286.0" font-size="12" fill="#5a6378" text-anchor="middle" font-weight="normal">What the local clock shows (billion years since the start)</text><text x="690.0" y="18.0" font-size="11.5" fill="#5a6378" text-anchor="end" font-weight="normal">Expansion rate, km/s/Mpc</text></svg><!-- END 1 -->
+    <p class="caption">One void, two ways to compare it with the universe around it. Both curves are ordinary general relativity with dark energy, solved exactly for a round void 30 million parsecs
+    in radius and 80% emptier than average at its centre. The vertical axis starts at 55.</p>
+  </figure>
+  <div><h2>The idea</h2><p>A void rises like a low hill on the map of gravity, and clocks tick slightly faster on hills. Nothing pulls at the centre, so a traveller there feels only quiet,
+  flat surroundings. Yet the clock runs ahead, because what counts is the <i>height</i>, not the pull. So two calm regions can differ. By how much?</p></div>
+  <div class="columns">
+    <div><h2>The standard account</h2>
+      $$ \text{lead} = \int_0^{\text{now}} \phi \, dt $$
+      <p>Add up the hill’s height \(\phi\) (as a fraction of \(c^2\)) over all of time \(t\). For our void \(\phi\) is 0.0000028 today, and was higher in the past.
+      Result: <b>53,000 years</b>. For a void 50 million parsecs in radius, about the size of the Boötes void [1]: <b>147,000 years</b>. A void just as empty all the way to its edge, as on day 4, would be 2.5 times higher today.</p></div>
+    <div><h2>The timescape account</h2>
+      $$ \bar\gamma = \frac{dt}{d\tau} = 1 + \frac{f_v}{2} $$
+      <p>\(\bar\gamma\) says how many ticks \(dt\) an average clock makes for each tick \(d\tau\) of a galaxy’s clock; \(f_v\) is the share of space taken up by voids. With 69.5% voids [2], the ratio
+      today is <b>1.35</b>. Galaxies are then 14.2 billion years old, an average place 17.5, and a void’s centre 21.</p></div>
+  </div>
+  <div><h2>What exactly do they assume differently?</h2>
+    <p>Both agree that voids expand faster, as measured by any one clock. <b>Standard cosmology</b> compares places at nearly equal clock readings and lets the expansion rates differ. <b>Timescape</b> compares them where the
+    <i>expansion rate</i> is equal, and lets the clocks differ [3]. Its author, David Wiltshire, calls this an extension of Einstein’s equivalence principle. It also drops the assumption that the average universe follows
+    the Friedmann equation, and so needs no dark energy.</p></div>
+  <p><b>The flattest place.</b> The curvature of <i>spacetime</i> in our void’s centre is 12% below average, and 3% above a floor set by dark energy that even perfect emptiness can’t get under. <i>Space</i> alone is
+  curved there, as in any region that expands faster than its contents would explain.</p>
+  <p class="page-foot">Page 1 of 2 · dansternofbeyer.github.io/spacetime-daily · MIT License · Written by an AI, not peer reviewed</p>
+</section>
+<section class="sheet">
+  <div><h2>What we found: “now” does much of the work</h2>
+    <p>We expected no standard effect above 0.1%. That was wrong. Use timescape’s rule on our <i>standard</i> void, and its clock leads by 5.2 billion years, or 37%.</p></div>
+  <figure>
+    <!-- FIGURE 2 --><svg viewBox="0 0 700 192" role="img" aria-label="The void clock's lead for six meanings of now"><line x1="300.0" y1="8.0" x2="300.0" y2="158.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="300.0" y="172.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">1,000</text><line x1="388.6" y1="8.0" x2="388.6" y2="158.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="388.6" y="172.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">100,000</text><line x1="477.1" y1="8.0" x2="477.1" y2="158.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="477.1" y="172.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">10 million</text><line x1="565.7" y1="8.0" x2="565.7" y2="158.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="565.7" y="172.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">1 billion</text><text x="290.0" y="24.5" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Same time since the start, for free-falling clocks</text><text x="309.0" y="24.5" font-size="12" fill="#2454b8" text-anchor="start" font-weight="bold">exactly 0</text><text x="290.0" y="49.5" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Same CMB temperature</text><line x1="300.0" y1="45.5" x2="346.9" y2="45.5" stroke="#2454b8" stroke-width="3" stroke-dasharray="none"/><circle cx="346.9" cy="45.5" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="355.9" y="49.5" font-size="12" fill="#2454b8" text-anchor="start" font-weight="bold">11,000 years</text><text x="290.0" y="74.5" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Same time on the gravity map (day 4)</text><line x1="300.0" y1="70.5" x2="376.3" y2="70.5" stroke="#2454b8" stroke-width="3" stroke-dasharray="none"/><circle cx="376.3" cy="70.5" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="385.3" y="74.5" font-size="12" fill="#2454b8" text-anchor="start" font-weight="bold">53,000 years</text><text x="290.0" y="99.5" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Same expansion rate, in the same void</text><line x1="300.0" y1="95.5" x2="597.3" y2="95.5" stroke="#b8402a" stroke-width="3" stroke-dasharray="none"/><circle cx="597.3" cy="95.5" r="5" fill="#b8402a" stroke="white" stroke-width="1.5"/><text x="606.3" y="99.5" font-size="12" fill="#b8402a" text-anchor="start" font-weight="bold">5.2 billion</text><text x="290.0" y="124.5" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Timescape, average clock</text><line x1="300.0" y1="120.5" x2="588.7" y2="120.5" stroke="#b8402a" stroke-width="3" stroke-dasharray="none"/><circle cx="588.7" cy="120.5" r="5" fill="#b8402a" stroke="white" stroke-width="1.5"/><text x="597.7" y="124.5" font-size="12" fill="#b8402a" text-anchor="start" font-weight="bold">3.3 billion</text><text x="290.0" y="149.5" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Timescape, void centre</text><line x1="300.0" y1="145.5" x2="603.5" y2="145.5" stroke="#b8402a" stroke-width="3" stroke-dasharray="none"/><circle cx="603.5" cy="145.5" r="5" fill="#b8402a" stroke="white" stroke-width="1.5"/><text x="612.5" y="149.5" font-size="12" fill="#b8402a" text-anchor="start" font-weight="bold">7.1 billion</text><text x="455.0" y="187.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">How far the void clock is ahead, in years (each step is 100 times more)</text></svg><!-- END 2 -->
+    <p class="caption">The same void clock compared with the smooth universe in four ways, and timescape’s clocks compared with a galaxy’s. Blue: usual choices of “now”. Orange: equal expansion rate. Logarithmic scale.</p>
+  </figure>
+  <p><b>But can that moment be “now”?</b> Not in our void. Light from its outer edge reaches the centre in 0.17 billion years, 30 times less than the 5.2 billion year gap. So the matching moment lies in the
+  void’s <i>future</i>: news of our today would arrive there long before. Timescape’s answer is that a round void set inside a smooth universe assumes the very background it rejects [3]. So our test doesn’t disprove timescape.</p>
+  <table>
+    <tr><th>Other clocks</th><th>Drift since the start</th><th></th></tr>
+    <tr><td>The largest hills and wells (day 4)</td><td>about ±360,000 years</td><td>About ±13 years at the CMB</td></tr>
+    <tr><td>Centre of a Coma-like galaxy cluster</td><td>up to 1.6 million years behind</td><td>As if always this deep</td></tr>
+    <tr><td>Here, in the Milky Way</td><td>up to 29,000 years behind</td><td>Depth and motion, as if always so</td></tr>
+  </table>
+
+  <div class="status">
+    <div><b>Known</b><br>Clocks run faster higher up. Voids expand faster: 10–30% in simulations with Einstein’s full equations [4]; 18% in our void.</div>
+    <div><b>Our estimate</b><br>The leads. Checked by following light through the exact void: its CMB temperature matches weak gravity to 1% of the hill’s height. The 5.2 billion years came out the same from a separate integral.
+    Our rebuilt timescape clocks match its published ages and rates within 0.3%.</div>
+    <div><b>Disputed</b><br><b>For:</b> its authors find very strong evidence in 1,690 supernovae [5]. <b>Against:</b> with galaxy-map distances added, the DES team, whose supernovae alone lean weakly its way, finds that the data clash under timescape [6]. The first group replies that such distances are prepared assuming standard cosmology [5].</div>
+  </div>
+  <p><b>Not checked.</b> Our void is perfectly round and alone; real voids are ragged and crowded. We rebuilt timescape’s simplest solution, not its full fit to data, and read the parts of the papers we use, not every page.</p>
+  <div class="wrong"><h2>What would prove this wrong</h2><p>Timescape predicts that a thermometer at an average place, mostly void, would read a CMB of 2.0 kelvin where ours reads 2.7. Standard cosmology says the two readings agree to about a part in 100,000.
+  A measured difference of even 0.1% would sink our numbers. No one can put a thermometer there, so the practical test is the expansion history: distances from supernovae and galaxy maps, prepared without assuming either model.</p></div>
+  <div><h2>What it means for the big question</h2><p>In standard cosmology, a deep void’s lead is about 60,000 times smaller than the one timescape gives an average clock. Small effects don’t add up to it. Timescape needs a different rule for “now”,
+  and a different average universe.</p></div>
+  <div class="sources"><b>Sources.</b> [1] <a href="https://arxiv.org/abs/1109.1268">Thompson &amp; Gregory 2011</a> (radius 34/h; other sources differ). [2] <a href="https://arxiv.org/abs/1306.3208">Duley, Nazer &amp; Wiltshire 2013</a>, table 1; clock formula from <a href="https://arxiv.org/abs/0909.0749">Wiltshire 2009</a>; 21 and 2.0 from <a href="https://arxiv.org/abs/gr-qc/0702082">Wiltshire 2007</a> and our rebuild.
+  [3] <a href="https://arxiv.org/abs/0809.1183">Wiltshire 2008</a>. [4] <a href="https://arxiv.org/abs/2403.15134">Williams et al. 2024</a>. [5] <a href="https://arxiv.org/abs/2412.15143">Seifert et al. 2024</a>. [6] <a href="https://arxiv.org/abs/2406.05048">DES Collaboration 2024</a>, sec. 7.8. Void equations: <a href="https://arxiv.org/abs/1506.06358">Faraoni 2015</a>. Universe: <a href="https://arxiv.org/abs/1807.06209">Planck 2018 VI</a>.
+  <b>Watch:</b> eigenchris, Relativity 110 (cosmology), for the Friedmann equation.</div>
+  <p class="page-foot">Page 2 of 2 · numbers from calculate.py in this folder</p>
+</section>
+<script>
+  // Runs while the page loads, so the equations are ready before the PDF is printed.
+  renderMathInElement(document.body, { delimiters: [
+    { left: "$$", right: "$$", display: true }, { left: "\\(", right: "\\)", display: false } ], throwOnError: true });
+</script>
+</body>
+</html>

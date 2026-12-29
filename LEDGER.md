@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27) and 4 (2026-12-28).
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28) and 5 (2026-12-29).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -67,5 +67,19 @@ Not a new effect to add to the Hubble gap: the big part *is* the expansion, and 
 | Changing potential along the path (ISW), light of nearby supernovae (to z = 0.15) | 6.5e-6 typical (upper estimate: it includes waves far longer than the path) | No, random, though partly shared by all our light | Either | 0.001 | Our estimate, linear theory |
 | The same, on the CMB | 7.0e-6 (19 microkelvin) as a pattern on the sky | No, random by direction | - | - | Our estimate. Already part of standard CMB calculations. Supervoid measurements above it are **disputed** |
 | Depth of the large-scale map | 3.6e-5 typical at the CMB, 2.2e-5 now | Always fading, by 26 to 44% | - | - | Our estimate; late fading rate agrees with measurements (Dong et al. 2025) |
+
+**Added by run 5: clocks, over the age of the universe (13.8 billion years).** Numbers: [`numbers.json`](days/2026-12-29-void-clocks/numbers.json).
+"Share of need" compares with the 3.3 billion years by which timescape's average clock leads a galaxy's.
+
+| Clock | Lead over the smooth universe | Always the same way? | Share of need | Status |
+|---|---|---|---|---|
+| Centre of a deep void, radius 30 Mpc (Boötes-sized, 50 Mpc), same time on the gravity map | 53,000 (147,000) years | Yes, ahead | 2e-5 (4e-5) | Our estimate, checked with an exact solution. A void empty to its edge is 2.5 times higher today |
+| The same void, 30 Mpc, at equal CMB temperature | 11,000 years | No: behind, without dark energy | 3e-6 | Our estimate |
+| The same, for clocks falling freely since the start | 0 | - | 0 | By definition of that "now" |
+| The same, at equal *expansion rate* (timescape's rule) | 5.2 billion years | Yes, ahead | 1.6 | Our estimate. In this void that moment is in its future, so it isn't a "now" |
+| Largest hills and wells | ±360,000 years | No, random | 1e-4 | Our estimate from day 4's map |
+| Centre of a Coma-like cluster | at most 1.6 million years behind | Yes, behind | 5e-4 | Upper bound |
+| Here (Milky Way's depth and our motion) | at most 29,000 years behind | Yes, behind | 9e-6 | Upper bound |
+| Timescape: average clock; void centre, against a galaxy | 3.3; 7.1 billion years | Yes, ahead | 1 | **Disputed** |
 
 **Not in the table yet:** the binding energy of stars, light bending into detours, radiation.

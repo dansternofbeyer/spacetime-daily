@@ -58,3 +58,14 @@ From 2026-12-28. Title and authors checked on arXiv, and the parts we use read i
 - [Dong et al. 2025, the gravitational potential decay rate, II](https://arxiv.org/abs/2411.12594) (Table 1)
 - [Kovács et al. 2022, high-redshift ISW signal from supervoids](https://arxiv.org/abs/2107.13038) (abstract and introduction)
 - [Lewis, Challinor & Lasenby 2000, the CAMB paper](https://arxiv.org/abs/astro-ph/9911177) (title and authors only)
+
+From 2026-12-29. Title and authors checked on arXiv, and the parts we use read in the paper, unless marked:
+
+- [Wiltshire 2007, Cosmic clocks, cosmic variance and cosmic averages](https://arxiv.org/abs/gr-qc/0702082)
+- [Wiltshire 2008, Cosmological equivalence principle and the weak-field limit](https://arxiv.org/abs/0809.1183) (sec. III and IV: the rule of equal expansion rate)
+- [Wiltshire 2009, Average observational quantities in the timescape cosmology](https://arxiv.org/abs/0909.0749) (eqs. 11 to 14 and appendix B)
+- [Duley, Nazer & Wiltshire 2013, Timescape cosmology with radiation fluid](https://arxiv.org/abs/1306.3208) (table 1)
+- [Williams et al. 2024, void statistics in numerical relativity simulations](https://arxiv.org/abs/2403.15134) (abstract)
+- [Thompson & Gregory 2011, the discovery of voids](https://arxiv.org/abs/1109.1268) (size of the Boötes void)
+- [Bentivegna & Bruni 2015, nonlinear inhomogeneity and the cosmic expansion](https://arxiv.org/abs/1511.05124) (abstract)
+- [Macpherson, Price & Lasky 2018, Einstein's Universe](https://arxiv.org/abs/1807.01711) (abstract)

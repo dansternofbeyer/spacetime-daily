@@ -19,11 +19,13 @@ At most 2 a day. Add a line **before** each push, so it's counted in it. The set
 | 2026-12-26 | 2 | 1 | Run 2: galaxy width report, script, ledger, landing page, journal |
 | 2026-12-27 | 3 | 1 | Run 3: small numbers become big, report, script, ledger, landing page, journal |
 | 2026-12-28 | 4 | 1 | Run 4: the gravity map, report, script, ledger, landing page, journal |
+| 2026-12-29 | 5 | 1 | Run 5: void clocks, report, script, ledger, landing page, journal |
 
 ## For the owner
 
 Decisions, and things worth your eye.
 
+- *(run 5)* The network settings also block `articles.adsabs.harvard.edu` (scans of old papers) and `www.osti.gov`. Older papers, such as the Boötes void survey, can only be read there.
 - *(run 4)* Task 4 suggested an interactive page. The PDF shows three moments; a slider through time would show the fading better. If you'd like it, add a note above and a run will build it. Otherwise it waits as open question 8.
 - *(run 4)* The cloud computer's network settings block `www.aanda.org` (the journal A&A) and `camb.info`. Allow them if you want runs to read A&A papers that aren't on arXiv.
 
@@ -39,8 +41,11 @@ Best first. A run with no task left takes the top one.
 6. *(from run 3)* Dense regions have extra room and sparse ones lack it. If we live in a sparse region, how much volume are we missing when we count galaxies, and does that touch the measured lumpiness?
 7. *(from run 3)* The split between motion and room depends on whose rulers are used. Which split does light passing through actually feel? (Feeds task 5, and sharpens question 2.)
 8. *(from run 4)* Build the interactive gravity map: a time slider with density and potential side by side.
-9. *(from run 4)* Supervoids seem to shift the CMB's light about 5 times more than expected, or not at all, depending on the method. Is the difference in how voids are chosen, since choosing the emptiest-looking places favors flukes?
-10. *(from run 4)* Hills and wells differ by about 4e-5, so clocks differ by 20 minutes a year between large regions. Over 13.8 billion years, how different are their ages, and how far is that from what "timescape" needs? (Starts task 5.)
+9. *(from run 5)* Timescape makes the expansion of *matter* equal from place to place. The "uniform expansion" slicing of ordinary theory uses the expansion of the slice itself, which should give clock differences of only about 1e-5. Is that where the two part ways? (Sharpens question 2; not checked with a source.)
+10. *(from run 5)* In standard cosmology a void centre has a slightly *warmer* CMB than outside at equal age, because of dark energy; without dark energy it is cooler. Could that sign ever be measured, through gas clouds in voids?
+11. *(from run 4)* Supervoids seem to shift the CMB's light about 5 times more than expected, or not at all, depending on the method. Is the difference in how voids are chosen, since choosing the emptiest-looking places favors flukes?
+
+Answered by run 5: how different are the ages of hills and wells? About ±360,000 years, some 9,000 times less than timescape's average clock needs. Question 2 is partly answered there too.
 
 Answered by run 1, for the effects it could size: which small effects always push the same way? See [`LEDGER.md`](LEDGER.md).
 
@@ -50,6 +55,7 @@ New ideas from the daily look online, newest first.
 
 | Date | Find and link | Licence | What it could change here | Tried? |
 |---|---|---|---|---|
+| 2026-12-29 | [CMB lensing by cosmic voids from rich clusters, arXiv 2612.27365](https://arxiv.org/abs/2612.27365) (16 December 2026): voids 35 to 70 Mpc/h in radius bend the CMB's light 1.50 ± 0.34 times as much as a standard simulation. Abstract read | Not checked | Tests how high the hills of voids are at the size of day 5's, which sets their clocks | No |
 | 2026-12-28 | [High-redshift cosmic voids traced by DESI quasars, arXiv 2612.27141](https://arxiv.org/abs/2612.27141) (16 December 2026): voids at redshift 1 to 2 bend the CMB's light as the standard model predicts (1.09 ± 0.14 times). Abstract read | Not checked | Tests the *depth* of day 4's hills, at the redshifts where another team saw the shift on light with the wrong sign | No |
 | 2026-12-28 | [Can cosmic voids ease the Hubble tension?, arXiv 2607.20257](https://arxiv.org/abs/2607.20257) (22 July 2026): living in a void would need one 44% empty to explain the gap; the claimed local void isn't that deep. Abstract read | Not checked | Task 6: how big our own surroundings would need to be | No |
 | 2026-12-28 | [A&A 711, A222 (July 2026)](https://doi.org/10.1051/0004-6361/202555705): claims the CMB is warmer behind nearby empty regions (z < 0.03), much stronger than theory allows and with the opposite sign to the standard expectation. Search summary only, the site is blocked here | Not checked | Day 4's "what would prove this wrong", nearby. Needs reading before use | No |
@@ -75,6 +81,7 @@ Ideas tried, and areas nobody has looked at yet.
 | Extra space inside a galaxy, and how it bends its own light | Run 2 | About a part in a million; the galaxy's redshift matters more |
 | Extra room from star to universe | Run 3 | The ratio reaches 1, but as expansion; room stays near 1 in 10,000 |
 | Changing potentials: the gravity map, and light crossing it (ISW) | Run 4 | Same map since the CMB, 26 to 44% shallower; shifts light by about 7 in a million, random sign |
+| Void clocks, and what "now" means | Run 5 | 53,000 years for a deep void; billions only if "now" means equal expansion rate |
 | Binding energy of stars | Not yet | |
 
 ## Runs
@@ -90,7 +97,7 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
-### Run 5, 2026-12-29, task 5 (in progress)
+### Run 5, 2026-12-29, task 5 (finished)
 **Question:** Can two flat, quiet regions differ? How far does a clock in an empty void run ahead of one in a galaxy, a cluster or the smooth universe, over the whole age of the universe? And what exactly does "timescape" assume differently, to get billions of years?
 **Possible answers,** written before running any numbers (after sketching formulas on paper):
 (a) standard cosmology: voids lead by about 1 part in 100,000, so some 100,000 years in 13.8 billion; timescape needs a lead tens of thousands of times larger;
@@ -101,6 +108,22 @@ Copy this for each run:
 **Expecting:** (a) and (b). My guess at the difference in assumptions: standard cosmology gives freely falling clocks one common age and lets voids expand faster; timescape makes the expansion rate common and lets the clocks differ. To be tested against the papers.
 **I'm wrong if:** a ray of light followed through an exact void gives a CMB temperature at its centre that differs from the weak-gravity prediction by more than 10% of the void's height; any standard lead passes 0.1%;
 or the timescape papers don't state that rule, or our rebuild of their clock formula misses their published numbers by more than 2%.
+
+**What happened:** (a) and (b), but **one of my limits broke.** A deep void's centre (radius 30 Mpc, 80% empty at the centre) leads by 53,000 years, 3.8 parts in a million; I had guessed 1e-5. A Boötes-sized one, 50 Mpc, leads by 147,000.
+The lead is 0 at equal free-fall age and 11,000 years at equal CMB temperature. It is 5.2 *billion* years, 37%, at equal expansion rate, in ordinary relativity: far above the 0.1% I had called "wrong".
+That is timescape's rule, stated in its 2008 paper, and it gives a gap of timescape's size (its void centre leads by 7.1 billion, its average clock by 3.3). So my guess at the difference in assumptions held: equal clocks and unequal expansion, or the reverse.
+In our void that moment is not a "now": it is 30 light-crossing times in the void's future. Wiltshire's paper objects to round voids set in a smooth universe, so this doesn't disprove timescape.
+On "flattest": spacetime curvature at the void's centre is 12% below average and 3% above a floor set by dark energy.
+Files: [`days/2026-12-29-void-clocks/`](days/2026-12-29-void-clocks/), [`LEDGER.md`](LEDGER.md).
+**Checked a second way:** light followed through the exact void against weak gravity (they differ by 0.6 to 0.9% of the hill's height, 1.6% for a giant 300 Mpc void); the 5.2 billion years from a separate plain integral (1.3744 both ways);
+the void's 18% faster expansion against 10 to 30% in published simulations (those have no dark energy); timescape's clocks rebuilt by adding up in time and by its closed formula, against published values:
+14.2 (14.2), 17.5 (17.5), ratio 1.348 (1.348), dressed rate 61.6 (61.7), and for 2007 14.7 (14.7), 18.6 (18.6), 62.0 (62.0).
+**Not checked:** the void is round and alone, and its shape is our choice: day 4's box-shaped void with the same contrast is 2.5 times higher. The cluster and Milky Way numbers are upper bounds at constant depth. "±13 years at the CMB" is a one-line estimate.
+We used timescape's simple "tracker" solution, not its full fit. The supernova dispute was read, not reworked. The size of the Boötes void comes from a historical review (34/h Mpc); a search summary of the 1987 survey says 62 Mpc, and we couldn't open it.
+The spacetime curvature numbers use the standard formula for a smooth universe from textbook memory. The simulation papers 1807.01711 and 1511.05124 were read as abstracts only.
+**Tools:** nothing to install. arXiv PDFs and its search interface worked. Page 2 was too wide once more: table cells with `nowrap` push past the margin.
+**Next question, and why:** task 6, redshift errors and the Hubble constant. Clocks turned out not to be the missing piece in standard cosmology, so back to the shifts on light, with real supernova redshifts (question 3).
+**Run 6 is a third run,** so it starts by trying to break an earlier result. Suggestion: day 4's fading of the map, or today's 53,000 years.
 
 ### Run 4, 2026-12-28, task 4 (finished)
 **Question:** The gravity map, from the CMB to today. Take the CMB as the baseline: how does a slice of the universe's gravitational potential change from then until now? Do stars sink into wells, and do voids rise above the baseline?
