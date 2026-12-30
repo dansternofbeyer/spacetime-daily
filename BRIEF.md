@@ -133,7 +133,7 @@ In order, one a run. Each may take a second run if it's worth it. **The numbers 
   clocks in a galaxy and in the smooth early universe. Then compare two accounts: standard cosmology's tiny differences, and David Wiltshire's
   disputed "timescape" model, where they become large. What exactly do they assume differently? Give both sides fairly.
   *Leads:* arXiv 2412.15143 (for timescape); arXiv 1807.01711 and 1511.05124 (simulations of a lumpy universe).
-- [ ] **6. Redshift errors and the Hubble constant.** How large a shift in measured redshifts would move the Hubble constant enough to matter? Compare it with
+- [x] **6. Redshift errors and the Hubble constant.** How large a shift in measured redshifts would move the Hubble constant enough to matter? Compare it with
   every gravitational contribution, including the one from our own surroundings. Also answer the owner's question: does a denser early
   universe add a *gravitational* redshift to very old light?
   *Hints:* where density is the same everywhere there is no "uphill" to climb, and the density is already in the expansion redshift. Don't count it twice.

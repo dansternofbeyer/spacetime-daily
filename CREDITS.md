@@ -69,3 +69,11 @@ From 2026-12-29. Title and authors checked on arXiv, and the parts we use read i
 - [Thompson & Gregory 2011, the discovery of voids](https://arxiv.org/abs/1109.1268) (size of the Boötes void)
 - [Bentivegna & Bruni 2015, nonlinear inhomogeneity and the cosmic expansion](https://arxiv.org/abs/1511.05124) (abstract)
 - [Macpherson, Price & Lasky 2018, Einstein's Universe](https://arxiv.org/abs/1807.01711) (abstract)
+
+From 2026-12-30. Title and authors checked on arXiv, and the parts we use read in the paper, unless marked:
+
+- [Carr et al. 2022, the Pantheon+ redshifts and peculiar velocities](https://arxiv.org/abs/2112.01471) (figures 3 and 13, and the table of variations). We store only counts per redshift bin, read from figure 3
+- [Keenan, Barger & Cowie 2013, a 300 megaparsec under-density](https://arxiv.org/abs/1304.2884) (abstract)
+- [Moretti, Frusciante & Verza 2026, can cosmic voids ease the Hubble tension?](https://arxiv.org/abs/2607.20257) (abstract and section 3.3)
+- [Banik, Nájera & Desmond 2026, the gravitational potential from DESI](https://arxiv.org/abs/2606.02712) (abstract, introduction and parts of the text)
+- [Bunn & Hogg 2009, the kinematic origin of the cosmological redshift](https://arxiv.org/abs/0808.1081) (abstract and introduction)

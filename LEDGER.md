@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28) and 5 (2026-12-29).
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28), 5 (2026-12-29) and 6 (2026-12-30).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -81,5 +81,21 @@ Not a new effect to add to the Hubble gap: the big part *is* the expansion, and 
 | Centre of a Coma-like cluster | at most 1.6 million years behind | Yes, behind | 5e-4 | Upper bound |
 | Here (Milky Way's depth and our motion) | at most 29,000 years behind | Yes, behind | 9e-6 | Upper bound |
 | Timescape: average clock; void centre, against a galaxy | 3.3; 7.1 billion years | Yes, ahead | 1 | **Disputed** |
+
+**Added by run 6: the need with real redshifts, and a large local void.** Numbers: [`numbers.json`](days/2026-12-30-redshift-errors/numbers.json).
+The need for the Hubble gap is now **0.0038** (0.0036 to 0.0038), from 777 real supernova redshifts read off a published figure. It replaces the guessed 0.0053 above: multiply the older "share of need" values for redshift shifts by 1.4.
+One km/s/Mpc takes 0.0006. The shares below use 0.0038.
+
+| Effect | Size | Always the same way? | Pushes | Share of need | Status |
+|---|---|---|---|---|---|
+| Gravity of the claimed 300 Mpc void (30% empty), seen from its centre | at most 3.5e-4 (0.56 km/s/Mpc) | Yes (redder) | Toward | 0.09 | The void is **disputed**; upper estimate, ours |
+| Outflow in the same void | 5.6% faster expansion inside; 0.0039 at its edge | Yes | Toward, inside the void only | 0.6 of the 9% gap | As above. The whole gap needs 44% empty (published, and ours) |
+| Our surroundings, 95% of places | ±4e-5 (0.06 km/s/Mpc) | Depends on place | Either | 0.011 | Published size, our conversion |
+| All earlier gravity shifts lined up | 7.5e-5 | - | Toward | 0.02 (50 times too small) | Reworked from run 1 |
+| Any shift shared by supernovae out to z = 0.59 | not much above 4e-4 | - | - | 0.1 | Our estimate, from a published plot read by eye |
+| Extra gravitational redshift from the dense, *even* early universe | 0 beyond the expansion | - | - | 0 | Already counted in the expansion redshift |
+| Clumps at the CMB | 1.2e-5 | No, random | - | - | Our estimate; they are the CMB's warm and cool spots |
+
+**Checked by run 6:** day 5's 53,000 years, reworked with Newton's gravity: 52,900.
 
 **Not in the table yet:** the binding energy of stars, light bending into detours, radiation.

@@ -1,0 +1,130 @@
+{
+ "redshift": {
+  "sample": {
+   "points_in_figure": 2427,
+   "points_in_range": 777,
+   "mean_redshift": 0.05961714129070788,
+   "median_redshift": 0.04428835472757184
+  },
+  "need_real_shift": 0.0037710371736366837,
+  "need_measuring_error": 0.0036297637517887682,
+  "need_real_shift_unweighted": 0.0036252065555908634,
+  "need_at_nearest": 0.0019436854688511492,
+  "need_at_farthest": 0.012902448535433353,
+  "need_if_mean_redshift_0.055": 0.0035670725895731365,
+  "h0_nearest_and_farthest_if_shared": [
+   80.34236547471397,
+   69.07130119171318
+  ],
+  "need_for_1_km_s_mpc": 0.000624602163768393,
+  "h0_change": {
+   "our_well_and_motion": -0.0033557884333252908,
+   "changing_wells_on_the_way": 0.010387230354541643,
+   "supernovae_deep_in_clusters": 0.0527393364154618,
+   "our_surroundings_95_percent": 0.06392780353149508
+  },
+  "share_of_need": {
+   "our_well_and_motion": 0.0005568759742494976,
+   "changing_wells_on_the_way": 0.0017236637298198734,
+   "supernovae_deep_in_clusters": 0.00875090816677782,
+   "our_surroundings_95_percent": 0.010607161414276145
+  },
+  "times_too_small_lined_up": 50.21354425614758,
+  "checks": {
+   "carr_shift_ours": 0.06669697035941424,
+   "carr_shift_published": [
+    0.06,
+    0.05
+   ],
+   "fake_supernovae_true_67.4_fitted": 73.49747711546826
+  }
+ },
+ "voids": {
+  "radius_claimed_mpc": 311.5727002967359,
+  "distance_z0.15_mpc": 642.9993677620852,
+  "claimed": {
+   "depth": -0.3,
+   "extra_expansion": 0.05609816278706292,
+   "outflow_at_edge": 0.0039295899115925105,
+   "gravity": 0.000347768510707549,
+   "gravity_if_out_to_z0.15": 0.0014811278593923538,
+   "h0_change_gravity": 0.5563158174037708,
+   "gravity_share_of_need": 0.09222091819693484
+  },
+  "needed": {
+   "depth": -0.44,
+   "extra_expansion": 0.08522262655011126,
+   "outflow_at_edge": 0.005969713746275553,
+   "gravity": 0.0005100604823710718,
+   "gravity_if_out_to_z0.15": 0.0021723208604421188,
+   "gravity_share_of_need": 0.13525734668883777
+  },
+  "depth_needed_ours": -0.4417788079332211,
+  "depth_needed_published": -0.442
+ },
+ "splits": {
+  "matter_only": {
+   "exact": 0.10803324099723212,
+   "us": {
+    "motion": 0.11114214730086625,
+    "gravity": -0.0025000000000000005,
+    "total": 0.10836429193261421
+   },
+   "galaxy": {
+    "motion": 0.10554159678513342,
+    "gravity": 0.0025000000000000005,
+    "total": 0.10830545077709619
+   }
+  },
+  "today": {
+   "exact": 0.10252599194780677,
+   "us": {
+    "motion": 0.09966968913500862,
+    "gravity": 0.0026375000000000005,
+    "total": 0.10257006794010226
+   },
+   "galaxy": {
+    "motion": 0.10554159678513342,
+    "gravity": -0.0026375000000000005,
+    "total": 0.1026257308236127
+   }
+  },
+  "leftover_shrinks_by": {
+   "us_1.0": 8.224270968078297,
+   "us_0.315": 7.635459242367723,
+   "galaxy_1.0": 8.062590848718495,
+   "galaxy_0.315": 8.190546870721498
+  }
+ },
+ "early": {
+  "density_then_over_now": 1298596571,
+  "age_at_cmb_years": 371197.72572674387,
+  "age_z10_billion_years": 0.4700985883244951,
+  "stretch_from_cmb_to_z10": 99.18181818181819,
+  "stretch_since": 11,
+  "clump_shift": 1.2e-05,
+  "clump_shift_microkelvin": 32.706,
+  "uniform_extra_shift_allowed": {
+   "measured": -0.001,
+   "error": 0.007,
+   "void_model": 0.0084
+  }
+ },
+ "break_day5": {
+  "lead_years": 52926.84303998275,
+  "height_today": 2.8434878090753666e-06,
+  "day5_lead_years": 52963,
+  "day5_height": 2.845e-06,
+  "convergence_450_shells": 52852.81940836462
+ },
+ "range_test": {
+  "h0_change_predicted": -3.0553563242110613,
+  "h0_change_published_by_eye": 0.41,
+  "published_error_by_eye": 0.12,
+  "published_band_by_eye": [
+   -0.06,
+   0.98
+  ],
+  "largest_shift_allowed": 0.00038468369543455405
+ }
+}

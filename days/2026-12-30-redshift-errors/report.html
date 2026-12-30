@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!--
+  report.html — day 6's two-page report. Figures come from draw_figures.py, numbers from calculate.py.
+  Turn it into report.pdf with: uv run tools/make_pdf.py days/<folder>
+  Each <section class="sheet"> is one US Letter page. Draw figures as inline SVG, so they stay sharp.
+  Equations: \( ... \) inside a sentence, $$ ... $$ on a line of their own.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Can redshift errors explain the Hubble gap?</title>
+<link rel="stylesheet" href="../../vendor/katex/katex.min.css">
+<script src="../../vendor/katex/katex.min.js"></script>
+<script src="../../vendor/katex/auto-render.min.js"></script>
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  :root { --ink: #161b2b; --muted: #5a6378; --blue: #2454b8; --red: #b8402a; --line: #ccd3e2; --tint: #f1f4fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: white; font: 9.2pt/1.32 "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { width: 8.5in; min-height: 10.98in; padding: 0.5in 0.65in 0.4in; display: flex; flex-direction: column; gap: 6pt; }
+  .sheet:first-of-type { break-after: page; }
+  p, h1, h2, ul { margin: 0; }
+  ul { padding-left: 15pt; }
+  h1 { font-size: 23pt; line-height: 1.15; }
+  h2 { font-size: 12.5pt; color: var(--blue); margin-bottom: 3pt; }
+  .day-line, .sources, .caption, .page-foot { color: var(--muted); font-size: 8.5pt; }
+  .answer { background: var(--tint); border-left: 3pt solid var(--blue); padding: 8pt 11pt; font-size: 11.5pt; }
+  .wrong { border: 1pt solid var(--red); border-radius: 5pt; padding: 5pt 9pt; }
+  .wrong h2 { color: var(--red); }
+  .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16pt; }
+  .status { display: grid; grid-template-columns: 1.1fr 0.8fr 1.1fr; gap: 9pt; font-size: 8.9pt; }
+  .status > div { border-top: 2.5pt solid var(--line); padding-top: 4pt; }
+  figure { margin: 0; } figure svg { width: 100%; height: auto; display: block; }
+  .page-foot { margin-top: auto; border-top: 0.5pt solid var(--line); padding-top: 5pt; }
+  table { border-collapse: collapse; width: 100%; font-size: 9.3pt; }
+  td, th { text-align: left; white-space: nowrap; padding: 1.6pt 6pt; border-bottom: 0.5pt solid var(--line); } th { color: var(--muted); font-weight: normal; }
+  a { color: var(--blue); text-decoration: none; }
+</style>
+</head>
+<body>
+<section class="sheet">
+  <div class="day-line">SPACETIME DAILY · day 6 · 30 December 2026</div>
+  <h1>Can redshift errors explain the Hubble gap?</h1>
+  <p class="answer"><b>Short answer:</b> it would take a shared error of about 0.004, and that isn’t much. But all of gravity’s known shifts, lined up, are 50 times smaller,
+  and real supernovae don’t show the pattern such an error would leave. The dense early universe adds no extra gravitational redshift either: it is already in the expansion.</p>
+  <figure>
+    <!-- FIGURE 1 --><svg viewBox="0 0 700 211" role="img" aria-label="Gravitational redshift shifts against the shift needed"><line x1="250.0" y1="30.0" x2="250.0" y2="175.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="250.0" y="189.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">1 in a million</text><line x1="335.0" y1="30.0" x2="335.0" y2="175.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="335.0" y="189.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">10</text><line x1="420.0" y1="30.0" x2="420.0" y2="175.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="420.0" y="189.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">100</text><line x1="505.0" y1="30.0" x2="505.0" y2="175.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="505.0" y="189.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">1,000</text><line x1="590.0" y1="30.0" x2="590.0" y2="175.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="590.0" y="189.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">10,000</text><line x1="554.0" y1="24.0" x2="554.0" y2="175.0" stroke="#b8402a" stroke-width="2.5" stroke-dasharray="none"/><text x="554.0" y="16.0" font-size="12" fill="#b8402a" text-anchor="middle" font-weight="bold">needed for the Hubble gap</text><text x="240.0" y="56.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Centre of a claimed 300 Mpc void*</text><line x1="250.0" y1="52.0" x2="466.0" y2="52.0" stroke="#2454b8" stroke-width="3" stroke-dasharray="none"/><circle cx="466.0" cy="52.0" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="690.0" y="56.0" font-size="12" fill="#2454b8" text-anchor="end" font-weight="bold">up to +0.56</text><text x="240.0" y="83.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Our surroundings (95% of places)</text><line x1="250.0" y1="79.0" x2="386.2" y2="79.0" stroke="#2454b8" stroke-width="3" stroke-dasharray="none"/><circle cx="386.2" cy="79.0" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="690.0" y="83.0" font-size="12" fill="#2454b8" text-anchor="end" font-weight="bold">±0.06</text><text x="240.0" y="110.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Supernovae, if all sat deep in clusters</text><line x1="250.0" y1="106.0" x2="379.1" y2="106.0" stroke="#2454b8" stroke-width="3" stroke-dasharray="none"/><circle cx="379.1" cy="106.0" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="690.0" y="110.0" font-size="12" fill="#2454b8" text-anchor="end" font-weight="bold">up to +0.05</text><text x="240.0" y="137.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Wells changing while light crosses</text><line x1="250.0" y1="133.0" x2="319.1" y2="133.0" stroke="#2454b8" stroke-width="3" stroke-dasharray="none"/><circle cx="319.1" cy="133.0" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="690.0" y="137.0" font-size="12" fill="#2454b8" text-anchor="end" font-weight="bold">±0.01</text><text x="240.0" y="164.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Our own well and motion</text><line x1="250.0" y1="160.0" x2="277.4" y2="160.0" stroke="#2454b8" stroke-width="3" stroke-dasharray="none"/><circle cx="277.4" cy="160.0" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="690.0" y="164.0" font-size="12" fill="#2454b8" text-anchor="end" font-weight="bold">−0.003</text><text x="690.0" y="36.0" font-size="11" fill="#5a6378" text-anchor="end" font-weight="normal">H0 moves by</text><text x="420.0" y="205.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">Shift of redshift, in millionths (each step is 10 times more)</text></svg><!-- END 1 -->
+    <p class="caption">Each step to the right is 10 times larger. *Disputed; upper estimate for a round void 30% emptier than average, 312 Mpc in radius [1, 2]. “Up to” and ±: the most it could do, and random in sign.
+    Needed: 6.1 km/s/Mpc, from 67.4 (early universe [3]) to 73.5 (nearby [4]).</p>
+  </figure>
+  <div><h2>The idea</h2><p>Nearby and early-universe measurements of today’s expansion rate, \(H_0\), disagree by 9%: the Hubble gap. Nearby, astronomers compare how far a supernova is (from its brightness) with how much its light is stretched (its redshift, \(z\)).
+  If every redshift were slightly too large, for example because we sit on a hill of gravity and all light climbs to reach us, every galaxy would seem to recede too fast, and \(H_0\) would come out too high.</p></div>
+  <div><h2>The equation</h2>
+    $$ \frac{H_0^{\text{measured}}}{H_0^{\text{true}}} = \frac{D(z)}{D(z-s)} \approx 1 + \frac{s}{z} $$
+    <p>\(s\) is the shift hidden in every redshift, and \(D(z)\) is the distance that belongs to redshift \(z\) (from the same model on top and bottom). It says: a fixed error hurts most where the redshift itself is small. At \(z = 0.0233\), the
+    nearest supernovae used, 0.0019 would be enough. At \(z = 0.15\), the farthest, it takes 0.013.</p></div>
+  <div class="columns">
+    <div><h2>With real supernovae</h2><p>Day 1 had to guess how the supernovae are spread. Today we read 777 real redshifts off a published chart [5]. The need becomes <b>0.0038</b> (0.0036 to 0.0038, depending on how they are weighted),
+    inside day 1’s range of 0.0019 to 0.0079. <b>Not checked:</b> these come before the team’s quality cuts; 277 supernovae are used for \(H_0\).</p></div>
+    <div><h2>What if we live in a void?</h2><p>A void pushes twice: its matter flows <i>outward</i>, and its centre is a <i>hill</i>. For the claimed void, the outflow makes space inside expand 5.6% faster, over half the gap of 9%.
+    Its gravity gives at most a tenth of the need. At the void’s edge, outflow shifts light 11 times more than gravity does.</p></div>
+  </div>
+  <p>Standard cosmology hardly allows a void this large and deep, and explaining the whole gap would need one 44% empty [2]. We get the same 44% from our own calculation. Supernovae beyond its edge would not be affected by the outflow.</p>
+  <p><b>Day 5, tested again.</b> We reworked the void clock’s lead with falling shells and Newton’s gravity: 52,900 years, against 53,000. It holds.</p>
+  <p class="page-foot">Page 1 of 2 · dansternofbeyer.github.io/spacetime-daily · MIT License · Written by an AI, not peer reviewed</p>
+</section>
+<section class="sheet">
+  <div><h2>What we found: the error would leave a trace</h2>
+    <p>A shared shift fades in importance with distance. If it caused the gap, nearby supernovae would give \(H_0\) = 80 and the farthest ones 69, and adding even farther ones would pull the average down.
+    The Pantheon+ team has published that test, for another purpose [5]:</p></div>
+  <figure>
+    <!-- FIGURE 3 --><svg viewBox="0 0 700 110" role="img" aria-label="Predicted and published change of H0 when farther supernovae are added"><rect x="518.3" y="48.0" width="81.1" height="20" fill="#dfe6f6"/><line x1="289.0" y1="10.0" x2="289.0" y2="76.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="289.0" y="90.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">−3</text><line x1="367.0" y1="10.0" x2="367.0" y2="76.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="367.0" y="90.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">−2</text><line x1="445.0" y1="10.0" x2="445.0" y2="76.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="445.0" y="90.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">−1</text><line x1="523.0" y1="10.0" x2="523.0" y2="76.0" stroke="#161b2b" stroke-width="1.0" stroke-dasharray="none"/><text x="523.0" y="90.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0</text><line x1="601.0" y1="10.0" x2="601.0" y2="76.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="601.0" y="90.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">+1</text><text x="240.0" y="30.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">If one shared shift made the gap</text><line x1="523.0" y1="26.0" x2="284.7" y2="26.0" stroke="#b8402a" stroke-width="3" stroke-dasharray="none"/><circle cx="284.7" cy="26.0" r="5" fill="#b8402a" stroke="white" stroke-width="1.5"/><text x="294.7" y="19.0" font-size="12" fill="#b8402a" text-anchor="start" font-weight="bold">−3.1</text><text x="240.0" y="62.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="normal">Real supernovae (published)</text><line x1="545.6" y1="58.0" x2="564.3" y2="58.0" stroke="#2454b8" stroke-width="2.5" stroke-dasharray="none"/><circle cx="555.0" cy="58.0" r="5" fill="#2454b8" stroke="white" stroke-width="1.5"/><text x="607.4" y="62.0" font-size="12" fill="#2454b8" text-anchor="start" font-weight="bold">+0.4</text><text x="445.0" y="105.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">Change of H0, in km/s/Mpc, when supernovae from z = 0.15 to 0.59 are added</text></svg><!-- END 3 -->
+    <p class="caption">Blue: read by eye from their figure 13. Pale band: the result if matter makes up 25% to 35% of the universe.</p>
+  </figure>
+  <p>It goes slightly <i>up</i>, not down. By our estimate, a shift shared by all of them can’t be much larger than 0.0004, a tenth of the need, whatever causes it, if near and far supernovae are equally well measured. An effect that only touches nearby light, like a void’s outflow, escapes this test.</p>
+  <div><h2>Does a denser early universe redden old light by gravity?</h2>
+    <p>Yes, in one sense, but it is already counted. Density sets how fast space expands, and the expansion stretches light. Light from the CMB was stretched 1,091 times, and a factor of 99 of that came in the first 0.47 billion years, when the universe was densest.
+    Could a <i>gravitational</i> part be split off? Try it for one galaxy in a universe filled only with matter:</p></div>
+  <figure>
+    <!-- FIGURE 2 --><svg viewBox="0 0 700 158" role="img" aria-label="One redshift split into motion and gravity in two ways"><line x1="190.0" y1="22.0" x2="190.0" y2="124.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="190.0" y="138.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0.100</text><line x1="262.3" y1="22.0" x2="262.3" y2="124.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="262.3" y="138.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0.102</text><line x1="334.6" y1="22.0" x2="334.6" y2="124.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="334.6" y="138.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0.104</text><line x1="406.9" y1="22.0" x2="406.9" y2="124.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="406.9" y="138.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0.106</text><line x1="479.2" y1="22.0" x2="479.2" y2="124.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="479.2" y="138.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0.108</text><line x1="551.5" y1="22.0" x2="551.5" y2="124.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="551.5" y="138.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0.110</text><line x1="623.8" y1="22.0" x2="623.8" y2="124.0" stroke="#ccd3e2" stroke-width="1.0" stroke-dasharray="none"/><text x="623.8" y="138.0" font-size="10.5" fill="#5a6378" text-anchor="middle" font-weight="normal">0.112</text><text x="180.0" y="44.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="bold">We are the centre</text><text x="180.0" y="59.0" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">light falls to us: blueshift</text><rect x="190.0" y="32.0" width="402.8" height="14" fill="#2454b8"/><text x="198.0" y="43.0" font-size="11" fill="white" text-anchor="start" font-weight="bold">motion 0.1111</text><rect x="492.4" y="49.0" width="100.4" height="14" fill="#b8402a"/><text x="598.8" y="60.0" font-size="11" fill="#b8402a" text-anchor="start" font-weight="bold">gravity −0.0025</text><text x="180.0" y="92.0" font-size="12" fill="#161b2b" text-anchor="end" font-weight="bold">The galaxy is the centre</text><text x="180.0" y="107.0" font-size="10.5" fill="#5a6378" text-anchor="end" font-weight="normal">light climbs out: redshift</text><rect x="190.0" y="80.0" width="200.4" height="14" fill="#2454b8"/><text x="198.0" y="91.0" font-size="11" fill="white" text-anchor="start" font-weight="bold">motion 0.1055</text><rect x="390.4" y="97.0" width="99.9" height="14" fill="#b8402a"/><text x="384.4" y="108.0" font-size="11" fill="#b8402a" text-anchor="end" font-weight="bold">gravity +0.0025</text><line x1="480.4" y1="18.0" x2="480.4" y2="124.0" stroke="#161b2b" stroke-width="2" stroke-dasharray="5 3"/><text x="480.4" y="12.0" font-size="11.5" fill="#161b2b" text-anchor="middle" font-weight="bold">what the expansion gives: 0.1080</text><text x="425.0" y="153.0" font-size="11" fill="#5a6378" text-anchor="middle" font-weight="normal">Redshift of one galaxy (the axis starts at 0.100, not at zero)</text></svg><!-- END 2 -->
+    <p class="caption">A galaxy a tenth of a Hubble length away (the Hubble length is \(c/H_0\)). Totals agree to 0.0003, the size of the next term, left out here. With today’s dark energy, gravity’s signs swap.</p>
+  </figure>
+  <p>Where density is the same everywhere, there is no uphill. Choose us as the centre, and gravity makes the light bluer; choose the galaxy, and it makes it redder. Motion makes up the difference.
+  So adding a “density redshift” on top would count it twice. Only <b>clumps</b> leave their own mark: about 1 part in 100,000 on the CMB, seen as its warm and cool spots.</p>
+  <div class="status">
+    <div><b>Known</b><br>Small shared errors matter [6]. The team’s own test shift of 0.00004 moves \(H_0\) by 0.05 to 0.06 [5]; our formula gives 0.07. Redshifts can be read as motion or gravity, depending on the observers chosen [7].</div>
+    <div><b>Our estimate</b><br>The need, the void’s gravity, the 0.0004 limit. Checked with made-up supernovae: a true 67.4 with our shift added is measured as 73.5.</div>
+    <div><b>Disputed</b><br><b>For</b> a big void: galaxy counts [1], and a team that finds its hill can’t be excluded with distant data (−0.1 ± 0.7%, against 0.84% expected with modified gravity) [8]. <b>Against:</b> it isn’t deep enough [2].</div>
+  </div>
+  <div class="wrong"><h2>What would prove this wrong</h2><p>\(H_0\) falling steadily as farther supernovae are added, by 3 km/s/Mpc from \(z\) = 0.15 to 0.59. Or a shared shift well above 0.0004 in distant galaxy maps, which can’t see one that small yet [8].</p></div>
+  <div><h2>What it means for the big question</h2><p>Gravity’s small shifts don’t add up to the Hubble gap, even with a disputed void’s hill included. Redshift errors stay worth watching: 0.0005 already moves \(H_0\) by 1%.</p></div>
+  <div class="sources"><b>Sources.</b> [1] <a href="https://arxiv.org/abs/1304.2884">Keenan, Barger &amp; Cowie 2013</a>. [2] <a href="https://arxiv.org/abs/2607.20257">Moretti et al. 2026</a>. [3] <a href="https://arxiv.org/abs/1807.06209">Planck 2018 VI</a>. [4] <a href="https://arxiv.org/abs/2510.23823">H0DN 2026</a>.
+  [5] <a href="https://arxiv.org/abs/2112.01471">Carr et al. 2022</a>, figs. 3 and 13, table of variations. [6] <a href="https://arxiv.org/abs/1907.12639">Davis et al. 2019</a>. [7] <a href="https://arxiv.org/abs/0808.1081">Bunn &amp; Hogg 2009</a>. [8] <a href="https://arxiv.org/abs/2606.02712">Banik et al. 2026</a>.
+  Surroundings: <a href="https://arxiv.org/abs/1504.00718">Wojtak et al. 2015</a>. Other shifts: days 1 and 4. <b>Watch:</b> eigenchris, Relativity 110 (cosmology).</div>
+  <p class="page-foot">Page 2 of 2 · numbers from calculate.py in this folder</p>
+</section>
+<script>
+  // Runs while the page loads, so the equations are ready before the PDF is printed.
+  renderMathInElement(document.body, { delimiters: [
+    { left: "$$", right: "$$", display: true }, { left: "\\(", right: "\\)", display: false } ], throwOnError: true });
+</script>
+</body>
+</html>

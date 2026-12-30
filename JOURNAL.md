@@ -20,11 +20,13 @@ At most 2 a day. Add a line **before** each push, so it's counted in it. The set
 | 2026-12-27 | 3 | 1 | Run 3: small numbers become big, report, script, ledger, landing page, journal |
 | 2026-12-28 | 4 | 1 | Run 4: the gravity map, report, script, ledger, landing page, journal |
 | 2026-12-29 | 5 | 1 | Run 5: void clocks, report, script, ledger, landing page, journal |
+| 2026-12-30 | 6 | 1 | Run 6: redshift errors and the Hubble gap, report, scripts, ledger, landing page, journal |
 
 ## For the owner
 
 Decisions, and things worth your eye.
 
+- *(run 6)* The network settings also block `vizier.cds.unistra.fr` and `zenodo.org`, where astronomers publish their data tables. Allowing them would let runs use real tables. The Pantheon+ team's own table is on GitHub, outside this project's repository, so it wasn't opened; this run read the redshifts off a published figure instead.
 - *(run 5)* The network settings also block `articles.adsabs.harvard.edu` (scans of old papers) and `www.osti.gov`. Older papers, such as the Boötes void survey, can only be read there.
 - *(run 4)* Task 4 suggested an interactive page. The PDF shows three moments; a slider through time would show the fading better. If you'd like it, add a note above and a run will build it. Otherwise it waits as open question 8.
 - *(run 4)* The cloud computer's network settings block `www.aanda.org` (the journal A&A) and `camb.info`. Allow them if you want runs to read A&A papers that aren't on arXiv.
@@ -35,7 +37,7 @@ Best first. A run with no task left takes the top one.
 
 1. *(from run 1)* The stretched Cepheid pulses were overlooked until 2019 and are now corrected. What else grows with redshift, and is it corrected too? Start with the Cepheid color effects (0.6% with the pulses).
 2. *(from run 1)* What exactly makes the effect of lumps jump from under 0.0001 to 15% in small regions when time is sliced differently, and which slicing matches what a telescope measures? (Feeds task 5.)
-3. *(from run 1)* What are the real redshifts of the Hubble-flow supernovae? The Pantheon+ team publishes them. That would turn "25 to 70 times too small" into one number. (Feeds task 6. Lead from run 3: arXiv 2612.12937 uses the public SH0ES and Pantheon+ files.)
+3. *(from run 6)* A shared redshift shift would make H0 fall as farther supernovae are added, and it doesn't. Which *other* proposed causes of the gap leave a trace with distance, and which can hide? Outflow from a void should show as a step near its edge.
 4. *(from run 2)* Dark matter surveys use the apparent *sizes* of galaxies too. Does the redshift effect of a galaxy's own surroundings bias them, given that it always has the same sign inside clusters? (Published lead: Doppler lensing, arXiv 1401.3694.)
 5. *(from run 2)* The ruler and the telescope test two different parts of gravity (space and time). Could comparing rotation with light bending in one galaxy show whether they are equal, and has it been done?
 6. *(from run 3)* Dense regions have extra room and sparse ones lack it. If we live in a sparse region, how much volume are we missing when we count galaxies, and does that touch the measured lumpiness?
@@ -44,6 +46,10 @@ Best first. A run with no task left takes the top one.
 9. *(from run 5)* Timescape makes the expansion of *matter* equal from place to place. The "uniform expansion" slicing of ordinary theory uses the expansion of the slice itself, which should give clock differences of only about 1e-5. Is that where the two part ways? (Sharpens question 2; not checked with a source.)
 10. *(from run 5)* In standard cosmology a void centre has a slightly *warmer* CMB than outside at equal age, because of dark energy; without dark energy it is cooler. Could that sign ever be measured, through gas clouds in voids?
 11. *(from run 4)* Supervoids seem to shift the CMB's light about 5 times more than expected, or not at all, depending on the method. Is the difference in how voids are chosen, since choosing the emptiest-looking places favors flukes?
+12. *(from run 6)* The first steps of the distance ladder use galaxies so near that their own motions matter. If a map of those motions moves H0 by 3 km/s/Mpc in one check (find of 2026-12-30), how sure is that map?
+13. *(from run 6)* The even density gives light a blueshift or a redshift, depending on who is at the centre. Task 7 puts an observer at the centre for good: does its "gravity" part then mean anything measurable?
+
+Answered by run 6: with real redshifts, the need is 0.0038, and gravity's lined-up shifts are 50 times too small (was "25 to 70").
 
 Answered by run 5: how different are the ages of hills and wells? About ±360,000 years, some 9,000 times less than timescape's average clock needs. Question 2 is partly answered there too.
 
@@ -55,6 +61,9 @@ New ideas from the daily look online, newest first.
 
 | Date | Find and link | Licence | What it could change here | Tried? |
 |---|---|---|---|---|
+| 2026-12-30 | [How Uncertain is H0?, arXiv 2612.05932](https://arxiv.org/abs/2612.05932) (3 December 2026): supernovae set by red giants instead of Cepheids, partly blinded: 68.65, with errors of about 1 (statistics) and 1.7 (the rest), in agreement with the early universe. The other side: H0DN's 73.50 ± 0.81, used here. Abstract read | Not checked | The size of the gap itself, so every "share of need" | No |
+| 2026-12-30 | [A cosmological intercept tension in local distance ladders, arXiv 2610.31181](https://arxiv.org/abs/2610.31181) (22 October 2026): correcting the nearest galaxies for their own motion moves H0 from 74.3 to 71.4 in one of its two checks. Abstract read | Not checked | Motion, not gravity, may be the redshift effect to study: question 12 | No |
+| 2026-12-30 | [Constraints on the gravitational potential from DESI, arXiv 2606.02712](https://arxiv.org/abs/2606.02712) (June 2026, revised August): are we on a gravity hill? Measured −0.1 ± 0.7%, and 0.84% expected in a void model with modified gravity isn't excluded. Against such voids: arXiv 2607.20257, below. Parts read | Not checked | Used in run 6; it tests the owner's question directly | Read |
 | 2026-12-29 | [CMB lensing by cosmic voids from rich clusters, arXiv 2612.27365](https://arxiv.org/abs/2612.27365) (16 December 2026): voids 35 to 70 Mpc/h in radius bend the CMB's light 1.50 ± 0.34 times as much as a standard simulation. Abstract read | Not checked | Tests how high the hills of voids are at the size of day 5's, which sets their clocks | No |
 | 2026-12-28 | [High-redshift cosmic voids traced by DESI quasars, arXiv 2612.27141](https://arxiv.org/abs/2612.27141) (16 December 2026): voids at redshift 1 to 2 bend the CMB's light as the standard model predicts (1.09 ± 0.14 times). Abstract read | Not checked | Tests the *depth* of day 4's hills, at the redshifts where another team saw the shift on light with the wrong sign | No |
 | 2026-12-28 | [Can cosmic voids ease the Hubble tension?, arXiv 2607.20257](https://arxiv.org/abs/2607.20257) (22 July 2026): living in a void would need one 44% empty to explain the gap; the claimed local void isn't that deep. Abstract read | Not checked | Task 6: how big our own surroundings would need to be | No |
@@ -82,6 +91,9 @@ Ideas tried, and areas nobody has looked at yet.
 | Extra room from star to universe | Run 3 | The ratio reaches 1, but as expansion; room stays near 1 in 10,000 |
 | Changing potentials: the gravity map, and light crossing it (ISW) | Run 4 | Same map since the CMB, 26 to 44% shallower; shifts light by about 7 in a million, random sign |
 | Void clocks, and what "now" means | Run 5 | 53,000 years for a deep void; billions only if "now" means equal expansion rate |
+| Shared redshift errors, real supernova redshifts, a large local void | Run 6 | 0.0038 needed; known gravity 50 times too small, a claimed void's gravity 11 times; a shared shift would leave a trace that isn't seen |
+| Gravitational redshift from the dense early universe | Run 6 | Already in the expansion; only clumps add, about 1 in 100,000 |
+| The nearest galaxies' own motions | Not yet | |
 | Binding energy of stars | Not yet | |
 
 ## Runs
@@ -97,7 +109,7 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
-### Run 6, 2026-12-30, task 6
+### Run 6, 2026-12-30, task 6 (finished)
 **First, try to break an earlier result:** day 5's "a deep void's centre leads by 53,000 years". Rework it with ordinary Newtonian gravity and shells of matter, without opening day 5's calculation (only the void's shape
 is copied, because it was a choice). The number was already known, so this is a fresh method, not a blind one. **It breaks if** the two differ by more than 10%.
 **Question:** How large a shift in measured redshifts would move the Hubble constant enough to matter, and does any gravitational contribution reach it, including our own surroundings? And does a denser early universe add a *gravitational* redshift to very old light?
@@ -109,6 +121,21 @@ is copied, because it was a choice). The number was already known, so this is a 
 **Rough guess of the size:** need 0.0045; gravity of a claimed local void 5e-4, a tenth of the need; clumps at the CMB 1e-5.
 **Expecting:** (a), (b) and (c). **I'm wrong if:** the need with real redshifts falls outside 0.0019 to 0.0079; our sensitivity misses the published test by Carr et al. by more than 30%; the two splits don't add up to the
 same redshift, or miss the exact expansion redshift by more than the next order allows; or gravity from any region that standard cosmology allows passes a tenth of the need.
+
+**What happened:** (a), (b) and (c); none of the limits broke. The need is 0.0038 (0.0036 to 0.0038), a little under my guess. Known gravity shifts, all lined up, are 50 times too small.
+A claimed void (30% empty, about 300 Mpc) shifts light by at most 3.5e-4, a tenth of the need; its outflow speeds up expansion inside by 5.6%, over half the gap. The whole gap needs 44% empty.
+**The unexpected part:** a shared shift would leave a trace. It would lower H0 by 3.1 km/s/Mpc when supernovae from z = 0.15 to 0.59 are added. Carr et al. published that very curve, and it goes *up* by about 0.4. So any shift shared by all of them,
+from gravity or a measuring error, can't be much above 0.0004.
+**The dense early universe** adds no gravitational redshift of its own. For one galaxy a tenth of a Hubble length away in a matter-only universe, gravity's part is −0.0025 with us at the centre and +0.0025 with the galaxy there, and the total is the same.
+**The attempt to break day 5 failed:** 52,900 years against 53,000 (0.07% apart).
+Files: [`days/2026-12-30-redshift-errors/`](days/2026-12-30-redshift-errors/), [`LEDGER.md`](LEDGER.md).
+**Checked a second way:** the published test shift of 4e-5 moves H0 by 0.05 to 0.06, ours by 0.067 (we don't refit the brightness, which cancels part of it); 400,000 fake supernovae with a true 67.4 and our shift are measured as 73.50;
+the void depth needed, 0.442 both here and in Moretti et al.; the split's leftover shrinks 7.6 to 8.2 times when the distance is halved (8 expected for a missing third-order term, 4 for a mistake in the second).
+**Not checked:** the 777 points are from before the team's quality cuts, average z = 0.060 against 0.055 for the 277 used, and may include repeats; matching 0.055 gives 0.0036. The published curve was read by eye. The 0.0004 limit assumes that near and far supernovae
+are equally well calibrated, and that matter is 25 to 35% of the universe. The void's gravity is for an even round void with nothing piled up at its edge, so it's an upper estimate. The Carr curve mixes surveys. The clumps' 1.2e-5 uses the standard one-third rule for large waves.
+In reworking day 5, the void's shape was copied, and some of the code around it was seen while looking for that shape; the method used is different.
+**Tools:** nothing to install. arXiv's *source* packages (`arxiv.org/e-print/<id>`) hold figures as vector drawings and tables as text: real data when the tables themselves are out of reach. Page 2 overflowed twice; it now holds about 640 words, labels included, beside two small figures.
+**Next question, and why:** task 7, the observer's universe and the summary. Today's split already puts an observer at the centre; task 7 asks how far that picture can go. For the summary, use the new need, 0.0038.
 
 ### Run 5, 2026-12-29, task 5 (finished)
 **Question:** Can two flat, quiet regions differ? How far does a clock in an empty void run ahead of one in a galaxy, a cluster or the smooth universe, over the whole age of the universe? And what exactly does "timescape" assume differently, to get billions of years?
