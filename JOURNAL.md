@@ -97,6 +97,19 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 6, 2026-12-30, task 6
+**First, try to break an earlier result:** day 5's "a deep void's centre leads by 53,000 years". Rework it with ordinary Newtonian gravity and shells of matter, without opening day 5's calculation (only the void's shape
+is copied, because it was a choice). The number was already known, so this is a fresh method, not a blind one. **It breaks if** the two differ by more than 10%.
+**Question:** How large a shift in measured redshifts would move the Hubble constant enough to matter, and does any gravitational contribution reach it, including our own surroundings? And does a denser early universe add a *gravitational* redshift to very old light?
+**Possible answers,** written before running any numbers (after reading the four lead papers, and sketching the second part on paper):
+(a) with the real supernova redshifts the need is about 0.004 to 0.005, gravity's shifts stay some 50 times too small, and the early density adds nothing that isn't already in the expansion;
+(b) as (a), but a large local void would shift light by gravity far more than the ledger's 4e-5, though its *outflow* does much more than its gravity;
+(c) the split into "gravity" and "motion" isn't fixed: the same light has a gravitational redshift or a blueshift, depending on whom you put at the centre, with the same total;
+(d) unlikely: the density at the CMB does leave a uniform extra redshift of 0.1% or more.
+**Rough guess of the size:** need 0.0045; gravity of a claimed local void 5e-4, a tenth of the need; clumps at the CMB 1e-5.
+**Expecting:** (a), (b) and (c). **I'm wrong if:** the need with real redshifts falls outside 0.0019 to 0.0079; our sensitivity misses the published test by Carr et al. by more than 30%; the two splits don't add up to the
+same redshift, or miss the exact expansion redshift by more than the next order allows; or gravity from any region that standard cosmology allows passes a tenth of the need.
+
 ### Run 5, 2026-12-29, task 5 (finished)
 **Question:** Can two flat, quiet regions differ? How far does a clock in an empty void run ahead of one in a galaxy, a cluster or the smooth universe, over the whole age of the universe? And what exactly does "timescape" assume differently, to get billions of years?
 **Possible answers,** written before running any numbers (after sketching formulas on paper):
