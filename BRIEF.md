@@ -138,7 +138,7 @@ In order, one a run. Each may take a second run if it's worth it. **The numbers 
   universe add a *gravitational* redshift to very old light?
   *Hints:* where density is the same everywhere there is no "uphill" to climb, and the density is already in the expansion redshift. Don't count it twice.
   *Leads:* arXiv 1907.12639, 1504.00718, 1504.06600.
-- [ ] **7. The observer's universe (the owner's wild request, for fun), and a summary.** Can Einstein's equations be solved for a universe that is the same in every direction but not at every
+- [x] **7. The observer's universe (the owner's wild request, for fun), and a summary.** Can Einstein's equations be solved for a universe that is the same in every direction but not at every
   distance: the hot, dense CMB as the outer surface, cosmic structure growing toward the centre, and an observer in the middle? It isn't meant as "the real universe", but as
   a geometric form for what any observer experiences. Then sum up all the runs in one updated ledger.
   *Hints:* Lemaître–Tolman–Bondi solutions; describing the universe on our past light cone ("observational cosmology"). Distance in this picture is also time, so

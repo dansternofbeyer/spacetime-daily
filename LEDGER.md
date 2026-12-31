@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28), 5 (2026-12-29) and 6 (2026-12-30).
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28), 5 (2026-12-29), 6 (2026-12-30) and 7 (2026-12-31, with a summary at the end).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -97,5 +97,28 @@ One km/s/Mpc takes 0.0006. The shares below use 0.0038.
 | Clumps at the CMB | 1.2e-5 | No, random | - | - | Our estimate; they are the CMB's warm and cool spots |
 
 **Checked by run 6:** day 5's 53,000 years, reworked with Newton's gravity: 52,900.
+
+**Added by run 7: a giant void around us instead of dark energy.** Numbers: [`numbers.json`](days/2026-12-31-observers-universe/numbers.json).
+"Share of need" compares with what dark energy does to distances at z = 0.5.
+
+| Effect | Size | Always the same way? | Pushes | Share of need | Status |
+|---|---|---|---|---|---|
+| Void made to copy all standard distances | 19% of the far density at our place, half-way back 9 billion light-years out | Yes | Toward | 1 | Exact solution, ours; such solutions are published. **Ruled out** (Planck intermediate XIII): clusters at z = 0.18 would see a CMB lopsided by 10,000 km/s; measured 72 ± 60 |
+| The same shape, weak enough to pass that test | clusters at 192 km/s | Yes | Toward | at most 0.04 | Our estimate, at z = 0.18 only and in a universe without dark energy |
+
+## Where seven runs leave it
+
+| Mystery | Largest effect that pushes the right way | Share of need | What it is |
+|---|---|---|---|
+| Hubble gap | Outflow of a claimed local void | 0.6, **disputed** | Motion |
+| Hubble gap | Gravity of that void | 0.09 at most, **disputed** | Gravity's redshift |
+| Hubble gap | All known gravity shifts, lined up | 0.02 | Gravity's redshift |
+| Dark energy | Giant void around us, if weak enough | 0.04 at most | Uneven expansion |
+| Dark energy | Lensing | 0.0009 | Bent light |
+| Dark energy | Void clocks, against timescape's need | 2e-5 | Proper time |
+| Dark matter | Einstein's corrections to orbits (direction not settled) | 8e-8 | Curved spacetime |
+
+The small effects we could size don't add up to any of the three mysteries. Extra room, slow clocks and gravity's shifts are real but far too small; the larger entries are about motion.
+One small effect did matter for precision: the stretched Cepheid pulses (0.27%), overlooked until 2019. Timescape stays outside this table: it changes the rule for "now", not the size of an effect.
 
 **Not in the table yet:** the binding energy of stars, light bending into detours, radiation.

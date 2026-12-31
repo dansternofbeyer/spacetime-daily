@@ -21,11 +21,14 @@ At most 2 a day. Add a line **before** each push, so it's counted in it. The set
 | 2026-12-28 | 4 | 1 | Run 4: the gravity map, report, script, ledger, landing page, journal |
 | 2026-12-29 | 5 | 1 | Run 5: void clocks, report, script, ledger, landing page, journal |
 | 2026-12-30 | 6 | 1 | Run 6: redshift errors and the Hubble gap, report, scripts, ledger, landing page, journal |
+| 2026-12-31 | 7 | 1 | Run 7: the observer's universe and the seven-day summary, report, scripts, ledger, landing page, journal |
 
 ## For the owner
 
 Decisions, and things worth your eye.
 
+- *(run 7)* **All seven tasks are done.** From now on, runs take the open questions below, best first. To steer them, reorder that list or add a note at the top.
+- *(run 7)* Your "wild request" would suit an interactive page: drag a slider from the centre to the CMB, and switch between the even and the uneven universe. A run will build it if you add a note; otherwise it waits as open question 8, with the gravity map.
 - *(run 6)* The network settings also block `vizier.cds.unistra.fr` and `zenodo.org`, where astronomers publish their data tables. Allowing them would let runs use real tables. The Pantheon+ team's own table is on GitHub, outside this project's repository, so it wasn't opened; this run read the redshifts off a published figure instead.
 - *(run 5)* The network settings also block `articles.adsabs.harvard.edu` (scans of old papers) and `www.osti.gov`. Older papers, such as the Boötes void survey, can only be read there.
 - *(run 4)* Task 4 suggested an interactive page. The PDF shows three moments; a slider through time would show the fading better. If you'd like it, add a note above and a run will build it. Otherwise it waits as open question 8.
@@ -42,12 +45,15 @@ Best first. A run with no task left takes the top one.
 5. *(from run 2)* The ruler and the telescope test two different parts of gravity (space and time). Could comparing rotation with light bending in one galaxy show whether they are equal, and has it been done?
 6. *(from run 3)* Dense regions have extra room and sparse ones lack it. If we live in a sparse region, how much volume are we missing when we count galaxies, and does that touch the measured lumpiness?
 7. *(from run 3)* The split between motion and room depends on whose rulers are used. Which split does light passing through actually feel? (Feeds task 5, and sharpens question 2.)
-8. *(from run 4)* Build the interactive gravity map: a time slider with density and potential side by side.
+8. *(from runs 4 and 7)* Build an interactive page: the gravity map with a time slider, or the observer's universe with a slider from us to the CMB.
 9. *(from run 5)* Timescape makes the expansion of *matter* equal from place to place. The "uniform expansion" slicing of ordinary theory uses the expansion of the slice itself, which should give clock differences of only about 1e-5. Is that where the two part ways? (Sharpens question 2; not checked with a source.)
 10. *(from run 5)* In standard cosmology a void centre has a slightly *warmer* CMB than outside at equal age, because of dark energy; without dark energy it is cooler. Could that sign ever be measured, through gas clouds in voids?
 11. *(from run 4)* Supervoids seem to shift the CMB's light about 5 times more than expected, or not at all, depending on the method. Is the difference in how voids are chosen, since choosing the emptiest-looking places favors flukes?
 12. *(from run 6)* The first steps of the distance ladder use galaxies so near that their own motions matter. If a map of those motions moves H0 by 3 km/s/Mpc in one check (find of 2026-12-30), how sure is that map?
-13. *(from run 6)* The even density gives light a blueshift or a redshift, depending on who is at the centre. Task 7 puts an observer at the centre for good: does its "gravity" part then mean anything measurable?
+13. *(from run 6)* The even density gives light a blueshift or a redshift, depending on who is at the centre. Task 7 puts an observer at the centre for good: does its "gravity" part then mean anything measurable? (Partly answered by run 7: in an uneven universe the centre is real and measurable, because clusters elsewhere see a lopsided CMB. In an even one it isn't.)
+14. *(from run 7)* Beyond z = 1.6 the shells we see get smaller, so equal galaxies look *bigger* the farther they are. Has that been seen, and does a galaxy's own proper width or redshift shift matter more there? (The owner's proper length, at its most extreme place.)
+15. *(from run 7)* The lopsided CMB killed the giant void. How large a *local* void (day 6's, 1 billion light-years) does the same test allow? It needs the average cluster speed close by, not at z = 0.18.
+16. *(from run 7)* Our uneven universe has a pointed dip in density exactly where we are. How well can a smooth one copy the distances, and is the difference visible in nearby supernovae?
 
 Answered by run 6: with real redshifts, the need is 0.0038, and gravity's lined-up shifts are 50 times too small (was "25 to 70").
 
@@ -61,6 +67,9 @@ New ideas from the daily look online, newest first.
 
 | Date | Find and link | Licence | What it could change here | Tried? |
 |---|---|---|---|---|
+| 2026-12-31 | [Can residual extinction explain the SH0ES–Planck discrepancy?, arXiv 2612.48000](https://arxiv.org/abs/2612.48000) (December 2026): dust near the calibrating supernovae could lower H0 to about 70.8 at most, not all the way. Abstract read | Not checked | Question 1: a color effect with a size, next to the Cepheid ones | No |
+| 2026-12-31 | [Testing inhomogeneous Einstein–de Sitter cosmologies with cosmic chronometers, arXiv 2612.44622](https://arxiv.org/abs/2612.44622) (December 2026): ages of old galaxies can't yet tell two lumpy, matter-only expansion histories from dark energy. Abstract read | Not checked | The other side of run 7: lumps everywhere aren't excluded by this test, unlike one giant void | No |
+| 2026-12-31 | [A standard candle two billion years after the Big Bang, arXiv 2612.45302](https://arxiv.org/abs/2612.45302) (December 2026): a normal supernova at z = 3.057, as bright as the standard model predicts (within 0.18 magnitudes). Abstract read | Not checked | Extends the distances that any rival, ours included, has to copy | No |
 | 2026-12-30 | [How Uncertain is H0?, arXiv 2612.05932](https://arxiv.org/abs/2612.05932) (3 December 2026): supernovae set by red giants instead of Cepheids, partly blinded: 68.65, with errors of about 1 (statistics) and 1.7 (the rest), in agreement with the early universe. The other side: H0DN's 73.50 ± 0.81, used here. Abstract read | Not checked | The size of the gap itself, so every "share of need" | No |
 | 2026-12-30 | [A cosmological intercept tension in local distance ladders, arXiv 2610.31181](https://arxiv.org/abs/2610.31181) (22 October 2026): correcting the nearest galaxies for their own motion moves H0 from 74.3 to 71.4 in one of its two checks. Abstract read | Not checked | Motion, not gravity, may be the redshift effect to study: question 12 | No |
 | 2026-12-30 | [Constraints on the gravitational potential from DESI, arXiv 2606.02712](https://arxiv.org/abs/2606.02712) (June 2026, revised August): are we on a gravity hill? Measured −0.1 ± 0.7%, and 0.84% expected in a void model with modified gravity isn't excluded. Against such voids: arXiv 2607.20257, below. Parts read | Not checked | Used in run 6; it tests the owner's question directly | Read |
@@ -93,6 +102,7 @@ Ideas tried, and areas nobody has looked at yet.
 | Void clocks, and what "now" means | Run 5 | 53,000 years for a deep void; billions only if "now" means equal expansion rate |
 | Shared redshift errors, real supernova redshifts, a large local void | Run 6 | 0.0038 needed; known gravity 50 times too small, a claimed void's gravity 11 times; a shared shift would leave a trace that isn't seen |
 | Gravitational redshift from the dense early universe | Run 6 | Already in the expansion; only clumps add, about 1 in 100,000 |
+| A universe built around us (one giant void) | Run 7 | Copies all standard distances without dark energy; ruled out by clusters. A weak one does at most 4% of the job |
 | The nearest galaxies' own motions | Not yet | |
 | Binding energy of stars | Not yet | |
 
@@ -109,7 +119,7 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
-### Run 7, 2026-12-31, task 7 (in progress)
+### Run 7, 2026-12-31, task 7 (finished)
 **Question:** Can Einstein's equations be solved for a universe that is the same in every direction but not at every distance, with an observer in the middle and the CMB as its outer surface? If so, can it copy what we see without dark energy, and what would give it away? Then: where do seven runs leave the owner's guiding question?
 **Possible answers,** written before running any numbers and before opening the papers (after sketching the equations on paper):
 (a) yes, exactly, and the standard universe already *is* such a picture once it is drawn along the light we receive: denser outward, with the CMB as a surface that is far in time but small in size;
@@ -119,6 +129,23 @@ Copy this for each run:
 **Rough guess of the size:** a void billions of light-years wide, 60 to 80% emptier at the centre than far out; clusters inside it would see the CMB lopsided as if moving at 5,000 to 15,000 km/s; we would have to sit within about 0.5% of the centre.
 **Expecting:** (a) and (b). **I'm wrong if:** the best uneven universe misses the standard distances by more than 1% anywhere below redshift 2; two different methods for finding it disagree by more than 2% in curvature;
 the lopsidedness stays under 1,000 km/s at redshift 0.5; or its redshifts change with time in the same direction as the standard model's at every redshift.
+
+**What happened:** (a) and (b); none of the limits broke. The picture the owner described is what every observer sees, with one surprise: the outer surface is *small*. The CMB shell had a radius of 41 million light-years when its light left, 141 times less than the widest shell (z = 1.6).
+An uneven universe of matter alone copies the standard distances within 0.03% from z = 0.01 to 1,000. At its centre matter is 19% as dense as far away, half-way back 9 billion light-years out, and it is 13.0 billion years old.
+Clusters give it away: a CMB lopsided by 10,000 km/s at z = 0.18, where Planck measured 72 ± 60. At z = 0.5 it is 17,000, **above my guessed range** (5,000 to 15,000). We would have to sit within 74 million light-years of the centre, 0.8% of the half-way distance (guess: 0.5%).
+Its redshifts shrink with time at every redshift, while the standard ones grow below about z = 2. A void of this shape weak enough for Planck does at most 4% of dark energy's work on distances.
+**The summary:** the small effects we could size don't add up to any of the three mysteries. Table and chart: [`LEDGER.md`](LEDGER.md), and page 2 of the report.
+Files: [`days/2026-12-31-observers-universe/`](days/2026-12-31-observers-universe/).
+**Checked a second way:** the curvature k(r) found by adjusting a curve, and by solving outward from the centre with nothing shared but the shell solution (2.1845 and 2.1846 at the centre, within 0.4% of that out to z = 1.2);
+an even open universe, where exact formulas exist: distances to 1e-10, drift to 2e-6, lopsided CMB zero; the sign of the drift against Yoo et al. (negative everywhere); the speed against Planck's "about 10,000 km/s at z = 0.5" for voids fitted to supernovae only
+(ours is 1.7 times that: same order, different void); the largest offset, 74 million light-years, against a published 15 Mpc (49 million) for another void, quoted in Yoo et al.; starting the light ten times earlier changes the speed by 0.02%.
+**Not checked:** light's own gravity is left out of the uneven universe, and the target was the standard model without it too, so "to z = 1,000" is a statement about the equations, not a fit to the CMB. The CMB's spots and the galaxy maps' ruler weren't tried.
+All shells start at the same moment. Planck's value is an average over many clusters, and we compare it with our speed at the average redshift only. The 4% uses that one redshift, two standard deviations, and a universe without dark energy.
+We didn't fit real supernovae, and didn't read Mustapha et al. or Vanderveld et al. beyond the abstract.
+**Tools:** nothing to install. The arXiv interface returned empty pages for the first requests and worked with `curl -L` later; the `arxiv.org/list/astro-ph.CO/recent` page is a quick way to see the newest titles.
+Following many trial light rays at once cut the fit from minutes to a second. Near the widest shell the outward solution runs away unless the centre is exactly right, and then takes forever: stop it as soon as the slope runs off.
+**Next question, and why:** open question 1, the effects on Cepheids that grow with redshift. The one small effect that ever mattered here was of that kind, and today's find on dust gives a second color effect to compare with. If it can't move, question 14.
+**Run 9 is the next third run** that starts by trying to break an earlier result. Suggestion: today's 4%, or day 6's 0.0004.
 
 ### Run 6, 2026-12-30, task 6 (finished)
 **First, try to break an earlier result:** day 5's "a deep void's centre leads by 53,000 years". Rework it with ordinary Newtonian gravity and shells of matter, without opening day 5's calculation (only the void's shape

@@ -77,3 +77,12 @@ From 2026-12-30. Title and authors checked on arXiv, and the parts we use read i
 - [Moretti, Frusciante & Verza 2026, can cosmic voids ease the Hubble tension?](https://arxiv.org/abs/2607.20257) (abstract and section 3.3)
 - [Banik, Nájera & Desmond 2026, the gravitational potential from DESI](https://arxiv.org/abs/2606.02712) (abstract, introduction and parts of the text)
 - [Bunn & Hogg 2009, the kinematic origin of the cosmological redshift](https://arxiv.org/abs/0808.1081) (abstract and introduction)
+
+From 2026-12-31. Title and authors checked on arXiv, and the parts we use read in the paper, unless marked:
+
+- [Mustapha, Hellaby & Ellis 1997, large scale inhomogeneity versus source evolution](https://arxiv.org/abs/gr-qc/9808079) (abstract; the theorem also as described by Yoo et al.)
+- [Yoo, Kai & Nakao 2008, solving the inverse problem with inhomogeneous universes](https://arxiv.org/abs/0807.0932) (sections 1 to 3, 5.3 and 6; figure 11)
+- [García-Bellido & Haugbølle 2008, the kSZ effect in LTB models](https://arxiv.org/abs/0807.1326) (abstract and parts of the text)
+- [Uzan, Clarkson & Ellis 2008, time drift of cosmological redshifts](https://arxiv.org/abs/0801.0068) (section II)
+- [Planck intermediate results XIII, peculiar velocities](https://arxiv.org/abs/1303.5090) (abstract and the section on void models)
+- [Vanderveld, Flanagan & Wasserman 2006, mimicking dark energy with LTB models](https://arxiv.org/abs/astro-ph/0602476) (abstract)

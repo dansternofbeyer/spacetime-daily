@@ -6,7 +6,7 @@ A sister project of [Spacetime Visualizations](https://github.com/dansternofbeye
 
 ## Current state
 
-Set up on 2026-12-25. See [`JOURNAL.md`](JOURNAL.md) for what has been done since.
+Set up on 2026-12-25; the brief's seven tasks were finished on 2026-12-31. See [`JOURNAL.md`](JOURNAL.md) for what has been done since.
 
 ## Files that matter
 
