@@ -109,6 +109,17 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 7, 2026-12-31, task 7 (in progress)
+**Question:** Can Einstein's equations be solved for a universe that is the same in every direction but not at every distance, with an observer in the middle and the CMB as its outer surface? If so, can it copy what we see without dark energy, and what would give it away? Then: where do seven runs leave the owner's guiding question?
+**Possible answers,** written before running any numbers and before opening the papers (after sketching the equations on paper):
+(a) yes, exactly, and the standard universe already *is* such a picture once it is drawn along the light we receive: denser outward, with the CMB as a surface that is far in time but small in size;
+(b) a second, truly uneven universe without dark energy can copy the standard distances out to the farthest supernovae, but it fails another test (what distant clusters see, or how redshifts change with time);
+(c) as (b), but nothing observable today tells the two apart;
+(d) unlikely: no uneven universe without dark energy gets within 1% of the standard distances.
+**Rough guess of the size:** a void billions of light-years wide, 60 to 80% emptier at the centre than far out; clusters inside it would see the CMB lopsided as if moving at 5,000 to 15,000 km/s; we would have to sit within about 0.5% of the centre.
+**Expecting:** (a) and (b). **I'm wrong if:** the best uneven universe misses the standard distances by more than 1% anywhere below redshift 2; two different methods for finding it disagree by more than 2% in curvature;
+the lopsidedness stays under 1,000 km/s at redshift 0.5; or its redshifts change with time in the same direction as the standard model's at every redshift.
+
 ### Run 6, 2026-12-30, task 6 (finished)
 **First, try to break an earlier result:** day 5's "a deep void's centre leads by 53,000 years". Rework it with ordinary Newtonian gravity and shells of matter, without opening day 5's calculation (only the void's shape
 is copied, because it was a choice). The number was already known, so this is a fresh method, not a blind one. **It breaks if** the two differ by more than 10%.
