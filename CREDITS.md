@@ -86,3 +86,17 @@ From 2026-12-31. Title and authors checked on arXiv, and the parts we use read i
 - [Uzan, Clarkson & Ellis 2008, time drift of cosmological redshifts](https://arxiv.org/abs/0801.0068) (section II)
 - [Planck intermediate results XIII, peculiar velocities](https://arxiv.org/abs/1303.5090) (abstract and the section on void models)
 - [Vanderveld, Flanagan & Wasserman 2006, mimicking dark energy with LTB models](https://arxiv.org/abs/astro-ph/0602476) (abstract)
+
+From 2027-01-01. Title and authors checked on arXiv, and the parts we use read in the paper, unless marked:
+
+- [Anderson 2022, relativistic corrections for stellar standard candles](https://arxiv.org/abs/2108.09067) (sections 2 to 5, tables 1 to 3 and A.1 to A.3). `calculate.py` reads two curves from its figure 8 when it runs; we store only the resulting numbers
+- [Anderson 2019, time dilation in variable star light curves](https://arxiv.org/abs/1909.10847) (the redshift difference)
+- [Hogg et al. 2002, the K correction](https://arxiv.org/abs/astro-ph/0210394) (equations 2 to 12)
+- [Kochanek et al. 2001, the K-band galaxy luminosity function](https://arxiv.org/abs/astro-ph/0011456) (equation 1 and the text below it)
+- [Chilingarian, Melchior & Zolotukhin 2010, analytical approximations of K-corrections](https://arxiv.org/abs/1002.2360) (table A21)
+
+Downloaded when day 8's script runs, not included here:
+
+- [pyphot](https://pypi.org/project/pyphot/) 2.1.1: filter curves, and the spectra of Vega and the Sun (package under the MIT License)
+- [pysynphot](https://pypi.org/project/pysynphot/) 2.0.0: spectra of an old galaxy and of the Sun-like star P330E (licence not checked)
+- [astroARIADNE](https://pypi.org/project/astroARIADNE/) 1.7.0, MIT License: brightnesses of Castelli & Kurucz model stars

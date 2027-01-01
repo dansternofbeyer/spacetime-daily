@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28), 5 (2026-12-29), 6 (2026-12-30) and 7 (2026-12-31, with a summary at the end).
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28), 5 (2026-12-29), 6 (2026-12-30) 7 (2026-12-31, with a summary) and 8 (2027-01-01).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -17,7 +17,7 @@ Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)
 | Effect | Size | Always the same way? | Pushes | Share of need | Status |
 |---|---|---|---|---|---|
 | **Expansion rate** | | | | | |
-| Stretched Cepheid pulses | 0.27% of H0 (0.2 km/s/Mpc) | Yes | Wrong way: correcting raises H0 | 0.03 | Published 2019. **Already corrected** in Riess 2022 and H0DN. With color effects 0.45 km/s/Mpc (0.6%); we did not find those color corrections stated for Cepheids in H0DN |
+| Stretched Cepheid pulses | 0.27% of H0 (0.2 km/s/Mpc) | Yes | Wrong way: correcting raises H0 | 0.03 | Published 2019. **Already corrected** in Riess 2022 and H0DN. With color effects 0.45 km/s/Mpc (0.6%); we did not find those color corrections stated for Cepheids in H0DN. **Run 8 finds the opposite sign for the color part, see below** |
 | Lumpy surroundings (matter flows) | ±0.31 km/s/Mpc | No, random | Either | 0.05 | Published |
 | Source deep in a cluster | 3.3e-5 (typical depth; measured signal 7.7 ± 3.0 km/s) | Yes (redder) | Toward, but only if all supernovae were there | 0.006 | Published shift, our upper bound |
 | Large-scale structure around us | about 1e-5; 95% of places within ±4e-5 | Same for all our light; sign depends on place | Either | 0.002 to 0.008 | Published |
@@ -106,6 +106,14 @@ One km/s/Mpc takes 0.0006. The shares below use 0.0038.
 | Void made to copy all standard distances | 19% of the far density at our place, half-way back 9 billion light-years out | Yes | Toward | 1 | Exact solution, ours; such solutions are published. **Ruled out** (Planck intermediate XIII): clusters at z = 0.18 would see a CMB lopsided by 10,000 km/s; measured 72 ± 60 |
 | The same shape, weak enough to pass that test | clusters at 192 km/s | Yes | Toward | at most 0.04 | Our estimate, at z = 0.18 only and in a universe without dark energy |
 
+**Added by run 8: color filters and redshift (the K-correction of Cepheids).** Numbers: [`numbers.json`](days/2027-01-01-star-colors/numbers.json).
+"Share of need" compares with the 6.1 km/s/Mpc gap. Sizes are for hosts at z = 0.0043 to 0.0056.
+
+| Effect | Size | Always the same way? | Pushes | Share of need | Status |
+|---|---|---|---|---|---|
+| Filters catch a different part of a Cepheid's spectrum, in the color mix used | −2.3 z magnitudes (−0.010 to −0.013); H0 −0.34 to −0.44 km/s/Mpc (−0.29 to −0.52 with other spectra, temperatures and dust) | Yes, grows with redshift | Toward | 0.06 to 0.07, for Cepheids alone | Our estimate. **Disputed: Anderson 2022 has the opposite sign**, +0.18. No such correction stated for Cepheids in Riess 2022 or H0DN |
+| The same for red giants in the deep-red filter | +0.24 z magnitudes; H0 +0.03 to +0.04 | Yes | Wrong way | 0.007 | Our estimate, from the spectrum drawn in the same paper; its table gives −1.4 z without dust |
+
 ## Where seven runs leave it
 
 | Mystery | Largest effect that pushes the right way | Share of need | What it is |
@@ -119,6 +127,6 @@ One km/s/Mpc takes 0.0006. The shares below use 0.0038.
 | Dark matter | Einstein's corrections to orbits (direction not settled) | 8e-8 | Curved spacetime |
 
 The small effects we could size don't add up to any of the three mysteries. Extra room, slow clocks and gravity's shifts are real but far too small; the larger entries are about motion.
-One small effect did matter for precision: the stretched Cepheid pulses (0.27%), overlooked until 2019. Timescape stays outside this table: it changes the rule for "now", not the size of an effect.
+One small effect did matter for precision: the stretched Cepheid pulses (0.27%), overlooked until 2019. Run 8 adds a second, the color of Cepheids (about 0.5%), whose direction is unsettled. Timescape stays outside this table: it changes the rule for "now", not the size of an effect.
 
 **Not in the table yet:** the binding energy of stars, light bending into detours, radiation.

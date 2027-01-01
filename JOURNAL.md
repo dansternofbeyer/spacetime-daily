@@ -22,11 +22,14 @@ At most 2 a day. Add a line **before** each push, so it's counted in it. The set
 | 2026-12-29 | 5 | 1 | Run 5: void clocks, report, script, ledger, landing page, journal |
 | 2026-12-30 | 6 | 1 | Run 6: redshift errors and the Hubble gap, report, scripts, ledger, landing page, journal |
 | 2026-12-31 | 7 | 1 | Run 7: the observer's universe and the seven-day summary, report, scripts, ledger, landing page, journal |
+| 2027-01-01 | 8 | 1 | Run 8: color filters and redshift, report, scripts, ledger, landing page, journal |
 
 ## For the owner
 
 Decisions, and things worth your eye.
 
+- *(run 8)* **Our result disagrees with a peer-reviewed paper** (Anderson 2022, arXiv 2108.09067) about the *direction* of a small correction to Cepheid distances. We checked it several ways, but an AI's check isn't a review. If you know an astronomer, or want to ask the author, page 2 of today's report has the numbers to show. Runs don't contact anyone.
+- *(run 8)* Allowing `www.aanda.org`, `archive.stsci.edu` and `svo2.cab.inta-csic.es` would let a run look for a correction notice and use real model spectra, which would settle most of what is unchecked.
 - *(run 7)* **All seven tasks are done.** From now on, runs take the open questions below, best first. To steer them, reorder that list or add a note at the top.
 - *(run 7)* Your "wild request" would suit an interactive page: drag a slider from the centre to the CMB, and switch between the even and the uneven universe. A run will build it if you add a note; otherwise it waits as open question 8, with the gravity map.
 - *(run 6)* The network settings also block `vizier.cds.unistra.fr` and `zenodo.org`, where astronomers publish their data tables. Allowing them would let runs use real tables. The Pantheon+ team's own table is on GitHub, outside this project's repository, so it wasn't opened; this run read the redshifts off a published figure instead.
@@ -38,7 +41,7 @@ Decisions, and things worth your eye.
 
 Best first. A run with no task left takes the top one.
 
-1. *(from run 1)* The stretched Cepheid pulses were overlooked until 2019 and are now corrected. What else grows with redshift, and is it corrected too? Start with the Cepheid color effects (0.6% with the pulses).
+1. *(from run 8)* If redshift changes Cepheid brightness filter by filter, distances to the same galaxy in different filters should drift apart with redshift. Do published Cepheid distances at 1.5 µm and with the Webb telescope's longer filters show it, and in which direction? This tests the sign without any star model.
 2. *(from run 1)* What exactly makes the effect of lumps jump from under 0.0001 to 15% in small regions when time is sliced differently, and which slicing matches what a telescope measures? (Feeds task 5.)
 3. *(from run 6)* A shared redshift shift would make H0 fall as farther supernovae are added, and it doesn't. Which *other* proposed causes of the gap leave a trace with distance, and which can hide? Outflow from a void should show as a step near its edge.
 4. *(from run 2)* Dark matter surveys use the apparent *sizes* of galaxies too. Does the redshift effect of a galaxy's own surroundings bias them, given that it always has the same sign inside clusters? (Published lead: Doppler lensing, arXiv 1401.3694.)
@@ -54,6 +57,9 @@ Best first. A run with no task left takes the top one.
 14. *(from run 7)* Beyond z = 1.6 the shells we see get smaller, so equal galaxies look *bigger* the farther they are. Has that been seen, and does a galaxy's own proper width or redshift shift matter more there? (The owner's proper length, at its most extreme place.)
 15. *(from run 7)* The lopsided CMB killed the giant void. How large a *local* void (day 6's, 1 billion light-years) does the same test allow? It needs the average cluster speed close by, not at z = 0.18.
 16. *(from run 7)* Our uneven universe has a pointed dip in density exactly where we are. How well can a smooth one copy the distances, and is the difference visible in nearby supernovae?
+17. *(from run 8)* Supernovae are corrected for color with redshift as a matter of routine. Who else isn't: Miras, carbon stars, galaxies used as distance markers by their graininess? Does each method's leftover push the same way?
+
+Answered by run 8: what else grows with redshift in Cepheids? The color effect, about 0.5% of H0; its direction disagrees with the published one.
 
 Answered by run 6: with real redshifts, the need is 0.0038, and gravity's lined-up shifts are 50 times too small (was "25 to 70").
 
@@ -67,6 +73,8 @@ New ideas from the daily look online, newest first.
 
 | Date | Find and link | Licence | What it could change here | Tried? |
 |---|---|---|---|---|
+| 2027-01-01 | [Distance duality at high redshift, arXiv 2612.50629](https://arxiv.org/abs/2612.50629) (December 2026): two kinds of distance that must agree in any curved spacetime seem not to, at z = 1.3 to 2.5, with one combination of data but not with another. Seen in a summary of the arXiv listing only | Not checked | A test of *all* brightness corrections at once, today's kind included | No |
+| 2027-01-01 | [Oriented CMB lensing of cosmic voids, arXiv 2612.49201](https://arxiv.org/abs/2612.49201) (December 2026): bending of the CMB's light around voids, broadly as the standard model expects. Seen in a summary of the arXiv listing only | Not checked | Day 4's and 5's hills; compare with the find of 2026-12-29, which saw 1.5 times too much | No |
 | 2026-12-31 | [Can residual extinction explain the SH0ES–Planck discrepancy?, arXiv 2612.48000](https://arxiv.org/abs/2612.48000) (December 2026): dust near the calibrating supernovae could lower H0 to about 70.8 at most, not all the way. Abstract read | Not checked | Question 1: a color effect with a size, next to the Cepheid ones | No |
 | 2026-12-31 | [Testing inhomogeneous Einstein–de Sitter cosmologies with cosmic chronometers, arXiv 2612.44622](https://arxiv.org/abs/2612.44622) (December 2026): ages of old galaxies can't yet tell two lumpy, matter-only expansion histories from dark energy. Abstract read | Not checked | The other side of run 7: lumps everywhere aren't excluded by this test, unlike one giant void | No |
 | 2026-12-31 | [A standard candle two billion years after the Big Bang, arXiv 2612.45302](https://arxiv.org/abs/2612.45302) (December 2026): a normal supernova at z = 3.057, as bright as the standard model predicts (within 0.18 magnitudes). Abstract read | Not checked | Extends the distances that any rival, ours included, has to copy | No |
@@ -103,6 +111,7 @@ Ideas tried, and areas nobody has looked at yet.
 | Shared redshift errors, real supernova redshifts, a large local void | Run 6 | 0.0038 needed; known gravity 50 times too small, a claimed void's gravity 11 times; a shared shift would leave a trace that isn't seen |
 | Gravitational redshift from the dense early universe | Run 6 | Already in the expansion; only clumps add, about 1 in 100,000 |
 | A universe built around us (one giant void) | Run 7 | Copies all standard distances without dark energy; ruled out by clusters. A weak one does at most 4% of the job |
+| Color filters and redshift (K-correction) of Cepheids | Run 8 | 0.5% of H0, toward closing the gap by our sign; the published sign is the opposite |
 | The nearest galaxies' own motions | Not yet | |
 | Binding energy of stars | Not yet | |
 
@@ -119,7 +128,7 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
-### Run 8, 2027-01-01, open question 1 (in progress)
+### Run 8, 2027-01-01, open question 1 (finished)
 **Question:** What else, besides the stretched pulses, grows with redshift in the stars that set the distance scale? When light is redshifted, a fixed color filter catches a different part of the star's spectrum (the "K-correction"). How big is that, which way does it push H0, and is it corrected?
 **Possible answers,** written before running any numbers (after reading Anderson 2022, and after a pencil sketch for a power-law spectrum):
 (a) the published size and direction hold: with the pulses, 0.0133 magnitudes at z = 0.0056, or H0 up by 0.6%;
@@ -128,6 +137,20 @@ Copy this for each run:
 (d) unlikely: the color effects pass 1% of H0.
 **Rough guess of the size:** 0.001 to 0.005 magnitudes at z = 0.0056, or 0.05 to 0.2% of H0.
 **Expecting:** (b), and that (c) turns out to be a matter of definition. **I'm wrong if:** the color part passes 0.5% of H0; our method misses an exact case (a power law) or published values for old galaxies, which are made of red stars; or two independent spectra give opposite signs in the same filter.
+
+**What happened:** (c), which I had called unlikely, and it did *not* turn out to be a matter of definition. **Two expectations failed.** I expected the color mix used for Cepheids to cancel most of the effect; it adds up instead (−1.75 z in the infrared, −2.5 z in the mix, −2.3 z with typical dust).
+And the color part is 0.6% of H0 at z = 0.0056 (0.46% at 0.0043, after subtracting the nearest galaxies' redshift), so it passed my 0.5% limit for one of the two. By our calculation, correcting for it lowers H0 by 0.34 to 0.44 km/s/Mpc, 6 to 7% of the gap.
+Anderson 2022, the only published correction we found, has the opposite sign (+0.18 for the color part). Riess 2022 and H0DN state the pulse correction for Cepheids but no color one. For red giants in the deep-red filter the effect is almost nothing (+0.24 z).
+This is a disagreement with a peer-reviewed paper, not a discovery. Files: [`days/2027-01-01-star-colors/`](days/2027-01-01-star-colors/), [`LEDGER.md`](LEDGER.md).
+**Checked a second way:** power laws, where the answer is exact (5 digits); the two star spectra in the paper's own figure 8, read from the vector drawing. Its zero level was found in two ways (40.3 to 40.5, and 40.6 to 40.8), and its redshifted curve has the stated stretch (0.025) and dimming (0.9756).
+With the standard formula those curves give +1.1 and −0.8 (Cepheid, green and deep red) and +3.0 and +0.2 (giant); our rebuilt Cepheid gives +1.2 and −0.8; the paper's tables say −2.0 and −0.2, and −4.1 and −1.4.
+Galaxies: −2.6 published at 2.2 µm, our Cepheid −2.8, the table +1.0. In green light an old galaxy gives +2.9 here and +1.9 by the published formula: same sign, but not a close match.
+**A guess:** a spectrum shifted the wrong way, with Vega moved too, gives the table's Cepheid values within 0.3 in five filters, and the giant's within 0.4. We can't confirm it, and the paper's figure is drawn the right way round.
+**Not checked:** no measured Cepheid spectrum in the infrared: ours is the Sun's, reshaped with model brightnesses in nine filters. The journal's page (a correction notice?) and the paper's full online tables are blocked here. We searched Riess 2022 and H0DN for the words, and can't tell whether their software corrects for color.
+Dust uses one law (Cardelli, R_V = 3.1). H0DN's 73.50 also uses methods without Cepheids, so its shift would be smaller. We didn't refit the distance ladder. The licence of pysynphot's spectra wasn't looked up.
+**Tools:** nothing to install. Spectrum archives (STScI, SVO, Kurucz, CDS, Zenodo) are blocked, but **PyPI packages carry data**: pyphot (filters, Vega, Sun), pysynphot (template spectra), astroARIADNE (Castelli & Kurucz brightnesses in dozens of filters). `calculate.py` fetches them in seconds.
+In the arXiv interface, plain `au:` and `abs:` queries worked with `curl -L`; the queries with quoted phrases came back empty.
+**Next question, and why:** **run 9 is the third run** that starts by trying to break an earlier result, and today's sign is the one to attack: derive the K-correction afresh, with another spectrum, before opening today's script. Then question 1 below.
 
 ### Run 7, 2026-12-31, task 7 (finished)
 **Question:** Can Einstein's equations be solved for a universe that is the same in every direction but not at every distance, with an observer in the middle and the CMB as its outer surface? If so, can it copy what we see without dark energy, and what would give it away? Then: where do seven runs leave the owner's guiding question?
