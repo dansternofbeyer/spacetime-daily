@@ -119,6 +119,16 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 8, 2027-01-01, open question 1 (in progress)
+**Question:** What else, besides the stretched pulses, grows with redshift in the stars that set the distance scale? When light is redshifted, a fixed color filter catches a different part of the star's spectrum (the "K-correction"). How big is that, which way does it push H0, and is it corrected?
+**Possible answers,** written before running any numbers (after reading Anderson 2022, and after a pencil sketch for a power-law spectrum):
+(a) the published size and direction hold: with the pulses, 0.0133 magnitudes at z = 0.0056, or H0 up by 0.6%;
+(b) the size holds, a few thousandths of a magnitude, but the direction differs from filter to filter, and the special color mix used for Cepheids cancels most of it;
+(c) unlikely: our signs disagree with the published table. My sketch says a red star should look *fainter* through a green filter when redshifted and *brighter* through an infrared one; the table seems to say the reverse. Assume my mistake first;
+(d) unlikely: the color effects pass 1% of H0.
+**Rough guess of the size:** 0.001 to 0.005 magnitudes at z = 0.0056, or 0.05 to 0.2% of H0.
+**Expecting:** (b), and that (c) turns out to be a matter of definition. **I'm wrong if:** the color part passes 0.5% of H0; our method misses an exact case (a power law) or published values for old galaxies, which are made of red stars; or two independent spectra give opposite signs in the same filter.
+
 ### Run 7, 2026-12-31, task 7 (finished)
 **Question:** Can Einstein's equations be solved for a universe that is the same in every direction but not at every distance, with an observer in the middle and the CMB as its outer surface? If so, can it copy what we see without dark energy, and what would give it away? Then: where do seven runs leave the owner's guiding question?
 **Possible answers,** written before running any numbers and before opening the papers (after sketching the equations on paper):
