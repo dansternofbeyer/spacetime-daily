@@ -95,6 +95,13 @@ From 2027-01-01. Title and authors checked on arXiv, and the parts we use read i
 - [Kochanek et al. 2001, the K-band galaxy luminosity function](https://arxiv.org/abs/astro-ph/0011456) (equation 1 and the text below it)
 - [Chilingarian, Melchior & Zolotukhin 2010, analytical approximations of K-corrections](https://arxiv.org/abs/1002.2360) (table A21)
 
+From 2027-01-02. Title and authors checked on arXiv, and the parts we use read in the paper's source files:
+
+- [Breuval et al. 2022, the wavelength dependence of metallicity on the Cepheid Leavitt law](https://arxiv.org/abs/2205.06280) (tables of filters and of period-luminosity fits)
+- [Riess et al. 2024, JWST observations reject unrecognized crowding](https://arxiv.org/abs/2401.04773) (section on reddening, tables 2 to 4)
+- [Riess et al. 2025, the perfect host](https://arxiv.org/abs/2509.01667) (section on Cycle 2 and the table of distance moduli)
+- Day 9's script also downloads pyphot, listed below, when it runs
+
 Downloaded when day 8's script runs, not included here:
 
 - [pyphot](https://pypi.org/project/pyphot/) 2.1.1: filter curves, and the spectra of Vega and the Sun (package under the MIT License)

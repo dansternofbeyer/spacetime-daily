@@ -1,6 +1,6 @@
 # The size ledger
 
-Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28), 5 (2026-12-29), 6 (2026-12-30) 7 (2026-12-31, with a summary) and 8 (2027-01-01).
+Small relativistic effects by size and sign, next to what each mystery needs. Started by run 1 (2026-12-25); updated by runs 2 (2026-12-26), 3 (2026-12-27), 4 (2026-12-28), 5 (2026-12-29), 6 (2026-12-30) 7 (2026-12-31, with a summary), 8 (2027-01-01) and 9 (2027-01-02).
 Numbers: [`numbers.json`](days/2026-12-25-size-ledger/numbers.json), made by [`calculate.py`](days/2026-12-25-size-ledger/calculate.py).
 Published inputs were checked in the papers (links in [`CREDITS.md`](CREDITS.md)).
 
@@ -114,6 +114,12 @@ One km/s/Mpc takes 0.0006. The shares below use 0.0038.
 | Filters catch a different part of a Cepheid's spectrum, in the color mix used | −2.3 z magnitudes (−0.010 to −0.013); H0 −0.34 to −0.44 km/s/Mpc (−0.29 to −0.52 with other spectra, temperatures and dust) | Yes, grows with redshift | Toward | 0.06 to 0.07, for Cepheids alone | Our estimate. **Disputed: Anderson 2022 has the opposite sign**, +0.18. No such correction stated for Cepheids in Riess 2022 or H0DN |
 | The same for red giants in the deep-red filter | +0.24 z magnitudes; H0 +0.03 to +0.04 | Yes | Wrong way | 0.007 | Our estimate, from the spectrum drawn in the same paper; its table gives −1.4 z without dust |
 
+**Checked by run 9, from the measured brightness of real Cepheids instead of model stars.** Numbers: [`numbers.json`](days/2027-01-02-cepheid-colors/numbers.json).
+
+| Effect | Size | Always the same way? | Pushes | Share of need | Status |
+|---|---|---|---|---|---|
+| The Cepheid color effect above, without dust | −2.3 to −2.4 z magnitudes in the color mix; H0 −0.33 to −0.43 km/s/Mpc (−0.28 to −0.46 with other choices) | Yes | Toward | 0.05 to 0.07, for Cepheids alone | Our estimate; same sign as run 8, up to 10% smaller than its no-dust −2.5 z. **Still disputed**, but the published corrections would need Cepheids about 2 magnitudes redder between 1.5 and 2.8 µm than measured |
+
 ## Where seven runs leave it
 
 | Mystery | Largest effect that pushes the right way | Share of need | What it is |
@@ -127,6 +133,6 @@ One km/s/Mpc takes 0.0006. The shares below use 0.0038.
 | Dark matter | Einstein's corrections to orbits (direction not settled) | 8e-8 | Curved spacetime |
 
 The small effects we could size don't add up to any of the three mysteries. Extra room, slow clocks and gravity's shifts are real but far too small; the larger entries are about motion.
-One small effect did matter for precision: the stretched Cepheid pulses (0.27%), overlooked until 2019. Run 8 adds a second, the color of Cepheids (about 0.5%), whose direction is unsettled. Timescape stays outside this table: it changes the rule for "now", not the size of an effect.
+One small effect did matter for precision: the stretched Cepheid pulses (0.27%), overlooked until 2019. Run 8 adds a second, the color of Cepheids (about 0.5%). Its published direction is the opposite of ours; the colors of real Cepheids support ours (run 9). Timescape stays outside this table: it changes the rule for "now", not the size of an effect.
 
 **Not in the table yet:** the binding energy of stars, light bending into detours, radiation.
