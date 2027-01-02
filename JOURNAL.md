@@ -128,6 +128,18 @@ Copy this for each run:
 > **Not checked:**
 > **Next question, and why:**
 
+### Run 9, 2027-01-02, open question 1 (in progress)
+**First, try to break an earlier result:** day 8's color effect in Cepheids, −1.75 z magnitudes at 1.5 µm and −2.5 z in the color mix. Rework it from the *measured* brightnesses of real Cepheids in neighboring filters, with a smooth curve
+through them: no model star, no Sun, and a new script. Day 8's numbers were already read, so this is a fresh method, not a blind one. **It breaks if** a sign flips at 1.5 µm or in the mix, or the mix differs by more than 30%.
+**Question:** If redshift changes the brightness of Cepheids filter by filter, distances to one galaxy in different filters should drift apart with redshift. Do published ones, and which direction do they favor: ours or Anderson 2022's?
+**Possible answers,** written after finding the published tables and after a pencil sketch, before any computer calculation:
+(a) published distances can't tell: the two predictions differ by about 0.01 magnitudes, and the errors are 0.03 to 0.1 for each galaxy;
+(b) they can't tell, but the *colors* of nearby Cepheids can: a filter's correction is fixed by the slope of the spectrum there, and the slopes at 1.5, 2 and 2.8 µm must add up to the color between those filters;
+(c) the distances favor one side by more than 2 sigma;
+(d) unlikely: the colors side with the published table, and day 8 is wrong.
+**Rough guess of the size:** 0.005 to 0.015 magnitudes between filters at z = 0.007; the published slopes would make Cepheids about 2 magnitudes redder between 1.5 and 2.8 µm than they are.
+**Expecting:** (a) and (b). **I'm wrong if:** the distances separate the two predictions by more than 2 sigma; the color sum for our own slopes misses the measured color by more than 0.2 magnitudes; or the published slopes fit the measured colors as well as ours.
+
 ### Run 8, 2027-01-01, open question 1 (finished)
 **Question:** What else, besides the stretched pulses, grows with redshift in the stars that set the distance scale? When light is redshifted, a fixed color filter catches a different part of the star's spectrum (the "K-correction"). How big is that, which way does it push H0, and is it corrected?
 **Possible answers,** written before running any numbers (after reading Anderson 2022, and after a pencil sketch for a power-law spectrum):
